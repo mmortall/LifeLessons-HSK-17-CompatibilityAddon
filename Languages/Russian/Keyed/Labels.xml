@@ -70,4 +70,6 @@
   <ProficiencyNeurotrainerUseLabel>Использовать нейротренер «{0}»</ProficiencyNeurotrainerUseLabel>
   <ProficiencyNeurotrainerDescription>Одноразовая доза механитов, передающая знания по конкретному предмету.\n\nМеханиты вводятся через глазницу. Попав в мозг, они перестраивают его участки, при необходимости превращаясь в нервную ткань.</ProficiencyNeurotrainerDescription>
   <ProficiencyNeurotrainerUsed>{USER_labelShort} осваивает тему «{2}» с помощью нейротренера «{1}».</ProficiencyNeurotrainerUsed>
+  <LL17SkillBasedKnowledge>Начислять знания по навыкам</LL17SkillBasedKnowledge>
+  <LL17SkillBasedKnowledgeDesc>Включено по умолчанию. Навыки и интерес к ним могут давать знания и грамотность в дополнение к предысториям. Выключите, чтобы автоматически выдавать знания только по предысториям. Полученные знания и опыт сохраняются.</LL17SkillBasedKnowledgeDesc>
 </LanguageData>

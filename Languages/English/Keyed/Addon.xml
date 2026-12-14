@@ -4,4 +4,6 @@
   <LL17NewSchedule>New Schedule</LL17NewSchedule>
   <LL17Classroom>Classroom effectiveness</LL17Classroom>
   <LL17ClassroomDesc>The learning effectiveness factor of this classroom.</LL17ClassroomDesc>
+  <LL17SkillBasedKnowledge>Grant knowledge from skills</LL17SkillBasedKnowledge>
+  <LL17SkillBasedKnowledgeDesc>Enabled by default. Skills and passions can grant knowledge and literacy in addition to backstories. Turn this off to use backstories alone for automatic grants. Existing knowledge and experience are kept.</LL17SkillBasedKnowledgeDesc>
 </LanguageData>

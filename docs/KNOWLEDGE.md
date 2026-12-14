@@ -4,6 +4,8 @@ The addon preserves Life Lessons background grants and adds a minimum knowledge 
 
 ## Assignment and recovery
 
+Mod settings offers **Grant knowledge from skills**, enabled by default. Turning it off disables skill-based literacy, proficiency floors, and grants on skill level-up. Both modes process background templates independently and retain existing records and XP.
+
 - Each supported childhood/adulthood is processed separately. An unsupported background no longer cancels grants from the supported one.
 - Literacy fallback requires Intellectual >=5, or age >=18 plus any skill >=10, or age >=18 plus Minor/Major passion in any skill >=6. Age alone never grants literacy. Explicit background literacy and existing learned literacy are preserved. There is no random literacy grant when these conditions are false.
 - Actual skill levels count, including with unsupported backgrounds. Grants are cumulative and require the target proficiency to exist in the loaded tree.

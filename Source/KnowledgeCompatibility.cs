@@ -12,6 +12,7 @@ internal static class KnowledgeCompatibility
     private sealed class AssignmentState { public int Version; public bool Loaded; }
     private static readonly ConditionalWeakTable<object, AssignmentState> states = new();
     private static System.Reflection.Assembly dependency = null!;
+    internal static bool SkillBasedKnowledgeEnabled { get; set; } = true;
     private static Type Type(string name) => dependency.GetType("LifeLessons." + name)!;
     private static object? Read(object? instance,string name) => instance is null ? null : AccessTools.Field(instance.GetType(),name)?.GetValue(instance);
     private static void Write(object instance,string name,object? value) => AccessTools.Field(instance.GetType(),name).SetValue(instance,value);
@@ -49,7 +50,7 @@ internal static class KnowledgeCompatibility
     private static void BeforeLearning(SkillRecord __instance, out int __state) => __state = __instance.Level;
     private static void AfterLearning(SkillRecord __instance, int __state)
     {
-        if (__instance.Level <= __state) return;
+        if (!SkillBasedKnowledgeEnabled || __instance.Level <= __state) return;
         if (Read(__instance,"pawn") is Pawn pawn && Component(pawn) is {} component) ApplySkillFloor(pawn,component);
     }
     internal static object? Component(Pawn pawn) => pawn.AllComps.FirstOrDefault(c=>c.GetType() == Type("ProficiencyComp"));
@@ -114,7 +115,7 @@ internal static class KnowledgeCompatibility
     }
     internal static void ApplySkillFloor(Pawn pawn, object component)
     {
-        if (pawn.skills is null || !pawn.RaceProps.Humanlike) return;
+        if (!SkillBasedKnowledgeEnabled || pawn.skills is null || !pawn.RaceProps.Humanlike) return;
         var definitions = Definitions.ToDictionary(d=>d.defName);
         var minimum = new Dictionary<Def,float>();
         void Include(string name, float share)

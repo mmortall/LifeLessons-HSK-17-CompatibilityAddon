@@ -20,6 +20,51 @@ internal static class KnowledgeChecks
         pawn.skills.GetSkill(SkillDefOf.Construction).Level=construction;
         return component;
     }
+    private static void CheckBackstoryOnly(Pawn pawn, BackstoryDef known, BackstoryDef unknownChild, BackstoryDef unknownAdult)
+    {
+        var enabled = KnowledgeCompatibility.SkillBasedKnowledgeEnabled;
+        KnowledgeCompatibility.SkillBasedKnowledgeEnabled = false;
+        try
+        {
+            var knownAdult = new BackstoryDef
+            {
+                defName = "LLHSK_QA_KnownAdult",
+                slot = BackstorySlot.Adulthood,
+                modExtensions = known.modExtensions
+            };
+            foreach (var (childhood, adulthood, hasTemplate) in new[]
+            {
+                (known, unknownAdult, true),
+                (unknownChild, knownAdult, true),
+                (known, knownAdult, true),
+                (unknownChild, unknownAdult, false)
+            })
+            {
+                pawn.story.Childhood = childhood;
+                pawn.story.Adulthood = adulthood;
+                var component = Reset(pawn, 9);
+                AccessTools.Method(component.GetType(), "Initialize").Invoke(component, null);
+                Require(Complete(component, "Speaking") == hasTemplate && Complete(component, "ReadingWriting") == hasTemplate,
+                    $"backstory-only mode handles {childhood.defName} and {adulthood.defName}");
+                Require(Record(component, "Construction") is null, "backstory-only mode skips starting skill credit");
+
+                var construction = pawn.skills.GetSkill(SkillDefOf.Construction);
+                construction.xpSinceLastLevel = construction.XpRequiredForLevelUp - 1;
+                construction.Learn(1000f, direct: true);
+                Require(construction.Level >= 10 && Record(component, "AdvancedConstruction") is null,
+                    "backstory-only mode skips skill level-up credit");
+                Require(Complete(component, "ReadingWriting") == hasTemplate,
+                    "backstory-only mode skips literacy on skill level-up");
+            }
+        }
+        finally
+        {
+            pawn.story.Childhood = unknownChild;
+            pawn.story.Adulthood = unknownAdult;
+            KnowledgeCompatibility.SkillBasedKnowledgeEnabled = enabled;
+        }
+    }
+
     internal static void BeforeSave()
     {
         var pawn=PawnGenerator.GeneratePawn(PawnKindDefOf.Colonist,Faction.OfPlayer);
@@ -35,9 +80,10 @@ internal static class KnowledgeChecks
         _=AccessTools.Property(component.GetType(),"Proficiencies").GetValue(component);
         AccessTools.Method(component.GetType(),"Initialize").Invoke(component,null);
         Require(Complete(component,"Speaking") && Complete(component,"ReadingWriting"),"known childhood survives unknown adulthood and early getter");
-        pawn.story.Childhood=new BackstoryDef {defName="LLHSK_QA_UnknownChild",slot=BackstorySlot.Childhood,spawnCategories=[]};
+        var unknownChild = new BackstoryDef {defName="LLHSK_QA_UnknownChild",slot=BackstorySlot.Childhood,spawnCategories=[]};
         pawn.story.traits.allTraits.Clear();
         pawn.Notify_DisabledWorkTypesChanged();
+        CheckBackstoryOnly(pawn, pawn.story.Childhood!, unknownChild, unknown);
         foreach(int level in new[]{0,4,5,9,10,14,15,19,20})
         {
             component=Reset(pawn,level);
