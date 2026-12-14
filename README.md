@@ -45,7 +45,7 @@ The original assembly's `1.4` folder is part of the unchanged 1.2.6 release; do 
 
 ## Knowledge compatibility
 
-Open **Mod settings → Life Lessons HSK 1.7 Compatibility Addon**. The default uses existing Life Lessons templates, [151 individual HSK profile scenarios](docs/SCENARIOS.md) for uncovered stories and complete skill unlocks only. Construction 10 grants ordinary construction without advanced XP. At 15 it grants advanced construction. Passion changes the literacy threshold only.
+Open **Mod settings → Life Lessons HSK 1.7 Compatibility Addon**. The default uses existing Life Lessons templates, [151 individual HSK profile scenarios](docs/SCENARIOS.md) for uncovered stories, 26 targeted template supplements and complete skill unlocks only. Explicit childhood limits can block specific skill inferences. Later background knowledge and learned subjects survive. Construction 10 grants ordinary construction without advanced XP. At 15 it grants advanced construction. Passion changes the literacy threshold only.
 
 Choose strict Life Lessons coverage, extended backstories alone, or a custom combination. Skill modes include missing-rule fallback, additive XP, full unlocks and skills alone. Four skill thresholds and literacy requirements are adjustable. Existing learned subjects and XP are retained. [Rules and skill table](docs/KNOWLEDGE.md) · [Настройки на русском](docs/INSTALL-RU.md).
 

@@ -75,7 +75,7 @@
   <LL17PresetExtended>Life Lessons и сценарии HSK без начислений за навыки</LL17PresetExtended>
   <LL17PresetCustom>Настроить источники знаний и правила навыков</LL17PresetCustom>
   <LL17Templates>Учитывать готовые шаблоны Life Lessons</LL17Templates>
-  <LL17Scenarios>Учитывать сценарии HSK для предысторий без шаблона</LL17Scenarios>
+  <LL17Scenarios>Учитывать сценарии HSK и поправки к предысториям</LL17Scenarios>
   <LL17PolicyMissing>Навыки как резерв, если для предыстории нет включённого правила</LL17PolicyMissing>
   <LL17PolicyAdd>Прибавлять опыт к накопленному один раз за каждый порог</LL17PolicyAdd>
   <LL17PolicyUnlock>Только полные открытия без частичного опыта</LL17PolicyUnlock>

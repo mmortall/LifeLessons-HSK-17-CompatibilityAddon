@@ -6,9 +6,17 @@ The tested profile supplies 1,482 backstories. Of these, 1,331 have Life Lessons
 
 - Original coverage requires a template for every present childhood and adulthood. A missing template cancels the pair. A child without an adulthood can qualify.
 - Extended uses templates independently and fills gaps with [profile scenarios](SCENARIOS.md). Both presets disable skill grants.
-- Custom defaults to both sources and skill unlocks. Original means any existing Life Lessons template, including mod support. HSK means our extra rules for missing templates. A new upstream template takes precedence.
-- The 151 additional rules cover 19 base game and DLC entries, 8 Core SK, 2 Skynet, 79 Childhood Backstories and 43 Elderhood entries. 119 award subjects. 32 deliberately grant none, including placeholders and specializations without a relevant subject. These count as covered. Elderhood uses its own pawn component.
+- Custom defaults to both sources and skill unlocks. Original means any existing Life Lessons template, including mod support. HSK enables extra scenarios and narrative checks. Supplements to existing templates require both sources. A new upstream template takes precedence.
+- The 151 additional rules cover 19 base game and DLC entries, 8 Core SK, 2 Skynet, 79 Childhood Backstories and 43 Elderhood entries. 118 award subjects. 33 deliberately grant none, including placeholders and specializations without a relevant subject. These count as covered. Elderhood uses its own pawn component.
 - A land steward gets PlantCare and Geology from managing both industries. A bookworm who stopped reading retains literacy. A tribal archer gets no medical qualification from archery. These are balance choices. Background grants follow Life Lessons prerequisites.
+
+## Profile audit
+
+An isolated alpha.5 run evaluated each of 1,482 backgrounds without skill grants or a second contributing story. 257 did not independently grant literacy. This alone is not evidence of illiteracy. For example, tracking animals and reading books are distinct skills. Later life or skill rules may grant literacy.
+
+The audit compared positive background bonuses of at least five against the eight direct first-tier subjects for construction, mining, crafting, medicine, intellectual work, cooking, social work and plants. 86 backgrounds had 88 missing skill/subject pairs. These bonuses are only one part of a pawn's final skill level. [Targeted supplements](SCENARIOS.md#template-supplements) address 19 pairs directly and nine further subjects supported by biographical details. Other pairs remain subject to the selected skill thresholds. A software developer's crafting bonus does not by itself establish workshop experience in background-only mode.
+
+With HSK corrections enabled, six childhood records constrain automatic skill inferences. These filters also apply at level-up. They never delete existing knowledge, block study or veto an adult template. Skills-only mode ignores these filters. Updating from alpha.5 recovers missing supplements once without rerolling backgrounds.
 
 ## Skill policies
 

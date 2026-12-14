@@ -9,7 +9,7 @@
   <LL17PresetExtended>Life Lessons and HSK scenarios, without skill grants</LL17PresetExtended>
   <LL17PresetCustom>Custom sources and skill rules</LL17PresetCustom>
   <LL17Templates>Use existing Life Lessons templates</LL17Templates>
-  <LL17Scenarios>Use HSK scenarios for stories without templates</LL17Scenarios>
+  <LL17Scenarios>Use HSK scenarios and story-specific corrections</LL17Scenarios>
   <LL17PolicyMissing>Use skills only if a background has no enabled rule</LL17PolicyMissing>
   <LL17PolicyAdd>Add skill XP to existing progress once per threshold</LL17PolicyAdd>
   <LL17PolicyUnlock>Unlock complete subjects only, without partial XP</LL17PolicyUnlock>

@@ -94,7 +94,7 @@ internal static class KnowledgeCompatibility
     private static bool Resolve(Pawn __0, object __1)
     {
         AssignBackgrounds(__0,__1,rolls:!states.GetOrCreateValue(__1).Loaded);
-        states.GetOrCreateValue(__1).Version = 2;
+        states.GetOrCreateValue(__1).Version = 3;
         return false;
     }
     private static void Initialized(object __instance)
@@ -105,7 +105,18 @@ internal static class KnowledgeCompatibility
         {
             // Old saves recover guaranteed background grants, without rerolling old random grants.
             AssignBackgrounds(pawn,__instance,rolls:!state.Loaded);
-            state.Version = 2;
+            state.Version = 3;
+        }
+        else if (state.Version == 2)
+        {
+            // Migrate only new awards. Never replay a previous template or remove learned subjects.
+            foreach(var story in Stories(pawn))
+            {
+                if (Template(story)!=null) Supplement(pawn,__instance,story);
+                else if (Options.Scenarios && story.defName=="ZCB_AspiringChef")
+                    foreach(var def in Definitions.Where(d=>d.defName=="ReadingWriting")) Grant(__instance,def,1);
+            }
+            state.Version = 3;
         }
         ApplySkillFloor(pawn,__instance);
     }
@@ -117,6 +128,14 @@ internal static class KnowledgeCompatibility
         if(Scribe.mode==LoadSaveMode.LoadingVars) state.Legacy=state.Version<2;
         Scribe_Collections.Look(ref state.Paid,"llHskSkillCredit",LookMode.Value,LookMode.Value);
         if (Scribe.mode == LoadSaveMode.PostLoadInit) Initialized(__instance);
+    }
+    private static void Supplement(Pawn pawn, object component, BackstoryDef story)
+    {
+        if (!Options.Scenarios || !Options.Templates ||
+            !Scenarios.Supplements.TryGetValue(story.defName,out var subjects)) return;
+        if (story.defName=="MedievalSlave49" && pawn.ageTracker.AgeBiologicalYears<9) return;
+        foreach(var definition in Definitions.Where(d=>subjects.Contains(d.defName)))
+            Grant(component,definition,1);
     }
     private static void AssignBackgrounds(Pawn pawn, object component, bool rolls)
     {
@@ -131,6 +150,7 @@ internal static class KnowledgeCompatibility
                 continue;
             }
             if (!Options.Templates) continue;
+            Supplement(pawn,component,background);
             foreach (var definition in (Read(template,"proficiencies") as IEnumerable)?.Cast<Def>() ?? []) Grant(component,definition);
             if (!rolls) continue;
             Rand.PushState(pawn.thingIDNumber ^ GenText.StableStringHash(background.defName));
@@ -156,18 +176,32 @@ internal static class KnowledgeCompatibility
             finally { Rand.PopState(); }
         }
     }
+    // Only inferred skill grants are filtered. A later template or actual study can teach the subject.
+    private static bool ExcludesInference(Pawn pawn,string skill,string subject)
+    {
+        if (!Options.Scenarios) return false;
+        return pawn.story?.Childhood?.defName switch
+        {
+            "TribeChild40" => subject is "ReadingWriting" or "Mechanics" or "Machining",
+            "ZCB_TribalDreamer" => subject=="Speaking",
+            "ZCB_BuddingArtist" or "ZCB_TribalArtist2" => skill=="Artistic",
+            "ZCB_SerialKiller" or "ZCB_ChildSuperSoldier" => (skill is "Melee" or "Shooting") && subject=="FirstAid",
+            _ => false
+        };
+    }
     internal static void ApplySkillFloor(Pawn pawn, object component)
     {
         if (!SkillBasedKnowledgeEnabled || pawn.skills is null || !pawn.RaceProps.Humanlike) return;
         if (Options.Policy == SkillPolicy.Missing && !HasGap(pawn)) return;
         var definitions = Definitions.ToDictionary(d=>d.defName);
         var minimum = new Dictionary<Def,float>();
-        void Include(string name, float share)
+        void Include(string name, float share, string source)
         {
+            if (ExcludesInference(pawn,source,name)) return;
             if (definitions.TryGetValue(name,out var def))
                 minimum[def] = Math.Max(share,minimum.GetValueOrDefault(def));
         }
-        if (QualifiesForLiteracy(pawn)) Include("ReadingWriting",1);
+        if (QualifiesForLiteracy(pawn)) Include("ReadingWriting",1,"Literacy");
         foreach (var skill in pawn.skills.skills)
         {
             if (skill.Level < Options.Levels[0] || skill.TotallyDisabled) continue;
@@ -175,21 +209,21 @@ internal static class KnowledgeCompatibility
             if (skill.def.defName is "Melee" or "Shooting")
             {
                 // Both combat skills overlap. Neither produces a trained medic.
-                Include("FirstAid",tier * .125f);
+                Include("FirstAid",tier * .125f,skill.def.defName);
                 continue;
             }
             foreach (var floor in floors)
             {
                 if (skill.def.defName != floor.Skill || tier * 5 < floor.Level) continue;
-                if (definitions.ContainsKey(floor.Subject)) Include(floor.Subject,floor.Share);
-                else if (floor.Alternate != null) Include(floor.Alternate,floor.AlternateShare);
+                if (definitions.ContainsKey(floor.Subject)) Include(floor.Subject,floor.Share,floor.Skill);
+                else if (floor.Alternate != null) Include(floor.Alternate,floor.AlternateShare,floor.Skill);
             }
         }
         foreach (var pair in minimum)
             if (pair.Value >= 1 || Options.Policy != SkillPolicy.Unlock)
                 Grant(component,pair.Key,pair.Value);
     }
-    internal static bool QualifiesForLiteracy(Pawn pawn) => pawn.RaceProps.Humanlike && pawn.skills is not null &&
+    internal static bool QualifiesForLiteracy(Pawn pawn) => !ExcludesInference(pawn,"Literacy","ReadingWriting") && pawn.RaceProps.Humanlike && pawn.skills is not null &&
         (pawn.skills.skills.Any(s=>s.def == SkillDefOf.Intellectual && s.Level >= Options.Intellectual && !s.TotallyDisabled) ||
          pawn.ageTracker.AgeBiologicalYears >= Options.Age && pawn.skills.skills.Any(s=>!s.TotallyDisabled && (s.Level >= Options.Ordinary || s.Level >= Options.Passion && s.passion != Passion.None)));
     private static void Grant(object component, Def definition, float? share=null)

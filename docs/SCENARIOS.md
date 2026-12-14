@@ -60,11 +60,11 @@ These are design judgments for the 33-subject Life Lessons 1.2.6 tree. The reaso
 | ZCB_TunnelKid | Geology | Tunnel geology |
 | ZCB_ChildSoldier | FirstAid | Elementary field care |
 | ZCB_ChildSniper | — | Marksmanship alone gives no medical training |
-| ZCB_ChildSuperSoldier | FirstAid | Field care from intensive training |
+| ZCB_ChildSuperSoldier | — | Combat alone provides no evidence of field care |
 | ZCB_HappyGoLucky | Speaking, ReadingWriting | Social and reading practice |
 | ZCB_Bookworm | ReadingWriting | Extensive reading |
 | ZCB_ReluctantBookworm | ReadingWriting | Past reading remains despite aversion to books |
-| ZCB_AspiringChef | Cooking, PlantCare | Preparing and growing ingredients |
+| ZCB_AspiringChef | Cooking, PlantCare, ReadingWriting | Reading cookbooks and studying ingredients |
 | ZCB_ScarredVeteran | FirstAid, ReadingWriting | Field care and study |
 | ZCB_SicklyChild | Speaking | Talking to caregivers |
 | ZCB_Gourmand | Cooking | Food preparation |
@@ -77,7 +77,7 @@ These are design judgments for the 33-subject Life Lessons 1.2.6 tree. The reaso
 | ZCB_RanchKid | — | Ranch work alone does not imply veterinary training |
 | ZCB_KitchenAid | Cooking | Kitchen practice |
 | ZCB_ChildLaborer | BasicFabrication, Construction | Manual production and construction |
-| ZCB_BuddingArtist | BasicFabrication | Hands-on artwork |
+| ZCB_BuddingArtist | — | The story expressly rules out practical application |
 | ZCB_TribalChild | — | Tribal origin alone gives no trade |
 | ZCB_ChildWarrior | — | Combat only |
 | ZCB_ChildArcher | — | Archery only |
@@ -155,3 +155,45 @@ These are design judgments for the 33-subject Life Lessons 1.2.6 tree. The reaso
 | Elderhood_EternalJoker | Speaking | Comic performance |
 | Elderhood_TiredLabAssistant | BasicScience, BasicFabrication | Lab work and preparation |
 | Elderhood_Anchorman | Speaking, ReadingWriting | Broadcasting and reading scripts |
+
+## Template supplements
+
+These additions require both an existing template and the HSK corrections option. They grant only the listed subjects. No prerequisite chains are added by these corrections.
+
+| Backstory ID | Added subjects | Reason |
+| --- | --- | --- |
+| MedievalSlave49 | ReadingWriting | Learned to read at age nine. Check age when granting |
+| Hideaway7 | ReadingWriting, BasicFabrication | Time spent reading books and practising crafts |
+| TreehouseBuilder86 | Construction | Built dwellings in trees |
+| CaveBuilder81 | Construction, Geology | Excavated and built cave complexes |
+| QuarryWorker29 | Geology | Worked in a quarry |
+| ContractMiner86 | Geology | Professional mining contracts |
+| DeepSpaceMiner3 | Geology | Deep space extraction |
+| CaveworldTunneler48 | Geology | Tunnel work and underground navigation |
+| Digger66 | Geology | Cut rooms and extracted minerals from rock |
+| Digger31 | Geology | Excavated underground shelters |
+| CaveExplorer45 | Geology | Surveyed caves for minerals |
+| Spiceminer81 | Geology | Worked in a spice mine |
+| PlanetaryMiner64 | Geology | Planetary extraction |
+| Orassan_Miner | Geology | Worked at mineral deposits |
+| ChJAndroid_Adult_Miner | Geology | Mining specialization |
+| Backstories_Adulthood_Mining_Engineer | Geology | Designed shafts and underground structures |
+| Backstories_Adulthood_Driller | Geology | Drilling and ore exploration |
+| Backstories_Adulthood_Space_Miner | Geology | Extracted asteroid minerals |
+| Logger95 | PlantCare | Managed forest health |
+| Forester96 | PlantCare | Planted and managed forests |
+| Backstories_Adulthood_Winemaker | PlantCare | Grew vines |
+| MachineFixer31 | FirstAid | Treated injuries from machinery |
+| Backstories_Adulthood_Rescuer | FirstAid | Emergency rescue service |
+| Backstories_Adulthood_Court_Doctor | Medical | Formal court medical education |
+| ChJAndroid_Adult_Sculptor | BasicFabrication | Made stone sculptures |
+| BuddingArtist44 | BasicFabrication | Produced artwork for collectors |
+
+## Skill exceptions
+
+| Childhood | Blocked inference |
+| --- | --- |
+| TribeChild40 | Skill-based literacy, mechanics and machining |
+| ZCB_TribalDreamer | Social to speaking |
+| ZCB_BuddingArtist, ZCB_TribalArtist2 | Artistic to practical trades. Crafting remains independent |
+| ZCB_ChildSuperSoldier, ZCB_SerialKiller | Combat to first aid. Medicine remains independent |

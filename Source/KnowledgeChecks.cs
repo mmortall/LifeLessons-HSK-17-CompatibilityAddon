@@ -120,6 +120,14 @@ internal static class KnowledgeChecks
         Require(missing.Count==Scenarios.Rules.Count && missing.All(b=>Scenarios.Rules.ContainsKey(b.defName)),"full profile coverage "+missing.Count);
         var elder=KnowledgeCompatibility.ElderComp(pawn)!;
         Require(elder!=null,"elderhood component");
+        foreach(var pair in Scenarios.Supplements)
+        {
+            var b=DefDatabase<BackstoryDef>.GetNamed(pair.Key);
+            pawn.story.Childhood=b.slot==BackstorySlot.Childhood?b:child;
+            pawn.story.Adulthood=b.slot==BackstorySlot.Adulthood?b:adult;
+            comp=Start(0);
+            Require(pair.Value.All(name=>Complete(comp,name)),"supplement "+b.defName);
+        }
         foreach(var b in missing)
         {
             bool old=b.defName.StartsWith("Elderhood_");
@@ -156,6 +164,48 @@ internal static class KnowledgeChecks
         settings.Policy=SkillPolicy.Missing;
     }
 
+    private static void CheckExceptions(Pawn pawn, BackstoryDef child, BackstoryDef adult)
+    {
+        var settings=KnowledgeCompatibility.Options;
+        settings.Policy=SkillPolicy.Unlock;
+        object Check(string childhood,string skill,int level, string? adulthood=null)
+        {
+            pawn.story.Childhood=DefDatabase<BackstoryDef>.GetNamed(childhood);
+            pawn.story.Adulthood=adulthood==null?adult:DefDatabase<BackstoryDef>.GetNamed(adulthood);
+            pawn.Notify_DisabledWorkTypesChanged();
+            var comp=Reset(pawn,0);
+            pawn.skills.GetSkill(DefDatabase<SkillDef>.GetNamed(skill)).Level=level;
+            AccessTools.Method(comp.GetType(),"Initialize").Invoke(comp,null);
+            return comp;
+        }
+        var comp=Check("TribeChild40","Crafting",20);
+        Require(!Complete(comp,"ReadingWriting") && !Complete(comp,"Mechanics") && Complete(comp,"BasicFabrication"),"tribal training excludes inferred literacy and mechanics only");
+        Require(Complete(Check("TribeChild40","Intellectual",10,"Novelist7"),"ReadingWriting"),"later education wins");
+        settings.Policy=SkillPolicy.Replace;
+        Require(Complete(Check("TribeChild40","Construction",12),"ReadingWriting"),"skills only ignores narrative");
+        settings.Policy=SkillPolicy.Unlock;
+        Require(!Complete(Check("ZCB_TribalDreamer","Social",15),"Speaking"),"social exception");
+        foreach(var id in new[]{"ZCB_BuddingArtist","ZCB_TribalArtist2"})
+        {
+            Require(!Complete(Check(id,"Artistic",18),"BasicFabrication"),"no inferred trade "+id);
+            Require(Complete(Check(id,"Crafting",8),"BasicFabrication"),"independent trade "+id);
+        }
+        settings.Policy=SkillPolicy.Add;
+        foreach(var id in new[]{"ZCB_ChildSuperSoldier","ZCB_SerialKiller"})
+            Require(Record(Check(id,"Shooting",20),"FirstAid")==null,"no inferred aid "+id);
+        settings.Preset=KnowledgePreset.Extended;
+        Require(Complete(Check("MedievalSlave49","Intellectual",0),"ReadingWriting"),"reading after nine");
+        pawn.ageTracker.AgeBiologicalTicks=8L*GenDate.TicksPerYear;
+        Require(!Complete(Check("MedievalSlave49","Intellectual",0),"ReadingWriting"),"no early literacy");
+        pawn.ageTracker.AgeBiologicalTicks=30L*GenDate.TicksPerYear;
+        settings.Preset=KnowledgePreset.Original;
+        Require(!Complete(Check("MedievalSlave49","Intellectual",0,"CaveBuilder81"),"ReadingWriting"),"original skips corrections");
+        pawn.story.Childhood=child;
+        pawn.story.Adulthood=adult;
+        pawn.Notify_DisabledWorkTypesChanged();
+        settings.Preset=KnowledgePreset.Custom;
+        settings.Policy=SkillPolicy.Missing;
+    }
     private static string? creditPawn;
     private static void PrepareCreditSave()
     {
@@ -196,6 +246,7 @@ internal static class KnowledgeChecks
         pawn.Notify_DisabledWorkTypesChanged();
         CheckBackstoryOnly(pawn, pawn.story.Childhood!, unknownChild, unknown);
         CheckPolicies(pawn,DefDatabase<BackstoryDef>.GetNamed("UrbworldCriminal6"),unknownChild,unknown);
+        CheckExceptions(pawn,unknownChild,unknown);
         foreach(int level in new[]{0,4,5,9,10,14,15,19,20})
         {
             component=Reset(pawn,level);
