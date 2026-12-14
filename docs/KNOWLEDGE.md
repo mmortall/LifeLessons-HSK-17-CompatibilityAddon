@@ -1,18 +1,23 @@
-# Mixed starting knowledge and skill floors
+# Knowledge settings
 
-The addon preserves Life Lessons background grants and adds a minimum knowledge floor from actual pawn skill levels. This is an intentional HSK balance policy, not a claim about upstream design. Original Life Lessons files remain unchanged.
+The tested profile supplies 1,482 backstories. Of these, 1,331 have Life Lessons templates and 1,313 of those also list positive skill gains. Skill levels already reflect background bonuses. Adding a partial subject reward on top of existing progress can therefore reward the same experience twice. The default grants only fully qualified subjects from skills. It still uses the final skill level, without subtracting background gains.
 
-## Assignment and recovery
+## Sources
 
-Mod settings offers **Grant knowledge from skills**, enabled by default. Turning it off disables skill-based literacy, proficiency floors, and grants on skill level-up. Both modes process background templates independently and retain existing records and XP.
+- Original coverage requires a template for every present childhood and adulthood. A missing template cancels the pair. A child without an adulthood can qualify.
+- Extended uses templates independently and fills gaps with [profile scenarios](SCENARIOS.md). Both presets disable skill grants.
+- Custom defaults to both sources and skill unlocks. Original means any existing Life Lessons template, including mod support. HSK means our extra rules for missing templates. A new upstream template takes precedence.
+- The 151 additional rules cover 19 base game and DLC entries, 8 Core SK, 2 Skynet, 79 Childhood Backstories and 43 Elderhood entries. 119 award subjects. 32 deliberately grant none, including placeholders and specializations without a relevant subject. These count as covered. Elderhood uses its own pawn component.
+- A land steward gets PlantCare and Geology from managing both industries. A bookworm who stopped reading retains literacy. A tribal archer gets no medical qualification from archery. These are balance choices. Background grants follow Life Lessons prerequisites.
 
-- Each supported childhood/adulthood is processed separately. An unsupported background no longer cancels grants from the supported one.
-- Literacy fallback requires Intellectual >=5, or age >=18 plus any skill >=10, or age >=18 plus Minor/Major passion in any skill >=6. Age alone never grants literacy. Explicit background literacy and existing learned literacy are preserved. There is no random literacy grant when these conditions are false.
-- Actual skill levels count, including with unsupported backgrounds. Grants are cumulative and require the target proficiency to exist in the loaded tree.
-- Background grants retain upstream prerequisite handling. Skill-based grants complete only the mapped subject: practical competence does not silently grant reading, mathematics, electronics or an entire prerequisite tree.
-- Skill gains crossing any level boundary update knowledge immediately, including passion/literacy threshold 6. Initialize also reconciles levels when loading/spawning.
-- Existing saves recover guaranteed background grants and skill floors. Existing records and XP are retained; old random background rolls are not rerolled. A saved per-pawn marker prevents repeated background recovery.
-- New pawn random grants use a pawn/background seed and a private copy of weighted choices. Shared definitions are never depleted, and empty/invalid weighted choices are skipped.
+## Skill policies
+
+- **Missing** uses skill minimums if any present story lacks an enabled rule or no stories exist.
+- **Add** adds the increase in the largest qualifying share to earned XP once per subject. For example, 20% earned plus 50% gives 70%. A saved credit record prevents repeated awards. Pre-migration records use a minimum on first reconciliation because their prior credit is unknown.
+- **Unlock** (default) skips every percentage entry in the table. Construction 10 therefore gives ordinary construction only. It adds no advanced XP.
+- **Replace** ignores direct background awards and uses skill minimums. Existing knowledge is never removed.
+- The four tier levels default to 5/10/15/20. Literacy requires Intellectual 5 or age 18+ with any enabled skill at 10 or a passionate skill at 6. All four literacy settings are adjustable. Passion alone gives no XP.
+- Skills are checked at initialization, reload and level gains. Guaranteed background grants are recovered once on migration. Old random rolls are preserved. Test new background policies with fresh pawns.
 
 ## Skill mapping
 
@@ -33,11 +38,7 @@ Only subjects available in the loaded Life Lessons tree are granted. A dash mean
 | Social | Speaking | — | — | — |
 | Artistic | 50% BasicFabrication | Artisan or BasicFabrication | 50% Glassworking | — |
 
-The second option applies only if the first subject is absent. Percentages set a minimum in each XP pool. Overlapping subjects use the highest minimum. They never add together. Disabled skills do not supply automatic grants or literacy. Explicit background knowledge, including its prerequisites, remains independent. Skill and passion changes from traits count through the game's skill records. There is no second bonus for a trait name.
-
-Construction 10 thus guarantees ordinary construction and starts advanced construction halfway. It does **not** mark advanced construction complete or grant its electronics prerequisites. Those prerequisites still apply to further learning. At level 15, AdvancedConstruction itself is complete; at 20, Engineering itself is complete. These practical skill grants do not auto-complete their theoretical prerequisites. ShipBuilding, all medical specialties, exotic physics and every manufacturing specialty are not automatically awarded from one high skill.
-
-Partial credit is a floor: it never reduces an existing record, completes a subject by itself, or resets earned XP/daily XP counters. Losing skill levels does not remove previously acquired knowledge.
+The second option applies only if the first subject is absent. Shared subjects use the highest qualifying share across skills. Disabled skills do not supply automatic grants or literacy. Skills grant only the target subject and do not automatically complete its prerequisites. Skill loss never removes knowledge.
 
 ## Scope
 

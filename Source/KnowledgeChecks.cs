@@ -65,8 +65,119 @@ internal static class KnowledgeChecks
         }
     }
 
+    private static void CheckPolicies(Pawn pawn, BackstoryDef known, BackstoryDef child, BackstoryDef adult)
+    {
+        var settings=KnowledgeCompatibility.Options;
+        object Start(int level)
+        {
+            var comp=Reset(pawn,level);
+            AccessTools.Method(comp.GetType(),"Initialize").Invoke(comp,null);
+            return comp;
+        }
+        pawn.story.Childhood=known;
+        pawn.story.Adulthood=adult;
+        settings.Preset=KnowledgePreset.Original;
+        var comp=Start(15);
+        Require(!Complete(comp,"Speaking") && !Complete(comp,"Construction"),"strict missing pair");
+        settings.Preset=KnowledgePreset.Extended;
+        comp=Start(15);
+        Require(Complete(comp,"Speaking") && !Complete(comp,"Construction"),"extended preserves known story");
+        settings.Preset=KnowledgePreset.Custom;
+        comp=Start(10);
+        Require(Complete(comp,"Construction") && Record(comp,"AdvancedConstruction")==null,"default excludes partial XP");
+        settings.Original=false;
+        Require(!Complete(Start(0),"Speaking"),"original template toggle");
+        settings.Original=true;
+        settings.Policy=SkillPolicy.Replace;
+        comp=Start(5);
+        Require(!Complete(comp,"Speaking") && Complete(comp,"Construction"),"replace skips story");
+        settings.Policy=SkillPolicy.Missing;
+        pawn.story.Adulthood=null;
+        Require(!Complete(Start(5),"Construction"),"complete coverage excludes fallback");
+        pawn.story.Childhood=child;
+        pawn.story.Adulthood=adult;
+        settings.Levels[0]=7;
+        Require(!Complete(Start(6),"Construction") && Complete(Start(7),"Construction"),"custom tier");
+        settings.Levels[0]=5;
+        comp=Start(10);
+        var record=Record(comp,"AdvancedConstruction")!;
+        var cost=Convert.ToSingle(StateGuards.Read(StateGuards.Read(record,"def")!,"costPractical"));
+        settings.Policy=SkillPolicy.Add;
+        pawn.skills.GetSkill(SkillDefOf.Construction).Level=0;
+        comp=Start(0);
+        var records=(IList)AccessTools.Property(comp.GetType(),"Proficiencies").GetValue(comp)!;
+        records.Add(record);
+        StateGuards.Write(record,"practicalXpEarned",cost*.2f);
+        StateGuards.Write(record,"theoreticalXpEarned",0f);
+        pawn.skills.GetSkill(SkillDefOf.Construction).Level=10;
+        KnowledgeCompatibility.ApplySkillFloor(pawn,comp);
+        KnowledgeCompatibility.ApplySkillFloor(pawn,comp);
+        Require(cost>0 && Math.Abs((float)StateGuards.Read(record,"practicalXpEarned")!-cost*.7f)<.01f,"add once over earned progress");
+        Require(KnowledgeCompatibility.Credited(comp,"AdvancedConstruction")==.5f,"partial credit ledger");
+        settings.Preset=KnowledgePreset.Extended;
+        var stories=DefDatabase<BackstoryDef>.AllDefsListForReading;
+        var missing=stories.Where(b=>KnowledgeCompatibility.Template(b)==null).ToList();
+        Require(missing.Count==Scenarios.Rules.Count && missing.All(b=>Scenarios.Rules.ContainsKey(b.defName)),"full profile coverage "+missing.Count);
+        var elder=KnowledgeCompatibility.ElderComp(pawn)!;
+        Require(elder!=null,"elderhood component");
+        foreach(var b in missing)
+        {
+            bool old=b.defName.StartsWith("Elderhood_");
+            StateGuards.Write(elder!,"elderhood",old?b:null);
+            pawn.story.Childhood=!old && b.slot==BackstorySlot.Childhood?b:child;
+            pawn.story.Adulthood=!old && b.slot==BackstorySlot.Adulthood?b:adult;
+            comp=Start(0);
+            var expected=Scenarios.Rules[b.defName];
+            Require(expected.All(name=>Complete(comp,name)) && (expected.Length>0 ||
+                ((IList)AccessTools.Property(comp.GetType(),"Proficiencies").GetValue(comp)!).Count==0),"scenario "+b.defName);
+        }
+        StateGuards.Write(elder!,"elderhood",null);
+        pawn.story.Childhood=DefDatabase<BackstoryDef>.GetNamed("ZCB_Farmhand");
+        pawn.story.Adulthood=adult;
+        settings.Preset=KnowledgePreset.Custom;
+        settings.Policy=SkillPolicy.Unlock;
+        settings.Hsk=false;
+        Require(!Complete(Start(0),"PlantCare"),"HSK scenarios disabled");
+        settings.Hsk=true;
+        Require(Complete(Start(0),"PlantCare"),"HSK scenarios enabled");
+        settings.Intellectual=8;
+        settings.Ordinary=12;
+        settings.Passion=9;
+        settings.Age=31;
+        comp=Start(10);
+        Require(!Complete(comp,"ReadingWriting"),"custom literacy restrictions");
+        settings.Intellectual=5;
+        settings.Ordinary=10;
+        settings.Passion=6;
+        settings.Age=18;
+        pawn.story.Childhood=child;
+        pawn.story.Adulthood=adult;
+        settings.Preset=KnowledgePreset.Custom;
+        settings.Policy=SkillPolicy.Missing;
+    }
+
+    private static string? creditPawn;
+    private static void PrepareCreditSave()
+    {
+        foreach(var pawn in PawnsFinder.AllMaps_FreeColonistsSpawned)
+        {
+            var comp=KnowledgeCompatibility.Component(pawn)!;
+            var skill=pawn.skills.GetSkill(SkillDefOf.Construction);
+            if(skill.TotallyDisabled || Complete(comp,"AdvancedConstruction")) continue;
+            skill.Level=10;
+            KnowledgeCompatibility.Options.Policy=SkillPolicy.Add;
+            KnowledgeCompatibility.ApplySkillFloor(pawn,comp);
+            creditPawn=pawn.ThingID;
+            Require(KnowledgeCompatibility.Credited(comp,"AdvancedConstruction")==.5f,"credit before save");
+            return;
+        }
+        Log.Message("[LL-HSK-QA] No eligible colonist for partial credit save test");
+    }
+
     internal static void BeforeSave()
     {
+        var original=KnowledgeCompatibility.Options;
+        KnowledgeCompatibility.Options=new();
         var pawn=PawnGenerator.GeneratePawn(PawnKindDefOf.Colonist,Faction.OfPlayer);
         try
         {
@@ -84,6 +195,7 @@ internal static class KnowledgeChecks
         pawn.story.traits.allTraits.Clear();
         pawn.Notify_DisabledWorkTypesChanged();
         CheckBackstoryOnly(pawn, pawn.story.Childhood!, unknownChild, unknown);
+        CheckPolicies(pawn,DefDatabase<BackstoryDef>.GetNamed("UrbworldCriminal6"),unknownChild,unknown);
         foreach(int level in new[]{0,4,5,9,10,14,15,19,20})
         {
             component=Reset(pawn,level);
@@ -162,6 +274,7 @@ internal static class KnowledgeChecks
         Require(weights.Count==2,"random assignment preserves shared choices across repeated pawns");
         weights.Clear(); resolver.Invoke(null,[pawn,component]);
         Require(weights.Count==0,"empty random choices are safe");
+        PrepareCreditSave();
         foreach(var colonist in PawnsFinder.AllMaps_FreeColonistsSpawned)
         {
             component=KnowledgeCompatibility.Component(colonist)!;
@@ -171,6 +284,7 @@ internal static class KnowledgeChecks
         }
         finally
         {
+            KnowledgeCompatibility.Options=original;
             // Pawn generation registers temporary pawns with WorkTab. Never save a dangling QA reference.
             var manager=AccessTools.TypeByName("WorkTab.PriorityManager");
             if(manager is not null) AccessTools.Method(manager,"Reset",[typeof(Pawn)]).Invoke(null,[pawn]);
@@ -178,6 +292,22 @@ internal static class KnowledgeChecks
     }
     internal static void AfterLoad()
     {
+        if(creditPawn!=null)
+        {
+            var saved=PawnsFinder.AllMaps_FreeColonistsSpawned.Single(p=>p.ThingID==creditPawn);
+            var comp=KnowledgeCompatibility.Component(saved)!;
+            Require(KnowledgeCompatibility.Credited(comp,"AdvancedConstruction")==.5f,"saved credit survives reload");
+            var record=Record(comp,"AdvancedConstruction")!;
+            float xp=(float)StateGuards.Read(record,"practicalXpEarned")!;
+            var previous=KnowledgeCompatibility.Options;
+            try
+            {
+                KnowledgeCompatibility.Options=new(){ Policy=SkillPolicy.Add };
+                KnowledgeCompatibility.ApplySkillFloor(saved,comp);
+                Require((float)StateGuards.Read(record,"practicalXpEarned")! == xp,"no repeat credit after reload");
+            }
+            finally { KnowledgeCompatibility.Options=previous; }
+        }
         foreach(var pawn in PawnsFinder.AllMaps_FreeColonistsSpawned)
         {
             var component=KnowledgeCompatibility.Component(pawn)!;

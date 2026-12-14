@@ -1,0 +1,90 @@
+using Verse;
+using UnityEngine;
+
+namespace LifeLessonsHskAddon;
+
+internal enum KnowledgePreset { Original, Extended, Custom }
+internal enum SkillPolicy { Missing, Add, Unlock, Replace }
+
+public sealed class KnowledgeSettings : ModSettings
+{
+    internal KnowledgePreset Preset = KnowledgePreset.Custom;
+    internal SkillPolicy Policy = SkillPolicy.Unlock;
+    internal bool Original = true, Hsk = true, SkillBasedKnowledge = true;
+    internal int[] Levels = [5,10,15,20];
+    internal int Intellectual = 5, Passion = 6, Ordinary = 10, Age = 18;
+    internal bool Skills => Preset == KnowledgePreset.Custom && SkillBasedKnowledge;
+    internal bool IgnoreStories => Skills && Policy == SkillPolicy.Replace;
+    internal bool Templates => !IgnoreStories && (Preset != KnowledgePreset.Custom || Original);
+    internal bool Scenarios => !IgnoreStories && (Preset == KnowledgePreset.Extended || Preset == KnowledgePreset.Custom && Hsk);
+    private Vector2 scroll;
+    private float height = 1000;
+
+    public override void ExposeData()
+    {
+        base.ExposeData();
+        Scribe_Values.Look(ref Preset,"preset",KnowledgePreset.Custom);
+        Scribe_Values.Look(ref Policy,"skillPolicy",SkillPolicy.Unlock);
+        Scribe_Values.Look(ref Original,"originalTemplates",true);
+        Scribe_Values.Look(ref Hsk,"hskScenarios",true);
+        Scribe_Values.Look(ref SkillBasedKnowledge,"skillBasedKnowledge",true);
+        Scribe_Values.Look(ref Intellectual,"intellectual",5);
+        Scribe_Values.Look(ref Passion,"passion",6);
+        Scribe_Values.Look(ref Ordinary,"ordinary",10);
+        Scribe_Values.Look(ref Age,"age",18);
+        for(int i=0;i<4;i++)
+        {
+            Scribe_Values.Look(ref Levels[i],"tier"+i,5*(i+1));
+            Levels[i]=Math.Clamp(Levels[i],i==0?1:Levels[i-1]+1,17+i);
+        }
+    }
+
+    internal void Draw(Rect rect)
+    {
+        var view = new Rect(0,0,rect.width-20,height);
+        Widgets.BeginScrollView(rect,ref scroll,view);
+        var list = new Listing_Standard();
+        list.Begin(view);
+        string T(string key) => ("LL17"+key).Translate();
+        void Scale(string key,ref int value,int min=1,int max=20)
+        {
+            list.Label(T(key)+"  "+value);
+            value = Mathf.RoundToInt(list.Slider(value,min,max));
+        }
+        foreach(var option in Enum.GetValues<KnowledgePreset>())
+            if(list.RadioButton(T("Preset"+option),Preset==option)) Preset=option;
+        list.Gap();
+        if(Preset==KnowledgePreset.Custom)
+        {
+            list.CheckboxLabeled(T("Templates"),ref Original);
+            list.CheckboxLabeled(T("Scenarios"),ref Hsk);
+            list.CheckboxLabeled(T("SkillBasedKnowledge"),ref SkillBasedKnowledge);
+            if(Skills)
+            {
+                foreach(var option in Enum.GetValues<SkillPolicy>())
+                    if(list.RadioButton(T("Policy"+option),Policy==option)) Policy=option;
+                list.Gap();
+                list.Label(T("SkillBasedKnowledgeDesc"));
+                for(int i=0;i<4;i++)
+                    Scale("Tier"+i,ref Levels[i],i==0?1:Levels[i-1]+1,i==3?20:Levels[i+1]-1);
+                list.Label(T("Literacy"));
+                Scale("Intellect",ref Intellectual);
+                Scale("Passion",ref Passion);
+                Scale("NoPassion",ref Ordinary);
+                Scale("Age",ref Age,13,25);
+            }
+        }
+        list.Label(T("Keep"));
+        if(list.ButtonText(T("Reset")))
+        {
+            Preset=KnowledgePreset.Custom;
+            Policy=SkillPolicy.Unlock;
+            Original=Hsk=SkillBasedKnowledge=true;
+            Levels=[5,10,15,20];
+            Intellectual=5; Passion=6; Ordinary=10; Age=18;
+        }
+        height=list.CurHeight+12;
+        list.End();
+        Widgets.EndScrollView();
+    }
+}

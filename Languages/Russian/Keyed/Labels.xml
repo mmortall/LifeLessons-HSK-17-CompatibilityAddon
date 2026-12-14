@@ -71,5 +71,25 @@
   <ProficiencyNeurotrainerDescription>Одноразовая доза механитов, передающая знания по конкретному предмету.\n\nМеханиты вводятся через глазницу. Попав в мозг, они перестраивают его участки, при необходимости превращаясь в нервную ткань.</ProficiencyNeurotrainerDescription>
   <ProficiencyNeurotrainerUsed>{USER_labelShort} осваивает тему «{2}» с помощью нейротренера «{1}».</ProficiencyNeurotrainerUsed>
   <LL17SkillBasedKnowledge>Начислять знания по навыкам</LL17SkillBasedKnowledge>
-  <LL17SkillBasedKnowledgeDesc>Включено по умолчанию. Навыки и интерес к ним могут давать знания и грамотность в дополнение к предысториям. Выключите, чтобы автоматически выдавать знания только по предысториям. Полученные знания и опыт сохраняются.</LL17SkillBasedKnowledgeDesc>
+  <LL17PresetOriginal>Только Life Lessons. Если хотя бы одного шаблона нет, обе предыстории ничего не дают.</LL17PresetOriginal>
+  <LL17PresetExtended>Life Lessons и сценарии HSK без начислений за навыки</LL17PresetExtended>
+  <LL17PresetCustom>Настроить источники знаний и правила навыков</LL17PresetCustom>
+  <LL17Templates>Учитывать готовые шаблоны Life Lessons</LL17Templates>
+  <LL17Scenarios>Учитывать сценарии HSK для предысторий без шаблона</LL17Scenarios>
+  <LL17PolicyMissing>Навыки как резерв, если для предыстории нет включённого правила</LL17PolicyMissing>
+  <LL17PolicyAdd>Прибавлять опыт к накопленному один раз за каждый порог</LL17PolicyAdd>
+  <LL17PolicyUnlock>Только полные открытия без частичного опыта</LL17PolicyUnlock>
+  <LL17PolicyReplace>Только минимумы по навыкам, игнорировать обе предыстории</LL17PolicyReplace>
+  <LL17SkillBasedKnowledgeDesc>Каждая ступень даёт знания по соответствующему навыку. По умолчанию строительство открывает базовый предмет на 5, продвинутый на 15. В режимах с опытом на 10 даётся 50% продвинутого предмета. Недоступные навыки исключены.</LL17SkillBasedKnowledgeDesc>
+  <LL17Tier0>Первая ступень</LL17Tier0>
+  <LL17Tier1>Вторая ступень</LL17Tier1>
+  <LL17Tier2>Третья ступень</LL17Tier2>
+  <LL17Tier3>Четвёртая ступень</LL17Tier3>
+  <LL17Literacy>Для грамотности нужен умственный труд либо с указанного возраста любой подходящий навык. Огонёк влияет только на порог грамотности.</LL17Literacy>
+  <LL17Intellect>Умственный труд в любом возрасте</LL17Intellect>
+  <LL17Passion>Навык с огоньком</LL17Passion>
+  <LL17NoPassion>Любой навык</LL17NoPassion>
+  <LL17Age>Возраст для проверки других навыков</LL17Age>
+  <LL17Keep>Полученные знания и опыт сохраняются. После изменения настроек загрузите сохранение заново.</LL17Keep>
+  <LL17Reset>Восстановить настройки по умолчанию</LL17Reset>
 </LanguageData>

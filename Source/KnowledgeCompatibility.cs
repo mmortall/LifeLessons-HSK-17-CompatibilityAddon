@@ -9,10 +9,43 @@ namespace LifeLessonsHskAddon;
 // Own compatibility policy; original dependency remains unchanged on disk.
 internal static class KnowledgeCompatibility
 {
-    private sealed class AssignmentState { public int Version; public bool Loaded; }
+    private sealed class AssignmentState { public int Version; public bool Loaded, Legacy; public Dictionary<string,float>? Paid; }
     private static readonly ConditionalWeakTable<object, AssignmentState> states = new();
     private static System.Reflection.Assembly dependency = null!;
-    internal static bool SkillBasedKnowledgeEnabled { get; set; } = true;
+    internal static float Credited(object component,string name) =>
+        states.GetOrCreateValue(component).Paid?.GetValueOrDefault(name) ?? 0;
+    internal static KnowledgeSettings Options = new();
+    internal static bool SkillBasedKnowledgeEnabled
+    {
+        get => Options.Skills;
+        set => Options.SkillBasedKnowledge = value;
+    }
+    internal static object? Template(BackstoryDef b) =>
+        Read(b.modExtensions?.FirstOrDefault(e=>e.GetType()==Type("BackstoryProficiencyExtension")),"template");
+    private static bool Missing(BackstoryDef b) => Template(b) != null ? !Options.Templates :
+        !Options.Scenarios || !Scenarios.Rules.ContainsKey(b.defName);
+    internal static ThingComp? ElderComp(Pawn pawn) =>
+        pawn.AllComps.FirstOrDefault(c=>c.GetType().FullName=="ElderhoodBackstory.CompElderhoodBackstory");
+    private static IEnumerable<BackstoryDef> Stories(Pawn pawn)
+    {
+        foreach(var b in pawn.story.AllBackstories) yield return b;
+        if(Options.Scenarios && Read(ElderComp(pawn),"elderhood") is BackstoryDef elder &&
+            !pawn.story.AllBackstories.Contains(elder)) yield return elder;
+    }
+    private static void ElderChanged(ThingComp __instance)
+    {
+        if (!Options.Scenarios || Scribe.mode!=LoadSaveMode.Inactive ||
+            __instance.parent is not Pawn pawn || Component(pawn) is not {} comp ||
+            states.GetOrCreateValue(comp).Version<2 || Read(__instance,"elderhood") is not BackstoryDef elder) return;
+        GrantScenario(comp,elder);
+    }
+    private static void GrantScenario(object component,BackstoryDef story)
+    {
+        if (Options.Scenarios && Template(story)==null && Scenarios.Rules.TryGetValue(story.defName,out var names))
+            foreach(var def in Definitions.Where(d=>names.Contains(d.defName))) Grant(component,def);
+    }
+    private static bool HasGap(Pawn pawn) => pawn.story is null || !Stories(pawn).Any() ||
+        Stories(pawn).Any(Missing);
     private static Type Type(string name) => dependency.GetType("LifeLessons." + name)!;
     private static object? Read(object? instance,string name) => instance is null ? null : AccessTools.Field(instance.GetType(),name)?.GetValue(instance);
     private static void Write(object instance,string name,object? value) => AccessTools.Field(instance.GetType(),name).SetValue(instance,value);
@@ -42,6 +75,9 @@ internal static class KnowledgeCompatibility
     internal static void Install(Harmony harmony, System.Reflection.Assembly assembly)
     {
         dependency = assembly;
+        var elder=AppDomain.CurrentDomain.GetAssemblies().FirstOrDefault(a=>a.GetName().Name=="ElderhoodBackstory")
+            ?.GetType("ElderhoodBackstory.CompElderhoodBackstory")?.GetProperty("Elderhood")?.SetMethod;
+        if(elder!=null) harmony.Patch(elder,postfix:new HarmonyMethod(typeof(KnowledgeCompatibility),nameof(ElderChanged)));
         harmony.Patch(AccessTools.Method(Type("ProficiencyResolver"),"ResolveForPawn"), prefix: new HarmonyMethod(typeof(KnowledgeCompatibility),nameof(Resolve)));
         harmony.Patch(AccessTools.Method(Type("ProficiencyComp"),"Initialize"), postfix: new HarmonyMethod(typeof(KnowledgeCompatibility),nameof(Initialized)));
         harmony.Patch(AccessTools.Method(Type("ProficiencyComp"),"PostExposeData"), postfix: new HarmonyMethod(typeof(KnowledgeCompatibility),nameof(Expose)));
@@ -58,18 +94,18 @@ internal static class KnowledgeCompatibility
     private static bool Resolve(Pawn __0, object __1)
     {
         AssignBackgrounds(__0,__1,rolls:!states.GetOrCreateValue(__1).Loaded);
-        states.GetOrCreateValue(__1).Version = 1;
+        states.GetOrCreateValue(__1).Version = 2;
         return false;
     }
     private static void Initialized(object __instance)
     {
         if (__instance is not ThingComp { parent: Pawn pawn } || pawn.story is null) return;
         var state = states.GetOrCreateValue(__instance);
-        if (state.Version == 0)
+        if (state.Version < 2)
         {
             // Old saves recover guaranteed background grants, without rerolling old random grants.
             AssignBackgrounds(pawn,__instance,rolls:!state.Loaded);
-            state.Version = 1;
+            state.Version = 2;
         }
         ApplySkillFloor(pawn,__instance);
     }
@@ -78,16 +114,23 @@ internal static class KnowledgeCompatibility
         var state = states.GetOrCreateValue(__instance);
         if (Scribe.mode == LoadSaveMode.LoadingVars) state.Loaded = true;
         Scribe_Values.Look(ref state.Version,"hskAddonKnowledgeVersion",0);
+        if(Scribe.mode==LoadSaveMode.LoadingVars) state.Legacy=state.Version<2;
+        Scribe_Collections.Look(ref state.Paid,"llHskSkillCredit",LookMode.Value,LookMode.Value);
         if (Scribe.mode == LoadSaveMode.PostLoadInit) Initialized(__instance);
     }
     private static void AssignBackgrounds(Pawn pawn, object component, bool rolls)
     {
-        if (pawn.story is null) return;
-        foreach (var background in pawn.story.AllBackstories)
+        if (pawn.story is null || Options.IgnoreStories) return;
+        if (Options.Preset == KnowledgePreset.Original && HasGap(pawn)) return;
+        foreach (var background in Stories(pawn))
         {
-            var extension = background.modExtensions?.FirstOrDefault(e=>e.GetType() == Type("BackstoryProficiencyExtension"));
-            var template = Read(extension,"template");
-            if (template is null) continue; // One unknown background must not suppress the other.
+            var template = Template(background);
+            if (template is null)
+            {
+                GrantScenario(component,background);
+                continue;
+            }
+            if (!Options.Templates) continue;
             foreach (var definition in (Read(template,"proficiencies") as IEnumerable)?.Cast<Def>() ?? []) Grant(component,definition);
             if (!rolls) continue;
             Rand.PushState(pawn.thingIDNumber ^ GenText.StableStringHash(background.defName));
@@ -116,6 +159,7 @@ internal static class KnowledgeCompatibility
     internal static void ApplySkillFloor(Pawn pawn, object component)
     {
         if (!SkillBasedKnowledgeEnabled || pawn.skills is null || !pawn.RaceProps.Humanlike) return;
+        if (Options.Policy == SkillPolicy.Missing && !HasGap(pawn)) return;
         var definitions = Definitions.ToDictionary(d=>d.defName);
         var minimum = new Dictionary<Def,float>();
         void Include(string name, float share)
@@ -126,25 +170,28 @@ internal static class KnowledgeCompatibility
         if (QualifiesForLiteracy(pawn)) Include("ReadingWriting",1);
         foreach (var skill in pawn.skills.skills)
         {
-            if (skill.Level < 5 || skill.TotallyDisabled) continue;
+            if (skill.Level < Options.Levels[0] || skill.TotallyDisabled) continue;
+            int tier = Options.Levels.Count(level=>skill.Level>=level);
             if (skill.def.defName is "Melee" or "Shooting")
             {
                 // Both combat skills overlap. Neither produces a trained medic.
-                Include("FirstAid",Math.Min(4,skill.Level / 5) * .125f);
+                Include("FirstAid",tier * .125f);
                 continue;
             }
             foreach (var floor in floors)
             {
-                if (skill.def.defName != floor.Skill || skill.Level < floor.Level) continue;
+                if (skill.def.defName != floor.Skill || tier * 5 < floor.Level) continue;
                 if (definitions.ContainsKey(floor.Subject)) Include(floor.Subject,floor.Share);
                 else if (floor.Alternate != null) Include(floor.Alternate,floor.AlternateShare);
             }
         }
-        foreach (var pair in minimum) Grant(component,pair.Key,pair.Value);
+        foreach (var pair in minimum)
+            if (pair.Value >= 1 || Options.Policy != SkillPolicy.Unlock)
+                Grant(component,pair.Key,pair.Value);
     }
     internal static bool QualifiesForLiteracy(Pawn pawn) => pawn.RaceProps.Humanlike && pawn.skills is not null &&
-        (pawn.skills.skills.Any(s=>s.def == SkillDefOf.Intellectual && s.Level >= 5 && !s.TotallyDisabled) ||
-         pawn.ageTracker.AgeBiologicalYears >= 18 && pawn.skills.skills.Any(s=>!s.TotallyDisabled && (s.Level >= 10 || s.Level >= 6 && s.passion != Passion.None)));
+        (pawn.skills.skills.Any(s=>s.def == SkillDefOf.Intellectual && s.Level >= Options.Intellectual && !s.TotallyDisabled) ||
+         pawn.ageTracker.AgeBiologicalYears >= Options.Age && pawn.skills.skills.Any(s=>!s.TotallyDisabled && (s.Level >= Options.Ordinary || s.Level >= Options.Passion && s.passion != Passion.None)));
     private static void Grant(object component, Def definition, float? share=null)
     {
         if (share is null)
@@ -161,11 +208,21 @@ internal static class KnowledgeCompatibility
         }
         if (share == 1) { AccessTools.Property(record.GetType(),"Complete").SetValue(record,true); return; }
         if (AccessTools.Property(record.GetType(),"Complete").GetValue(record) is true) return;
+        var state=states.GetOrCreateValue(component);
+        float prior=Credited(component,definition.defName);
+        var paid=state.Paid ??= new();
+        // A pre-ledger save may already include the entire original skill floor.
+        bool additive=Options.Policy==SkillPolicy.Add && (!state.Loaded || paid.ContainsKey(definition.defName) || !state.Legacy);
+        paid[definition.defName]=Math.Max(prior,share.Value);
+        bool complete=true;
         foreach(var pair in new[]{("practicalXpEarned","costPractical"),("theoreticalXpEarned","costTheoretical")})
         {
             float current = (float)Read(record,pair.Item1)!;
-            float minimum = Convert.ToSingle(Read(definition,pair.Item2)) * share.Value;
+            float cost = Convert.ToSingle(Read(definition,pair.Item2));
+            float minimum = additive ? Math.Min(cost,current+cost*Math.Max(0,share.Value-prior)) : cost*share.Value;
             if(current < minimum) Write(record,pair.Item1,minimum);
+            if(Math.Max(current,minimum)<cost) complete=false;
         }
+        if(complete) AccessTools.Property(record.GetType(),"Complete").SetValue(record,true);
     }
 }

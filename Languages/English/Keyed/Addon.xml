@@ -5,5 +5,25 @@
   <LL17Classroom>Classroom effectiveness</LL17Classroom>
   <LL17ClassroomDesc>The learning effectiveness factor of this classroom.</LL17ClassroomDesc>
   <LL17SkillBasedKnowledge>Grant knowledge from skills</LL17SkillBasedKnowledge>
-  <LL17SkillBasedKnowledgeDesc>Enabled by default. Skills and passions can grant knowledge and literacy in addition to backstories. Turn this off to use backstories alone for automatic grants. Existing knowledge and experience are kept.</LL17SkillBasedKnowledgeDesc>
+  <LL17PresetOriginal>Life Lessons only. A missing template cancels both backgrounds.</LL17PresetOriginal>
+  <LL17PresetExtended>Life Lessons and HSK scenarios, without skill grants</LL17PresetExtended>
+  <LL17PresetCustom>Custom sources and skill rules</LL17PresetCustom>
+  <LL17Templates>Use existing Life Lessons templates</LL17Templates>
+  <LL17Scenarios>Use HSK scenarios for stories without templates</LL17Scenarios>
+  <LL17PolicyMissing>Use skills only if a background has no enabled rule</LL17PolicyMissing>
+  <LL17PolicyAdd>Add skill XP to existing progress once per threshold</LL17PolicyAdd>
+  <LL17PolicyUnlock>Unlock complete subjects only, without partial XP</LL17PolicyUnlock>
+  <LL17PolicyReplace>Use skill minimums only, ignoring both backgrounds</LL17PolicyReplace>
+  <LL17SkillBasedKnowledgeDesc>Each tier adds subjects for the corresponding skill. By default Construction unlocks basic building at 5 and advanced at 15. Partial modes also give 50% advanced progress at 10. Disabled skills do not count.</LL17SkillBasedKnowledgeDesc>
+  <LL17Tier0>First tier</LL17Tier0>
+  <LL17Tier1>Second tier</LL17Tier1>
+  <LL17Tier2>Third tier</LL17Tier2>
+  <LL17Tier3>Fourth tier</LL17Tier3>
+  <LL17Literacy>Literacy requires Intellectual or, from the age below, any qualifying skill. Passion lowers the threshold only.</LL17Literacy>
+  <LL17Intellect>Intellectual at any age</LL17Intellect>
+  <LL17Passion>Skill with passion</LL17Passion>
+  <LL17NoPassion>Any skill</LL17NoPassion>
+  <LL17Age>Minimum age for the skill alternative</LL17Age>
+  <LL17Keep>Existing knowledge and XP are kept. Restart or reload after changing settings.</LL17Keep>
+  <LL17Reset>Restore defaults</LL17Reset>
 </LanguageData>

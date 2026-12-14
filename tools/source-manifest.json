@@ -27,6 +27,8 @@
   "README.md",
   "Source/ApiBridges.cs",
   "Source/CompatibilityAddon.cs",
+  "Source/KnowledgeSettings.cs",
+  "Source/Scenarios.cs",
   "Source/DefinitionGuards.cs",
   "Source/ExplicitBridges.cs",
   "Source/FieldBridges.cs",
@@ -53,6 +55,7 @@
   "Source/KnowledgeCompatibility.cs",
   "Source/KnowledgeChecks.cs",
   "docs/KNOWLEDGE.md",
+  "docs/SCENARIOS.md",
   "docs/evidence/knowledge-2026-12-14.json",
   "docs/REVIEW.md"
 ]

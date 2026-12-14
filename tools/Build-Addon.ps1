@@ -21,7 +21,7 @@ New-Item -ItemType Directory -Force -Path "$stage/Assemblies" | Out-Null
 foreach ($directory in @('About','Languages')) { Copy-Item -LiteralPath (Join-Path $repo $directory) -Destination $stage -Recurse }
 foreach ($file in @('README.md','LICENSE')) { Copy-Item -LiteralPath (Join-Path $repo $file) -Destination $stage }
 New-Item -ItemType Directory -Path "$stage/docs" | Out-Null
-foreach ($file in @('DISTRIBUTION.md','INSTALL-RU.md','KNOWLEDGE.md')) { Copy-Item -LiteralPath (Join-Path $repo "docs/$file") -Destination "$stage/docs/" }
+foreach ($file in @('DISTRIBUTION.md','INSTALL-RU.md','KNOWLEDGE.md','SCENARIOS.md')) { Copy-Item -LiteralPath (Join-Path $repo "docs/$file") -Destination "$stage/docs/" }
 Copy-Item -LiteralPath (Join-Path $build 'bin/LifeLessonsHskAddon.dll') -Destination "$stage/Assemblies/"
 $archive = Join-Path $out 'LifeLessons-HSK-17-CompatibilityAddon-candidate.zip'
 if (Test-Path -LiteralPath $archive) { throw "Archive already exists: $archive" }

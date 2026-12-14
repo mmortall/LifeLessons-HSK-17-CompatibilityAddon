@@ -45,9 +45,9 @@ The original assembly's `1.4` folder is part of the unchanged 1.2.6 release; do 
 
 ## Knowledge compatibility
 
-**Mod settings → Life Lessons HSK 1.7 Compatibility Addon → Grant knowledge from skills** is enabled by default. Disable it for automatic grants from backstories alone. Childhood and adulthood are evaluated independently in both modes. Backgrounds without a Life Lessons template contribute no grants. Existing knowledge and XP are kept.
+Open **Mod settings → Life Lessons HSK 1.7 Compatibility Addon**. The default uses existing Life Lessons templates, [151 individual HSK profile scenarios](docs/SCENARIOS.md) for uncovered stories and complete skill unlocks only. Construction 10 grants ordinary construction without advanced XP. At 15 it grants advanced construction. Passion changes the literacy threshold only.
 
-All 12 skills are covered. Disabled skills are excluded. Shared credits use the highest floor. [Ten review rounds](https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon/blob/main/docs/REVIEW.md). Background knowledge is combined with actual skill levels, including unsupported backstories. Literacy fallback requires Intellectual ≥5, or an adult aged 18+ with any skill ≥10, or an adult aged 18+ with passion in any skill ≥6. Age alone does not grant literacy. Construction 5 grants ordinary construction; 10 adds half of advanced construction; 15 completes advanced construction; 20 adds engineering. Existing saves recover missing guaranteed knowledge without losing learned subjects or rerolling old random grants. See [policy, full skill mapping and limitations](docs/KNOWLEDGE.md).
+Choose strict Life Lessons coverage, extended backstories alone, or a custom combination. Skill modes include missing-rule fallback, additive XP, full unlocks and skills alone. Four skill thresholds and literacy requirements are adjustable. Existing learned subjects and XP are retained. [Rules and skill table](docs/KNOWLEDGE.md) · [Настройки на русском](docs/INSTALL-RU.md).
 
 ## Build and verification
 
