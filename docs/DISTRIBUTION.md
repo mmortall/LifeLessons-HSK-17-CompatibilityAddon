@@ -14,7 +14,7 @@ The old private project was force-pushed to a clean root, but GitHub still serve
 
 ## Publishing addon builds
 
-The separately compiled LifeLessonsHskAddon.dll and its allowlisted mod ZIP contain only our addon code and localization and may be distributed under this addon''s MIT license. This does not authorize distribution of the original or rebuilt LifeLessons.dll, decompiled source, original assets or TheLoneTec replacement data. Players install the unchanged original dependency separately.
+The separately compiled LifeLessonsHskAddon.dll and its allowlisted mod ZIP contain only our addon code and localization and may be distributed under this addon's MIT license. This does not authorize distribution of the original or rebuilt LifeLessons.dll, decompiled source, original assets or TheLoneTec replacement data. Players install the unchanged original dependency separately.
 
 ## Remaining acceptance gates
 
