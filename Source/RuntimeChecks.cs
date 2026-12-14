@@ -61,11 +61,13 @@ public sealed class RuntimeChecks : GameComponent
             if (reloadRequested)
             {
                 RuntimeBehaviorChecks.AfterLoad();
+                KnowledgeChecks.AfterLoad();
                 File.WriteAllText(Path.Combine(GenFilePaths.SaveDataFolderPath,"llhsk-reload-passed.txt"),"PASS" );
                 Log.Message("[LL-HSK-QA] Save/reload acceptance passed.");
             }
             else
             {
+                KnowledgeChecks.BeforeSave();
                 RuntimeBehaviorChecks.BeforeSave(pawns[0],definitions);
                 GameDataSaveLoader.SaveGame("LL-HSK-addon-runtime");
                 if(!File.Exists(GenFilePaths.FilePathForSavedGame("LL-HSK-addon-runtime"))) throw new IOException("QA save was not created");

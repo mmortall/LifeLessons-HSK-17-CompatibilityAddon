@@ -49,5 +49,9 @@
   "Source/RuntimeBehaviorChecks.cs",
   "Source/CacheScanGuards.cs",
   "docs/evidence/runtime-2026-12-14.json",
-  "docs/INSTALL-RU.md"
+  "docs/INSTALL-RU.md",
+  "Source/KnowledgeCompatibility.cs",
+  "Source/KnowledgeChecks.cs",
+  "docs/KNOWLEDGE.md",
+  "docs/evidence/knowledge-2026-12-14.json"
 ]

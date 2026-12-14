@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "target": "Waylith RimWorld 1.7.5028rev893 / HSK Alpha",
+  "knowledgeSourceSha256": "f46a3408321b5eb8fc65875259fb8e6e61679d41784f995b6283e7f79db4277c",
+  "runtimeVerifiedAddonDllSha256": "527c14402490e1c28f7764be55c47e2cf4237a576b718aef1e240cfae4989f08",
+  "releasePackageSha256": "2c4161f6c40a9f0e6350946bfa3040dcf5c190459ce83977766e91180c02b068",
+  "publicOriginalModRun": {
+    "fixture": "knowledge-clean-original",
+    "colonists": 3,
+    "knowledgeAssertions": 54,
+    "priorRuntimeAssertions": 10,
+    "saveReloadPassed": true,
+    "observedErrors": {
+      "total": 10,
+      "missingVulkanManifests": 8,
+      "HSKMoreBalanceStratum": 2,
+      "LifeLessonsOrAddon": 0
+    }
+  },
+  "existingPrivateContentSave": {
+    "colonists": 3,
+    "constructionLevels": [
+      9,
+      5,
+      10
+    ],
+    "readingMethodTrue": 3,
+    "bedKnowledgeQualified": 3,
+    "coldReloadPassed": true,
+    "recordAndXpComparison": {
+      "existingRecordIssues": [],
+      "pawns": [
+        {
+          "construction": 9,
+          "beforeRecords": 16,
+          "afterRecords": 18,
+          "literate": true,
+          "builder": true
+        },
+        {
+          "construction": 5,
+          "beforeRecords": 0,
+          "afterRecords": 7,
+          "literate": true,
+          "builder": true
+        },
+        {
+          "construction": 10,
+          "beforeRecords": 4,
+          "afterRecords": 10,
+          "literate": true,
+          "builder": true
+        }
+      ],
+      "originalFilesChecked": 427,
+      "originalMismatches": []
+    },
+    "cleanSaveReloadStatus": "Cold reload and real CanRead/Bed qualification passed separately. Additional hidden same-process legacy replay did not complete after first update; not counted as passed.",
+    "postGuardStartupErrors": {
+      "total": 10,
+      "missingVulkanManifests": 8,
+      "HSKMoreBalanceStratum": 2,
+      "LifeLessonsOrAddon": 0
+    }
+  },
+  "policy": {
+    "literacy": "Intellectual >=5, or age >=18 and (any skill >=10 or passion in any skill >=6)",
+    "construction": {
+      "5": "Construction",
+      "10": "50% practical and theoretical AdvancedConstruction XP",
+      "15": "AdvancedConstruction",
+      "20": "Engineering"
+    },
+    "skillGrantsDoNotAutoCompletePrerequisites": true,
+    "backgroundRecoveryDoesNotRerollOldRandomGrants": true
+  },
+  "buildChecks": [
+    "Local game reference compilation: zero warnings/errors",
+    "NuGet reference compilation: zero warnings/errors",
+    "27 allowlisted package files; 21 XML; only own DLL",
+    "Forbidden original DLL, reconstruction JSON, traversal and duplicate entry rejected"
+  ],
+  "unverified": [
+    "Actual multi-tick bed construction job, production bills and classroom lessons",
+    "Migration from private rebuilt content tree to unchanged upstream content",
+    "Rendered UI and screenshots",
+    "Additional same-process legacy replay with final QA frame scheduling; separate cold reload passed"
+  ]
+}

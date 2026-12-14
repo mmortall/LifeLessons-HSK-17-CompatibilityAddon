@@ -43,6 +43,10 @@ RimWorld/Mods/LifeLessonsHskAddon/Assemblies/LifeLessonsHskAddon.dll
 
 The original assembly's `1.4` folder is part of the unchanged 1.2.6 release; do not rename it or merge the two mods. TheLoneTec replacement content is not required by this addon, is not bundled, and remains unverified. This candidate has passed isolated startup and save/reload checks; full classroom teaching and real production jobs remain unverified.
 
+## Knowledge compatibility
+
+Background knowledge is combined with actual skill levels, including unsupported backstories. Literacy fallback requires Intellectual ≥5, or an adult aged 18+ with any skill ≥10, or an adult aged 18+ with passion in any skill ≥6. Age alone does not grant literacy. Construction 5 grants ordinary construction; 10 adds half of advanced construction; 15 completes advanced construction; 20 adds engineering. Existing saves recover missing guaranteed knowledge without losing learned subjects or rerolling old random grants. See [policy, full skill mapping and limitations](docs/KNOWLEDGE.md).
+
 ## Build and verification
 
 Use .NET SDK 10 and PowerShell 7:

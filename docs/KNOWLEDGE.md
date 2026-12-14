@@ -1,0 +1,43 @@
+# Mixed starting knowledge and skill floors
+
+The addon preserves Life Lessons background grants and adds a minimum knowledge floor from actual pawn skill levels. This is an intentional HSK balance policy, not a claim about upstream design. Original Life Lessons files remain unchanged.
+
+## Assignment and recovery
+
+- Each supported childhood/adulthood is processed separately. An unsupported background no longer cancels grants from the supported one.
+- Literacy fallback requires Intellectual >=5, or age >=18 plus any skill >=10, or age >=18 plus Minor/Major passion in any skill >=6. Age alone never grants literacy. Explicit background literacy and existing learned literacy are preserved. There is no random literacy grant when these conditions are false.
+- Actual skill levels count, including with unsupported backgrounds. Grants are cumulative and require the target proficiency to exist in the loaded tree.
+- Background grants retain upstream prerequisite handling. Skill-based grants complete only the mapped subject: practical competence does not silently grant reading, mathematics, electronics or an entire prerequisite tree.
+- Skill gains crossing any level boundary update knowledge immediately, including passion/literacy threshold 6. Initialize also reconciles levels when loading/spawning.
+- Existing saves recover guaranteed background grants and skill floors. Existing records and XP are retained; old random background rolls are not rerolled. A saved per-pawn marker prevents repeated background recovery.
+- New pawn random grants use a pawn/background seed and a private copy of weighted choices. Shared definitions are never depleted, and empty/invalid weighted choices are skipped.
+
+## Skill mapping
+
+Only subjects available in the loaded Life Lessons tree are granted. A dash means no additional mapped subject at that tier; it does not invent a missing qualification. Alternate HSK content remains an external dependency.
+
+| Actual skill | 5 | 10 | 15 | 20 |
+| --- | --- | --- | --- | --- |
+| Construction | Construction | 50% practical + theoretical XP in AdvancedConstruction | AdvancedConstruction complete | Engineering |
+| Crafting | BasicFabrication | Smithing | AdvancedFabrication | Machining |
+| Mining | Geology | Mineralogy | AdvancedGeology | — |
+| Plants | PlantCare | Cultivation | Biology | Hydroponics |
+| Medicine | FirstAid | AdvancedFirstAid | Medical | GeneralSurgery |
+| Cooking | Cooking | SkilledCooking | Baking | PressureCooking |
+| Intellectual | BasicMathematics | BasicScience | AdvancedMathematics | AdvancedScience |
+| Social | Speaking | — | — | — |
+| Artistic | Artisan | — | — | — |
+
+Construction 10 thus guarantees ordinary construction and starts advanced construction halfway. It does **not** mark advanced construction complete or grant its electronics prerequisites. Those prerequisites still apply to further learning. At level 15, AdvancedConstruction itself is complete; at 20, Engineering itself is complete. These practical skill grants do not auto-complete their theoretical prerequisites. ShipBuilding, all medical specialties, exotic physics and every manufacturing specialty are not automatically awarded from one high skill.
+
+Half-credit is a floor: it never reduces an existing record, completes a subject by itself, or resets earned XP/daily XP counters. Losing skill levels does not remove previously acquired knowledge.
+
+## Scope
+
+These mappings address knowledge checks. They do not bypass disabled work types, missing materials, research, reachability, health, ideology or other construction rules. A qualified pawn can still be unable to build for those reasons.
+
+The current private rebuilt installation has a different content tree from unchanged 1.2.6. A local repair using this same independent source can be applied there without publishing or replacing the legacy DLL. Switching that save to the original mod is a separate migration, not part of this repair.
+
+## Validation
+
+See [recorded runtime evidence](https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon/blob/main/docs/evidence/knowledge-2026-12-14.json). New-colony testing exercises real game pawn generation, unsupported backgrounds, early component access, construction boundaries, literacy boundaries, skill learning, unchanged random choices, empty random options and save/reload. The existing private-content save was tested separately; it is not evidence that the save can be switched to unchanged upstream content.
