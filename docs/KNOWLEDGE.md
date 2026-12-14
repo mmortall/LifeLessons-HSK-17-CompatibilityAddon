@@ -19,18 +19,23 @@ Only subjects available in the loaded Life Lessons tree are granted. A dash mean
 | Actual skill | 5 | 10 | 15 | 20 |
 | --- | --- | --- | --- | --- |
 | Construction | Construction | 50% practical + theoretical XP in AdvancedConstruction | AdvancedConstruction complete | Engineering |
-| Crafting | BasicFabrication | Smithing | AdvancedFabrication | Machining |
-| Mining | Geology | Mineralogy | AdvancedGeology | — |
-| Plants | PlantCare | Cultivation | Biology | Hydroponics |
-| Medicine | FirstAid | AdvancedFirstAid | Medical | GeneralSurgery |
-| Cooking | Cooking | SkilledCooking | Baking | PressureCooking |
+| Crafting | BasicFabrication | Smithing | AdvancedFabrication | Machining or Mechanics |
+| Mining | Geology | Mineralogy | AdvancedGeology | 50% Hydrogeology |
+| Plants | PlantCare | Cultivation or 25% Biology | Fertilization or 50% Biology | 50% Hydroponics or 75% Biology |
+| Animals | 50% Ecology or 12.5% Biology | Ecology or 25% Biology | 50% Biology | 75% Biology |
+| Melee | 12.5% FirstAid | 25% FirstAid | 37.5% FirstAid | 50% FirstAid |
+| Shooting | 12.5% FirstAid | 25% FirstAid | 37.5% FirstAid | 50% FirstAid |
+| Medicine | FirstAid | AdvancedFirstAid or 50% Medical | Medical | 50% GeneralSurgery |
+| Cooking | Cooking | SkilledCooking | Baking | 50% PressureCooking |
 | Intellectual | BasicMathematics | BasicScience | AdvancedMathematics | AdvancedScience |
 | Social | Speaking | — | — | — |
-| Artistic | Artisan | — | — | — |
+| Artistic | 50% BasicFabrication | Artisan or BasicFabrication | 50% Glassworking | — |
+
+The second option applies only if the first subject is absent. Percentages set a minimum in each XP pool. Overlapping subjects use the highest minimum. They never add together. Disabled skills do not supply automatic grants or literacy. Explicit background knowledge, including its prerequisites, remains independent. Skill and passion changes from traits count through the game's skill records. There is no second bonus for a trait name.
 
 Construction 10 thus guarantees ordinary construction and starts advanced construction halfway. It does **not** mark advanced construction complete or grant its electronics prerequisites. Those prerequisites still apply to further learning. At level 15, AdvancedConstruction itself is complete; at 20, Engineering itself is complete. These practical skill grants do not auto-complete their theoretical prerequisites. ShipBuilding, all medical specialties, exotic physics and every manufacturing specialty are not automatically awarded from one high skill.
 
-Half-credit is a floor: it never reduces an existing record, completes a subject by itself, or resets earned XP/daily XP counters. Losing skill levels does not remove previously acquired knowledge.
+Partial credit is a floor: it never reduces an existing record, completes a subject by itself, or resets earned XP/daily XP counters. Losing skill levels does not remove previously acquired knowledge.
 
 ## Scope
 
@@ -38,6 +43,6 @@ These mappings address knowledge checks. They do not bypass disabled work types,
 
 The current private rebuilt installation has a different content tree from unchanged 1.2.6. A local repair using this same independent source can be applied there without publishing or replacing the legacy DLL. Switching that save to the original mod is a separate migration, not part of this repair.
 
-## Validation
+## Earlier validation (alpha.2)
 
 See [recorded runtime evidence](https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon/blob/main/docs/evidence/knowledge-2026-12-14.json). New-colony testing exercises real game pawn generation, unsupported backgrounds, early component access, construction boundaries, literacy boundaries, skill learning, unchanged random choices, empty random options and save/reload. The existing private-content save was tested separately; it is not evidence that the save can be switched to unchanged upstream content.

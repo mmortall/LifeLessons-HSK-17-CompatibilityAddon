@@ -15,23 +15,28 @@ internal static class KnowledgeCompatibility
     private static Type Type(string name) => dependency.GetType("LifeLessons." + name)!;
     private static object? Read(object? instance,string name) => instance is null ? null : AccessTools.Field(instance.GetType(),name)?.GetValue(instance);
     private static void Write(object instance,string name,object? value) => AccessTools.Field(instance.GetType(),name).SetValue(instance,value);
-    private static readonly (string Skill, int Level, string Knowledge, bool Partial)[] floors =
+    // Per-skill minimum, never additive. The alternate subject is used only on smaller trees.
+    private static readonly (string Skill, int Level, string Subject, float Share, string? Alternate, float AlternateShare)[] floors =
     [
-        ("Construction",5,"Construction",false), ("Construction",10,"AdvancedConstruction",true),
-        ("Construction",15,"AdvancedConstruction",false), ("Construction",20,"Engineering",false),
-        ("Crafting",5,"BasicFabrication",false), ("Crafting",10,"Smithing",false),
-        ("Crafting",15,"AdvancedFabrication",false), ("Crafting",20,"Machining",false),
-        ("Mining",5,"Geology",false), ("Mining",10,"Mineralogy",false),
-        ("Mining",15,"AdvancedGeology",false),
-        ("Plants",5,"PlantCare",false), ("Plants",10,"Cultivation",false),
-        ("Plants",15,"Biology",false), ("Plants",20,"Hydroponics",false),
-        ("Medicine",5,"FirstAid",false), ("Medicine",10,"AdvancedFirstAid",false),
-        ("Medicine",15,"Medical",false), ("Medicine",20,"GeneralSurgery",false),
-        ("Cooking",5,"Cooking",false), ("Cooking",10,"SkilledCooking",false),
-        ("Cooking",15,"Baking",false), ("Cooking",20,"PressureCooking",false),
-        ("Intellectual",5,"BasicMathematics",false), ("Intellectual",10,"BasicScience",false),
-        ("Intellectual",15,"AdvancedMathematics",false), ("Intellectual",20,"AdvancedScience",false),
-        ("Social",5,"Speaking",false), ("Artistic",5,"Artisan",false)
+        ("Construction",5,"Construction",1,null,0), ("Construction",10,"AdvancedConstruction",.5f,null,0),
+        ("Construction",15,"AdvancedConstruction",1,null,0), ("Construction",20,"Engineering",1,null,0),
+        ("Crafting",5,"BasicFabrication",1,null,0), ("Crafting",10,"Smithing",1,null,0),
+        ("Crafting",15,"AdvancedFabrication",1,null,0), ("Crafting",20,"Machining",1,"Mechanics",1),
+        ("Mining",5,"Geology",1,null,0), ("Mining",10,"Mineralogy",1,null,0),
+        ("Mining",15,"AdvancedGeology",1,null,0), ("Mining",20,"Hydrogeology",.5f,null,0),
+        ("Plants",5,"PlantCare",1,null,0), ("Plants",10,"Cultivation",1,"Biology",.25f),
+        ("Plants",15,"Fertilization",1,"Biology",.5f), ("Plants",20,"Hydroponics",.5f,"Biology",.75f),
+        ("Animals",5,"Ecology",.5f,"Biology",.125f), ("Animals",10,"Ecology",1,"Biology",.25f),
+        ("Animals",15,"Biology",.5f,null,0), ("Animals",20,"Biology",.75f,null,0),
+        ("Medicine",5,"FirstAid",1,null,0), ("Medicine",10,"AdvancedFirstAid",1,"Medical",.5f),
+        ("Medicine",15,"Medical",1,null,0), ("Medicine",20,"GeneralSurgery",.5f,null,0),
+        ("Cooking",5,"Cooking",1,null,0), ("Cooking",10,"SkilledCooking",1,null,0),
+        ("Cooking",15,"Baking",1,null,0), ("Cooking",20,"PressureCooking",.5f,null,0),
+        ("Intellectual",5,"BasicMathematics",1,null,0), ("Intellectual",10,"BasicScience",1,null,0),
+        ("Intellectual",15,"AdvancedMathematics",1,null,0), ("Intellectual",20,"AdvancedScience",1,null,0),
+        ("Social",5,"Speaking",1,null,0),
+        ("Artistic",5,"BasicFabrication",.5f,null,0), ("Artistic",10,"Artisan",1,"BasicFabrication",1),
+        ("Artistic",15,"Glassworking",.5f,null,0)
     ];
     internal static void Install(Harmony harmony, System.Reflection.Assembly assembly)
     {
@@ -52,7 +57,6 @@ internal static class KnowledgeCompatibility
     private static bool Resolve(Pawn __0, object __1)
     {
         AssignBackgrounds(__0,__1,rolls:!states.GetOrCreateValue(__1).Loaded);
-        ApplySkillFloor(__0,__1);
         states.GetOrCreateValue(__1).Version = 1;
         return false;
     }
@@ -93,7 +97,7 @@ internal static class KnowledgeCompatibility
                     var weights = Read(roll,"weightedOptions") as IDictionary;
                     var options = (weights?.Keys.Cast<object>() ?? []).OfType<Def>()
                         .Select(d=>(Definition:d,Weight:Convert.ToInt32(weights![d]))).Where(o=>o.Weight>0).ToList();
-                    int count = Math.Min(Math.Max(0,(int)Read(roll,"rolls")!),options.Count);
+                    int count = (int)Read(roll,"rolls")!;
                     for (int attempt=0;attempt<count && options.Count>0;attempt++)
                     {
                         if (!Rand.Chance((float)Read(roll,"chancePerRoll")!)) continue;
@@ -110,22 +114,39 @@ internal static class KnowledgeCompatibility
     }
     internal static void ApplySkillFloor(Pawn pawn, object component)
     {
+        if (pawn.skills is null || !pawn.RaceProps.Humanlike) return;
         var definitions = Definitions.ToDictionary(d=>d.defName);
-        void Give(string name, bool partial=false) { if(definitions.TryGetValue(name,out var definition)) Grant(component,definition,partial,prerequisites:false); }
-        if (QualifiesForLiteracy(pawn)) Give("ReadingWriting");
-        if (pawn.skills is null) return;
-        foreach (var floor in floors)
+        var minimum = new Dictionary<Def,float>();
+        void Include(string name, float share)
         {
-            var skill = DefDatabase<SkillDef>.GetNamedSilentFail(floor.Skill);
-            if (skill is not null && pawn.skills.GetSkill(skill).Level >= floor.Level) Give(floor.Knowledge,floor.Partial);
+            if (definitions.TryGetValue(name,out var def))
+                minimum[def] = Math.Max(share,minimum.GetValueOrDefault(def));
         }
+        if (QualifiesForLiteracy(pawn)) Include("ReadingWriting",1);
+        foreach (var skill in pawn.skills.skills)
+        {
+            if (skill.Level < 5 || skill.TotallyDisabled) continue;
+            if (skill.def.defName is "Melee" or "Shooting")
+            {
+                // Both combat skills overlap. Neither produces a trained medic.
+                Include("FirstAid",Math.Min(4,skill.Level / 5) * .125f);
+                continue;
+            }
+            foreach (var floor in floors)
+            {
+                if (skill.def.defName != floor.Skill || skill.Level < floor.Level) continue;
+                if (definitions.ContainsKey(floor.Subject)) Include(floor.Subject,floor.Share);
+                else if (floor.Alternate != null) Include(floor.Alternate,floor.AlternateShare);
+            }
+        }
+        foreach (var pair in minimum) Grant(component,pair.Key,pair.Value);
     }
     internal static bool QualifiesForLiteracy(Pawn pawn) => pawn.RaceProps.Humanlike && pawn.skills is not null &&
-        (pawn.skills.GetSkill(SkillDefOf.Intellectual).Level >= 5 ||
-         pawn.ageTracker.AgeBiologicalYears >= 18 && pawn.skills.skills.Any(s=>s.Level >= 10 || s.Level >= 6 && s.passion != Passion.None));
-    private static void Grant(object component, Def definition, bool partial=false, bool prerequisites=true)
+        (pawn.skills.skills.Any(s=>s.def == SkillDefOf.Intellectual && s.Level >= 5 && !s.TotallyDisabled) ||
+         pawn.ageTracker.AgeBiologicalYears >= 18 && pawn.skills.skills.Any(s=>!s.TotallyDisabled && (s.Level >= 10 || s.Level >= 6 && s.passion != Passion.None)));
+    private static void Grant(object component, Def definition, float? share=null)
     {
-        if (!partial && prerequisites)
+        if (share is null)
         {
             AccessTools.Method(component.GetType(),"TryGainProficiency").Invoke(component,[definition,true]);
             return;
@@ -137,12 +158,12 @@ internal static class KnowledgeCompatibility
             record = Activator.CreateInstance(Type("ProficiencyRecord"),[definition,false])!;
             records.Add(record);
         }
-        if (!partial) { AccessTools.Property(record.GetType(),"Complete").SetValue(record,true); return; }
+        if (share == 1) { AccessTools.Property(record.GetType(),"Complete").SetValue(record,true); return; }
         if (AccessTools.Property(record.GetType(),"Complete").GetValue(record) is true) return;
         foreach(var pair in new[]{("practicalXpEarned","costPractical"),("theoreticalXpEarned","costTheoretical")})
         {
             float current = (float)Read(record,pair.Item1)!;
-            float minimum = Convert.ToSingle(Read(definition,pair.Item2)) * 0.5f;
+            float minimum = Convert.ToSingle(Read(definition,pair.Item2)) * share.Value;
             if(current < minimum) Write(record,pair.Item1,minimum);
         }
     }

@@ -36,6 +36,8 @@ internal static class KnowledgeChecks
         AccessTools.Method(component.GetType(),"Initialize").Invoke(component,null);
         Require(Complete(component,"Speaking") && Complete(component,"ReadingWriting"),"known childhood survives unknown adulthood and early getter");
         pawn.story.Childhood=new BackstoryDef {defName="LLHSK_QA_UnknownChild",slot=BackstorySlot.Childhood,spawnCategories=[]};
+        pawn.story.traits.allTraits.Clear();
+        pawn.Notify_DisabledWorkTypesChanged();
         foreach(int level in new[]{0,4,5,9,10,14,15,19,20})
         {
             component=Reset(pawn,level);
@@ -61,6 +63,31 @@ internal static class KnowledgeChecks
             Require(Complete(component,"ReadingWriting")==example.Item5,$"literacy intellect={example.Item1}, skill={example.Item2}, passion={example.Item3}, age={example.Item4}");
         }
         pawn.ageTracker.AgeBiologicalTicks=30L*GenDate.TicksPerYear;
+        foreach (var (skill,subject) in new (string,string)[] {
+            ("Plants","PlantCare"), ("Mining","Geology"), ("Medicine","FirstAid"),
+            ("Social","Speaking"), ("Crafting","BasicFabrication"), ("Cooking","Cooking"),
+            ("Intellectual","BasicMathematics"), ("Artistic","BasicFabrication"),
+            ("Animals","Biology"), ("Melee","FirstAid"), ("Shooting","FirstAid") })
+        {
+            component=Reset(pawn,0);
+            var active=pawn.skills.GetSkill(DefDatabase<SkillDef>.GetNamed(skill));
+            active.Level=20;
+            KnowledgeCompatibility.ApplySkillFloor(pawn,component);
+            Require(Record(component,subject)!=null,skill+" has relevant knowledge");
+            if(skill is "Shooting" or "Melee" or "Animals")
+                Require(!Complete(component,subject),skill+" alone cannot qualify specialist");
+            if(skill=="Plants") Require(!Complete(component,"Hydroponics"),"farmer needs separate hydroponics study");
+            if(skill=="Medicine") Require(!Complete(component,"GeneralSurgery"),"doctor needs separate surgery study");
+        }
+        component=Reset(pawn,0);
+        pawn.skills.GetSkill(SkillDefOf.Melee).Level=20;
+        pawn.skills.GetSkill(SkillDefOf.Shooting).Level=20;
+        KnowledgeCompatibility.ApplySkillFloor(pawn,component);
+        var aid=Record(component,"FirstAid")!;
+        Require(Math.Abs((float)AccessTools.Property(aid.GetType(),"PercentComplete").GetValue(aid)!-.5f)<.001f,"overlapping combat credit capped at half");
+        pawn.skills.GetSkill(SkillDefOf.Medicine).Level=5;
+        KnowledgeCompatibility.ApplySkillFloor(pawn,component);
+        Require(Complete(component,"FirstAid"),"medicine overrides overlapping partial credit");
         component=Reset(pawn,9);
         AccessTools.Method(component.GetType(),"Initialize").Invoke(component,null);
         var construction=pawn.skills.GetSkill(SkillDefOf.Construction);
@@ -93,7 +120,7 @@ internal static class KnowledgeChecks
         {
             component=KnowledgeCompatibility.Component(colonist)!;
             if(KnowledgeCompatibility.QualifiesForLiteracy(colonist)) Require(Complete(component,"ReadingWriting"),"adult literacy "+colonist.ThingID);
-            if(colonist.skills.GetSkill(SkillDefOf.Construction).Level>=5) Require(Complete(component,"Construction"),"saved colonist Construction "+colonist.ThingID);
+            if(colonist.skills.GetSkill(SkillDefOf.Construction) is { Level: >=5, TotallyDisabled:false }) Require(Complete(component,"Construction"),"saved colonist Construction "+colonist.ThingID);
         }
         }
         finally
@@ -109,7 +136,7 @@ internal static class KnowledgeChecks
         {
             var component=KnowledgeCompatibility.Component(pawn)!;
             if(KnowledgeCompatibility.QualifiesForLiteracy(pawn)) Require(Complete(component,"ReadingWriting"),"literacy survives reload "+pawn.ThingID);
-            if(pawn.skills.GetSkill(SkillDefOf.Construction).Level>=5) Require(Complete(component,"Construction"),"Construction survives reload "+pawn.ThingID);
+            if(pawn.skills.GetSkill(SkillDefOf.Construction) is { Level: >=5, TotallyDisabled:false }) Require(Complete(component,"Construction"),"Construction survives reload "+pawn.ThingID);
         }
     }
 }
