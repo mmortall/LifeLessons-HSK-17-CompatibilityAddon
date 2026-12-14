@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LetterLabelTendingFailed>Неудачное лечение — {PATIENT_labelShort}</LetterLabelTendingFailed>
+  <MessageTendingFailed>{TENDER_labelShort} берётся за лечение без нужной подготовки. В итоге {TENDER_pronoun} приносит больше вреда, чем пользы. Пациент — {PATIENT_labelShort}. Недостающие компетенции: {2}.</MessageTendingFailed>
+  <UnqualifiedResearch>Нет подходящего исследователя</UnqualifiedResearch>
+  <UnqualifiedResearchDesc>Среди назначенных исследователей никто не обладает всеми знаниями для выбранного проекта.</UnqualifiedResearchDesc>
+  <UnqualifiedBuild>Нет подходящего строителя</UnqualifiedBuild>
+  <UnqualifiedBuildDesc>Никто в колонии не обладает знаниями, необходимыми для строительства по этим чертежам.</UnqualifiedBuildDesc>
+  <UnqualifiedDoctors>Нет квалифицированных врачей</UnqualifiedDoctors>
+  <UnqualifiedDoctorsDesc>Поселенцам, гостям или заключённым требуется лечение, но в колонии нет врача с нужными знаниями.\n\nВо вкладке здоровья поселенца можно включить «Лечить всех». Тогда он возьмётся за лечение даже без подготовки.\n\nЭто может серьёзно ухудшить состояние пациента.</UnqualifiedDoctorsDesc>
+</LanguageData>

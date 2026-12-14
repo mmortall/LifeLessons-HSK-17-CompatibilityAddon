@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "target": "Waylith RimWorld 1.7.5028rev893 / .NET 10",
+  "hskCommit": "c172f0a197d6384efe1386cb602234a08d7cfd92",
+  "activeMods": 185,
+  "fixture": "pass15, isolated profile; unchanged upstream Life Lessons 1.2.6",
+  "testedAddonDllSha256": "34811d64cd7c2c29224a86954744d3ae5f92eefd668f908dfed0ebafada43182",
+  "testedPackageSha256": "9189786ca869eaa4c5a6f32445ce24ea5c96501bc6861896e3236cc47e0e69cf",
+  "runtime": {
+    "MapCount": 1,
+    "Colonists": 3,
+    "ProficiencyComponents": 3,
+    "InvalidComponentDefinitions": 0,
+    "ProficiencyDefinitions": 33,
+    "RussianProficiencyLabels": 33,
+    "GeneratedBooks": 30,
+    "Plan": "Новый план",
+    "Schedule": "Новое расписание",
+    "Unresolved": [],
+    "OriginalHash": "72F187F949E7F2F3840AF4814F8C92A633BFC64F26C35872CB786C93801C836E"
+  },
+  "assertions": [
+    "schedule registration is idempotent",
+    "schedule deregistration and empty cleanup",
+    "research qualification overload 3",
+    "research qualification overload 2",
+    "daily activity completion count",
+    "exhausted activity excluded from selection",
+    "daily activity reset",
+    "changing study subject cancels activity",
+    "current study activity restored after reload",
+    "study progress restored after reload"
+  ],
+  "saveReloadPassed": true,
+  "originalFilesChecked": 427,
+  "originalFileMismatches": 0,
+  "observedErrors": {
+    "total": 10,
+    "missingVulkanLayerManifests": 8,
+    "hskMoreBalanceStratumPatch": 2,
+    "addonOrLifeLessonsRuntimeErrors": 0
+  },
+  "remainingUnverified": [
+    "Full classroom lessons and schedule editing during an active class",
+    "Actual production bill jobs, qualification, XP and quality outcomes",
+    "Rendered research/classroom UI and screenshots",
+    "TheLoneTec replacement data and optional Research Reinvented/Carryalls integrations",
+    "Existing saves created by the old rebuilt DLL"
+  ]
+}

@@ -1,0 +1,41 @@
+# Life Lessons HSK 1.7 Compatibility Addon
+
+**Independent compatibility addon candidate; not a fully validated gameplay release.**
+
+Separate XML/Harmony compatibility addon, package ID `mmortall.lifelessons.hsk17`. Life Lessons remains a separately installed dependency. Neither its DLL nor its decompiled/reconstructed source, textures, definitions or replacement assets are packaged here. The original dependency files are not changed on disk.
+
+## Required external inputs
+
+- GhostData's [Life Lessons 1.2.6](https://gitlab.com/Ghost.Data/life-lessons/-/releases/v1.2.6), installed separately. The original archive SHA-256 is `0d326d6873f7e4aeb316d6cd4880f0a959b5e4c91d1c671889c5ee27ee5bdd31`; its original `LifeLessons.dll` SHA-256 is `72f187f949e7f2f3840af4814f8c92a633bfc64f26c35872cb786c93801c836e`.
+- Waylith RimWorld 1.7.5028rev893 (.NET 10), HSK Alpha and Harmony.
+- TheLoneTec's [HSK Alternative Content](https://github.com/TheLoneTec/Life-Lessons-HSK-Alternative-Content) is a separate optional external customization. Its files are not included or relicensed. Compatibility with those replacements must be tested separately.
+
+Place this addon after Harmony and Core SK, immediately **before Life Lessons**. Its early runtime setup must run before the original mod constructor; this differs from ordinary translation-addon ordering. Do not combine with the old rebuilt `LifeLessons-HSK-17` DLL. Existing saves from that rebuild require explicit migration tests before use.
+
+## Build and verification
+
+Use .NET SDK 10 and PowerShell 7:
+
+```powershell
+./tools/Build-Addon.ps1 -OutputDirectory <output-directory> -BuildRoot <temporary-directory>
+```
+
+Pass `-UseReferenceAssemblies` for a build using NuGet reference assemblies, without a game install or original Life Lessons DLL. Only `LifeLessonsHskAddon.dll` belongs in the resulting archive. Dependency DLLs are excluded by an allowlist and content validation.
+
+CI runs on `main`, `master`, pull requests and manual dispatch. Builds are development candidates in Actions artifacts, not compatibility-certified releases.
+
+For source review without legacy history, run `./tools/Export-Source.ps1 -OutputDirectory <output-directory>`. This exports explicit own source inputs, without `.git`, reconstruction tools or dependency binaries. The source export contains only the independently written addon inputs.
+
+## Rights and provenance
+
+GhostData retains all rights to Life Lessons. On 14 December 2026 the author clarified in the supplied conversation that XML and Harmony patches which do not reproduce or redistribute his work are outside his original license. This is the basis for this separate addon, not permission to redistribute modified original binaries or decompiled source. See [distribution boundaries](docs/DISTRIBUTION.md).
+
+TheLoneTec owns the alternative HSK content. No standalone license was found in that source checkout; it remains external. Karel Kroeze owns the original MIT-licensed ColourPicker dependency, which also remains external.
+
+Our translations and independently written compatibility code are attributed to Sergey Taraban (mmortall). No upstream code or content is covered by our license.
+
+This repository was initialized from the independent source manifest in a fresh Git repository. It is not a GitHub fork and does not import history from the earlier private reconstruction project. That older repository and its archives must remain private. Do not merge old clones or branches into this repository. Only the standalone addon source and allowlisted addon builds are intended for publication.
+
+## Runtime QA
+
+The optional `-llhskqa` flag runs destructive test setup, activity-state assertions and save/reload only in a disposable profile. Always pair it with `-savedatafolder=<isolated-profile>`. Never use this flag for a normal colony. Passing these probes does not certify full classroom lessons, production jobs or all optional integrations. See [migration and validation details](docs/MIGRATION.md).

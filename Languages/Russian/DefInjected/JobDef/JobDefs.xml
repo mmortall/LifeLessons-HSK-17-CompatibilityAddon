@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachClass.reportString>ведёт урок.</TeachClass.reportString>
+  <AttendClass.reportString>учится на занятии.</AttendClass.reportString>
+  <LLBrainStorming.reportString>обдумывает тему «{proficiency}» (TargetA).</LLBrainStorming.reportString>
+  <LLReadBookAt.reportString>читает учебник «{proficiency}» (TargetA).</LLReadBookAt.reportString>
+  <LLLanguageStudy.reportString>изучает язык (TargetA).</LLLanguageStudy.reportString>
+  <LLDocumenting.reportString>записывает результаты по теме «{proficiencyAdjective}» (TargetA).</LLDocumenting.reportString>
+  <LLDrafting.reportString>готовит чертежи по теме «{proficiencyAdjective}» (TargetA).</LLDrafting.reportString>
+  <LLAnalyzeConstellation.reportString>наблюдает за звёздами и созвездиями (TargetA).</LLAnalyzeConstellation.reportString>
+  <LLMathDocumenting.reportString>упражняется в счёте и измерениях (TargetA).</LLMathDocumenting.reportString>
+  <LLRigorization.reportString>уточняет теоремы по теме «{proficiencyAdjective}» (TargetA).</LLRigorization.reportString>
+  <LLExperimenting.reportString>проверяет теории по теме «{proficiencyAdjective}» (TargetA).</LLExperimenting.reportString>
+  <LLChemicalExperimenting.reportString>проводит химические опыты (TargetA).</LLChemicalExperimenting.reportString>
+  <LLTinkering.reportString>изучает компоненты по теме «{proficiencyAdjective}» (TargetA).</LLTinkering.reportString>
+  <LLAnalyzeBuilding.reportString>изучает объект TargetA по теме «{proficiencyAdjective}».</LLAnalyzeBuilding.reportString>
+  <LLAnalyzeGadget.reportString>изучает предмет по теме «{proficiencyAdjective}».</LLAnalyzeGadget.reportString>
+  <LLReverseEngineer.reportString>разбирает предмет по теме «{proficiencyAdjective}».</LLReverseEngineer.reportString>
+  <LLCritterAutopsy.reportString>проводит вскрытие (TargetB, TargetA).</LLCritterAutopsy.reportString>
+  <LLHumanoidAutopsy.reportString>проводит вскрытие (TargetB, TargetA).</LLHumanoidAutopsy.reportString>
+  <LLAnalyzePlant.reportString>исследует органическое вещество (TargetB, TargetA).</LLAnalyzePlant.reportString>
+  <LLAnalyzeGeothermalVent.reportString>изучает геотермальные свойства объекта TargetA.</LLAnalyzeGeothermalVent.reportString>
+</LanguageData>

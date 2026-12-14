@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLReadTextbookBase.label>Чтение учебника</LLReadTextbookBase.label>
+  <LLBrainstorm.label>Поиск идей</LLBrainstorm.label>
+  <LLAnalyzeWriting.label>Изучение языка</LLAnalyzeWriting.label>
+  <LLDocument.label>Ведение записей</LLDocument.label>
+  <LLDraft.label>Подготовка чертежей</LLDraft.label>
+  <LLCountsAndMeasures.label>Счёт и измерения</LLCountsAndMeasures.label>
+  <LLRigorization.label>Уточнение теории</LLRigorization.label>
+  <LLDissectCritterCorpse.label>Вскрытие животного</LLDissectCritterCorpse.label>
+  <LLDissectHumanCorpse.label>Изучение анатомии человека</LLDissectHumanCorpse.label>
+  <LLBionicsExamineCorpse.label>Изучение нервной системы</LLBionicsExamineCorpse.label>
+  <LLAnalyzePlantBiomatter.label>Биологический анализ сырья</LLAnalyzePlantBiomatter.label>
+  <LLAnalyzePlantBiomatterChemistry.label>Химический анализ сырья</LLAnalyzePlantBiomatterChemistry.label>
+  <LLTinkerWithComponents.label>Опыты с электроникой</LLTinkerWithComponents.label>
+  <LLTinkerWithAdvancedComponents.label>Изучение устройства узлов</LLTinkerWithAdvancedComponents.label>
+  <LLTinkerWithMechanisms.label>Опыты с механизмами</LLTinkerWithMechanisms.label>
+  <LLAnalyzeConstruction.label>Изучение постройки</LLAnalyzeConstruction.label>
+  <LLAnalyzeGadget.label>Изучение предмета</LLAnalyzeGadget.label>
+  <LLReverseEngineerGadget.label>Анализ предмета</LLReverseEngineerGadget.label>
+  <LLAnalyzeDrugs.label>Анализ препаратов</LLAnalyzeDrugs.label>
+  <LLTestExperimentationProcess.label>Проверка методики эксперимента</LLTestExperimentationProcess.label>
+  <LLChemistryExperimentation.label>Химические опыты</LLChemistryExperimentation.label>
+  <LLAnalyzeConstellations.label>Составление звёздной карты</LLAnalyzeConstellations.label>
+  <LLAnalyzeGeyser.label>Изучение гейзеров</LLAnalyzeGeyser.label>
+  <LLAnalyzeFormation.label>Изучение горных пород и минералов</LLAnalyzeFormation.label>
+  <LLAnalyzeBionics.label>Изучение протезов</LLAnalyzeBionics.label>
+  <LLReverseEngineerBionics.label>Разборка протезов</LLReverseEngineerBionics.label>
+  <LLReadTextbookBase.description>Прочитать учебник и воспользоваться проверенными знаниями. Это значительно ускоряет все виды обучения до конца дня.</LLReadTextbookBase.description>
+  <LLBrainstorm.description>Обдумать задачу, найти новые идеи и глубже разобраться в теме.</LLBrainstorm.description>
+  <LLAnalyzeWriting.description>Изучить образцы письменной речи и потренироваться в письме.</LLAnalyzeWriting.description>
+  <LLDocument.description>Записать результаты исследований, привести в порядок заметки и документацию.</LLDocument.description>
+  <LLDraft.description>Составить чертёж механизма, электрической сети или другой сложной системы.</LLDraft.description>
+  <LLCountsAndMeasures.description>Разобраться в принципах счёта и измерения и разработать систему обозначений.</LLCountsAndMeasures.description>
+  <LLRigorization.description>Уточнить формулировки теорем и ввести строгие обозначения для понятий по теме «{proficiencyAdjective}».</LLRigorization.description>
+  <LLDissectCritterCorpse.description>Изучить строение и жизненные процессы животных и насекомых при вскрытии.</LLDissectCritterCorpse.description>
+  <LLDissectHumanCorpse.description>Изучить анатомию и жизненные процессы при вскрытии тел людей и других человекоподобных существ.</LLDissectHumanCorpse.description>
+  <LLBionicsExamineCorpse.description>При вскрытии изучить возможности подключения искусственных частей тела к нервной системе.</LLBionicsExamineCorpse.description>
+  <LLAnalyzePlantBiomatter.description>Исследовать и описать биологические свойства растительного сырья.</LLAnalyzePlantBiomatter.description>
+  <LLAnalyzePlantBiomatterChemistry.description>Исследовать и описать химические свойства растительного сырья.</LLAnalyzePlantBiomatterChemistry.description>
+  <LLTinkerWithComponents.description>Провести опыты с электронными компонентами и схемами.</LLTinkerWithComponents.description>
+  <LLTinkerWithAdvancedComponents.description>Изучить устройство электронных узлов и схем.</LLTinkerWithAdvancedComponents.description>
+  <LLTinkerWithMechanisms.description>Провести опыты с механическими деталями и узлами.</LLTinkerWithMechanisms.description>
+  <LLAnalyzeConstruction.description>Исследовать и описать свойства сооружения, не повреждая его.</LLAnalyzeConstruction.description>
+  <LLAnalyzeGadget.description>Изучить устройство предмета и записать результаты, сохранив сам предмет.</LLAnalyzeGadget.description>
+  <LLReverseEngineerGadget.description>Определить и описать свойства предмета, не повреждая его.</LLReverseEngineerGadget.description>
+  <LLAnalyzeDrugs.description>Определить химический состав различных препаратов.</LLAnalyzeDrugs.description>
+  <LLTestExperimentationProcess.description>Проверить предложенный порядок действий и найти ошибки в методике.</LLTestExperimentationProcess.description>
+  <LLChemistryExperimentation.description>Провести опыты с разными веществами и химическими реакциями.</LLChemistryExperimentation.description>
+  <LLAnalyzeConstellations.description>Наблюдать за созвездиями и планетами и отмечать их положение.</LLAnalyzeConstellations.description>
+  <LLAnalyzeGeyser.description>Наблюдать за гейзером, чтобы понять геотермальные процессы под землёй.</LLAnalyzeGeyser.description>
+  <LLAnalyzeFormation.description>Исследовать горные породы и выходы минералов, чтобы восстановить историю их образования.</LLAnalyzeFormation.description>
+  <LLAnalyzeBionics.description>Изучить работу бионического протеза и его соединение с нервной системой, не повреждая его.</LLAnalyzeBionics.description>
+  <LLReverseEngineerBionics.description>Полностью разобрать бионический протез, чтобы изучить его устройство и принцип работы.</LLReverseEngineerBionics.description>
+</LanguageData>

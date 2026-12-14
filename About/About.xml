@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Life Lessons HSK 1.7 Compatibility Addon</name>
+  <author>Sergey Taraban (mmortall)</author>
+  <packageId>mmortall.lifelessons.hsk17</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <url>https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon</url>
+  <description>Separate compatibility patches for Life Lessons 1.2.6 on HSK 1.7. Requires a separately installed original mod. Does not include Life Lessons code, binaries or assets.</description>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
+    <li><packageId>ghostdata.lifelessons</packageId><displayName>Life Lessons 1.2.6</displayName><downloadUrl>https://gitlab.com/Ghost.Data/life-lessons/-/releases/v1.2.6</downloadUrl></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li><li>skyarkhangel.HSK</li><li>qwerty19106.researchtreesk</li></loadAfter>
+  <loadBefore><li>ghostdata.lifelessons</li></loadBefore>
+</ModMetaData>

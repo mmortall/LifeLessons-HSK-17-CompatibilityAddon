@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ChatWithSpeechlessFailed.label>неудачный разговор</ChatWithSpeechlessFailed.label>
+  <ChatFromSpeechlessFailed.label>неудачный разговор</ChatFromSpeechlessFailed.label>
+  <ChatWithSpeechlessSuccess.label>беседа</ChatWithSpeechlessSuccess.label>
+  <ChatFromSpeechlessSuccess.label>беседа</ChatFromSpeechlessSuccess.label>
+  <UnintelligibleChat.label>попытка поговорить</UnintelligibleChat.label>
+  <InsultFromSpeechless.label>оскорбление</InsultFromSpeechless.label>
+  <ChatWithSpeechlessFailed.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] пытается заговорить. [RECIPIENT_nameDef] не понимает ни слова.</li>
+    <li>r_logentry-&gt;[RECIPIENT_labelShort] бормочет что-то невнятное. [INITIATOR_nameDef] не может разобрать ни слова.</li>
+  </ChatWithSpeechlessFailed.logRulesInitiator.rulesStrings>
+  <ChatFromSpeechlessFailed.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] пытается что-то объяснить жестами. [RECIPIENT_nameDef] ничего не понимает.</li>
+  </ChatFromSpeechlessFailed.logRulesInitiator.rulesStrings>
+  <ChatWithSpeechlessSuccess.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] произносит несколько слов. [RECIPIENT_nameDef] учится их повторять.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] и [RECIPIENT_nameDef] с трудом понимают друг друга, но беседа обоим приятна.</li>
+  </ChatWithSpeechlessSuccess.logRulesInitiator.rulesStrings>
+  <ChatFromSpeechlessSuccess.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] учится повторять слова, которые произносит [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] и [RECIPIENT_nameDef] обмениваются парой слов. Разговор выходит неловким, но приятным.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] что-то объясняет, отчаянно жестикулируя. [RECIPIENT_nameDef] следит за жестами.</li>
+  </ChatFromSpeechlessSuccess.logRulesInitiator.rulesStrings>
+  <UnintelligibleChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] объясняется жестами. Кажется, [RECIPIENT_nameDef] всё понимает.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] и [RECIPIENT_nameDef] пытаются поддержать разговор, хотя с трудом понимают друг друга.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] и [RECIPIENT_nameDef] обсуждают что-то на смеси слов и жестов.</li>
+  </UnintelligibleChat.logRulesInitiator.rulesStrings>
+  <InsultFromSpeechless.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] показывает неприличный жест. [RECIPIENT_nameDef] это замечает.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] выкрикивает что-то невнятное. [RECIPIENT_nameDef] явно воспринимает это как оскорбление.</li>
+  </InsultFromSpeechless.logRulesInitiator.rulesStrings>
+</LanguageData>

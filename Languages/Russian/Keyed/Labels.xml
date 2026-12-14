@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLLearningTabLessons>Планы занятий</LLLearningTabLessons>
+  <LLLearningTabPioneering>Самообучение</LLLearningTabPioneering>
+  <LLLearningTabMentoring>Наставничество</LLLearningTabMentoring>
+  <RequiredSoftLabel>Необязательные требования</RequiredSoftLabel>
+  <RequiredSoftDesc>Даже без нужных знаний поселенец может работать над этой постройкой или выполнять этот заказ, но скорость работы или качество результата могут снизиться.</RequiredSoftDesc>
+  <UnqualifiedWorkspeedPenaltyLabel>Множитель скорости без подготовки</UnqualifiedWorkspeedPenaltyLabel>
+  <UnqualifiedWorkspeedPenaltyDesc>Если поселенцу не хватает хотя бы одной компетенции, скорость работы умножается на это значение.</UnqualifiedWorkspeedPenaltyDesc>
+  <UnqualifiedQualityCapLabel>Предел качества без подготовки</UnqualifiedQualityCapLabel>
+  <UnqualifiedQualityCapDesc>Если поселенцу не хватает хотя бы одной компетенции, качество готового предмета или постройки не превысит этот уровень.</UnqualifiedQualityCapDesc>
+  <RewardedProficienciesLabel>Осваиваемые компетенции</RewardedProficienciesLabel>
+  <RewardedProficienciesDesc>Эти компетенции развиваются при строительстве или выполнении заказа.</RewardedProficienciesDesc>
+  <DeconstructProficienciesAwardedLabel>Опыт при разборке</DeconstructProficienciesAwardedLabel>
+  <DeconstructProficienciesAwardedDesc>Эти компетенции развиваются при разборке постройки.</DeconstructProficienciesAwardedDesc>
+  <RequiredProficienciesLabel>Необходимые компетенции</RequiredProficienciesLabel>
+  <RequiredProficienciesDesc>Знания, без которых нельзя выполнить этот заказ.</RequiredProficienciesDesc>
+  <LetterGainedProficiencyLabel>Освоено — {0}</LetterGainedProficiencyLabel>
+  <LetterGainedProficiency>{PAWN_labelShort} теперь владеет компетенцией «{1}».</LetterGainedProficiency>
+  <EarnedByCrafting>Опыт за изготовление:</EarnedByCrafting>
+  <EarnedByDeconstructing>Опыт за разборку:</EarnedByDeconstructing>
+  <EarnedByBuilding>Опыт за строительство:</EarnedByBuilding>
+  <RequiredToCraft>Нужно для изготовления:</RequiredToCraft>
+  <RequiredToBuild>Нужно для строительства:</RequiredToBuild>
+  <RequiredToResearch>Нужно для исследований:</RequiredToResearch>
+  <EarnedByTeachingLabel>Можно преподавать.</EarnedByTeachingLabel>
+  <EarnedByTeachingDesc>Тот, кто уже освоил эту компетенцию, может обучить ей других.</EarnedByTeachingDesc>
+  <AllowUntrainedTendingLabel>Лечить всех</AllowUntrainedTendingLabel>
+  <AllowUntrainedTendingDesc>Поселенец будет браться за лечение даже без нужной подготовки. Это может навредить пациенту.</AllowUntrainedTendingDesc>
+  <NoTeacher>Нет учителя.</NoTeacher>
+  <TeacherLabel>Учитель</TeacherLabel>
+  <StudentLabel>Ученики</StudentLabel>
+  <LessonPlanProficienciesLabel>Предметы занятия</LessonPlanProficienciesLabel>
+  <EffectivenessLabel>Эффективность</EffectivenessLabel>
+  <learnedLabel>Освоено</learnedLabel>
+  <learnableLabel>Можно освоить</learnableLabel>
+  <SchedulerLabel>Расписание</SchedulerLabel>
+  <None>Нет</None>
+  <PracticalExperience>Практический опыт</PracticalExperience>
+  <TheoreticalExperience>Теоретический опыт</TheoreticalExperience>
+  <PracticalLabel>Практика</PracticalLabel>
+  <TheoreticalLabel>Теория</TheoreticalLabel>
+  <PreferredLabel>В приоритете</PreferredLabel>
+  <FilterLabel>Фильтр</FilterLabel>
+  <ActivityConsumesTargets>Объекты расходуются!</ActivityConsumesTargets>
+  <WorkstationsLabel>Рабочие места</WorkstationsLabel>
+  <StudyTargetsLabel>Объекты изучения</StudyTargetsLabel>
+  <ProficiencyAlreadyKnown>{PAWN_labelShort} уже владеет компетенцией «{1}».</ProficiencyAlreadyKnown>
+  <LackingPrerequisites>У {PAWN_labelShort} недостаточно базовых знаний для изучения темы «{1}».</LackingPrerequisites>
+  <PrettyStorageStoredItems>Содержимое</PrettyStorageStoredItems>
+  <TeacherXpText>Базовый опыт в час: {0}\nБонус за интеллект учителя: {1} ед. в час\nВсего опыта в час: {2}</TeacherXpText>
+  <TeachXpTooltip>Количество опыта на каждого ученика до учёта прочих факторов. Опыт делится между всеми предметами занятия.</TeachXpTooltip>
+  <TeacherEffectivenessText>Общая эффективность: {0}</TeacherEffectivenessText>
+  <TeacherEffectivenessTooltip>Эффективность учителя зависит от ясности сознания и способности говорить.</TeacherEffectivenessTooltip>
+  <EffectivenessTooltip>Базовая эффективность: {0}\nПредметов без штрафа: {1}\nПотеря за каждый лишний предмет: {2}\nУчеников без штрафа: {3}\nПотеря за каждого лишнего ученика: {4}</EffectivenessTooltip>
+  <PioneeringDescribedText>Самообучение позволяет освоить компетенцию без учителя. Это долгий путь, требующий ежедневных усилий.\n\nВыберите тему и назначьте поселенцу работу «Исследования». Каждый день он будет самостоятельно выполнять доступные упражнения. Для некоторых нужны расходные материалы. Большинство упражнений не требует ресурсов или оставляет изучаемые предметы и постройки целыми. Для работы нужны подходящие рабочие места.\n\nКаждое упражнение даёт немного практического или теоретического опыта. Число повторений в день ограничено. Чтобы отключить упражнение, снимите галочку в углу его карточки.\n\nРедкую компетенцию обычно быстрее получить с помощью нейротренера или учителя. Можно также принять в колонию специалиста. Даже разборка построек и изготовление предметов зачастую дают больше практического опыта.</PioneeringDescribedText>
+  <NoScheduleLabel>Нет расписания</NoScheduleLabel>
+  <ScheduleGizmoDesc>Выберите расписание для этого помещения.</ScheduleGizmoDesc>
+  <CancelClassGizmo>Отменить урок</CancelClassGizmo>
+  <CancelClassGizmoDesc>Завершить занятие досрочно.</CancelClassGizmoDesc>
+  <LeaveClassGizmo>Уйти с урока</LeaveClassGizmo>
+  <LeaveClassGizmoDesc>Покинуть класс и заняться другими делами.</LeaveClassGizmoDesc>
+  <SettingsBaseXpPerHour>Базовый опыт за час урока</SettingsBaseXpPerHour>
+  <SettingsBaseXpPerHour_desc>Сколько опыта получает каждый ученик за час занятий.</SettingsBaseXpPerHour_desc>
+  <PatchedTooltip>Для этого определения уже есть прямой или унаследованный патч.</PatchedTooltip>
+  <UnpatchedTooltip>Для этого определения нет патча.</UnpatchedTooltip>
+  <TextbookItemLabel>Учебник «{0}»</TextbookItemLabel>
+  <TextbookItemDescription>В этом учебнике есть всё необходимое для освоения основ предмета. Подробные объяснения, задачи для самостоятельной работы и ответы помогут разобраться в теме.\n\nПоставьте учебник на полку в классе. Ученики сами возьмут подходящие материалы, чтобы повысить эффективность занятий.</TextbookItemDescription>
+  <ProficiencyNeurotrainerLabel>нейротренер «{0}»</ProficiencyNeurotrainerLabel>
+  <ProficiencyNeurotrainerUseLabel>Использовать нейротренер «{0}»</ProficiencyNeurotrainerUseLabel>
+  <ProficiencyNeurotrainerDescription>Одноразовая доза механитов, передающая знания по конкретному предмету.\n\nМеханиты вводятся через глазницу. Попав в мозг, они перестраивают его участки, при необходимости превращаясь в нервную ткань.</ProficiencyNeurotrainerDescription>
+  <ProficiencyNeurotrainerUsed>{USER_labelShort} осваивает тему «{2}» с помощью нейротренера «{1}».</ProficiencyNeurotrainerUsed>
+</LanguageData>

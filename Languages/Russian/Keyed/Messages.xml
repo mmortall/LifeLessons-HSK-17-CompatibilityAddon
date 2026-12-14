@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MissingProficiency>Не хватает компетенций: {0} </MissingProficiency>
+  <MissingProficiencyVerbose>Для работы «{0}» не хватает компетенций: {1} </MissingProficiencyVerbose>
+  <RequiredProficiencies>Нужные компетенции: {0} </RequiredProficiencies>
+  <RewardedProficiencies>Развиваемые компетенции: {0} </RewardedProficiencies>
+  <NoColonistWithRequirements>Заказ «{0}» требует следующих компетенций: {1}. Никто в колонии не владеет ими всеми. Заказ останется невыполненным.</NoColonistWithRequirements>
+  <UnassignedColonistWithRequirements>Заказ «{0}» требует следующих компетенций: {1}. Подходящий специалист есть, но ему не назначена эта работа.</UnassignedColonistWithRequirements>
+  <NoColonistWithRequirementsResearch>Для исследования нужны следующие компетенции: {0}. Ни у кого в колонии нет полного набора знаний для этого проекта.</NoColonistWithRequirementsResearch>
+  <UnassignedColonistWithRequirementsResearch>Для исследования нужны следующие компетенции: {0}. В колонии есть специалист, но ему не назначены исследования.\nНазначьте его исследователем. Он возглавит проект, и остальные смогут ему помогать.</UnassignedColonistWithRequirementsResearch>
+  <NoColonistWithRequirementsResearchTask>Для задания нужны следующие компетенции: {0}. Никто в колонии не владеет ими всеми. Задание останется невыполненным.</NoColonistWithRequirementsResearchTask>
+  <UnassignedColonistWithRequirementsResearchTask>Для задания нужны следующие компетенции: {0}. Подходящий специалист есть, но ему не назначены исследования.</UnassignedColonistWithRequirementsResearchTask>
+  <SelectLessonPlanError>Сначала создайте или выберите план занятия.</SelectLessonPlanError>
+  <UnqualifiedTeacher>{0} пока не может преподавать предмет «{1}». Сначала нужно освоить его.</UnqualifiedTeacher>
+  <TeacherMissingAlert>{0} не может провести занятие по плану «{1}». Урок отменён.</TeacherMissingAlert>
+  <StudentsMissingAlert>Ни один ученик не пришёл на занятие по плану «{0}». Урок отменён.</StudentsMissingAlert>
+  <NoTeacherAlert>Для плана «{0}» не назначен учитель. Урок отменён.</NoTeacherAlert>
+  <NoStudentsAlert>Для плана «{0}» не назначены ученики. Урок отменён.</NoStudentsAlert>
+  <NoLessonsAssignedAlert>В плане «{0}» нет предметов.</NoLessonsAssignedAlert>
+  <LessonPlanMasteredAlert>{0} уже знает весь материал курса «{1}». Дальнейшие занятия по этому плану не дадут опыта.</LessonPlanMasteredAlert>
+  <SeatlessStudentAlert>{0} пропускает урок — нет свободного места.</SeatlessStudentAlert>
+  <UnvailableGeneric>{0} не может прийти на занятие.</UnvailableGeneric>
+  <UnavailableCriticalJob>{0} пропускает урок из-за срочной работы — лечения или тушения пожара.</UnavailableCriticalJob>
+  <UnavailableCannotReach>{0} пропускает урок — нет пути в класс.</UnavailableCannotReach>
+  <UnavailableSick>{0} пропускает урок из-за необходимости отдохнуть.</UnavailableSick>
+  <StudentLacksPrereqs>{0} пока не может изучать один или несколько предметов этого плана. Не хватает базовых знаний.</StudentLacksPrereqs>
+  <MissingQualifiedPilot>Нет пилотов с компетенцией «Пилотирование».</MissingQualifiedPilot>
+</LanguageData>

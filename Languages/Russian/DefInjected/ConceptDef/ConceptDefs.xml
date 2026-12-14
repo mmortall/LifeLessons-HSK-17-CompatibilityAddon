@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLResearchRequirements.label>Требования к исследованиям</LLResearchRequirements.label>
+  <LLLeadResearcher.label>Ведущий исследователь</LLLeadResearcher.label>
+  <LLMedicalRequirements.label>Подготовка врачей</LLMedicalRequirements.label>
+  <LLRecipeRequirements.label>Требования к заказам</LLRecipeRequirements.label>
+  <LLBuildingRequirements.label>Требования к строительству</LLBuildingRequirements.label>
+  <LLCommsRequirement.label>Работа с консолью связи</LLCommsRequirement.label>
+  <LLSpeaking.label>Обучение речи</LLSpeaking.label>
+  <LLRareProficiency.label>Редкие знания</LLRareProficiency.label>
+  <LLLessonPlanToolIntro1.label>Расписание занятий</LLLessonPlanToolIntro1.label>
+  <LLLessonPlanToolIntro2.label>Как составить план занятия</LLLessonPlanToolIntro2.label>
+  <LLResearchRequirements.helpText>Для некоторых проектов нужны специальные знания. Например, для геотермальной энергетики могут понадобиться геология и электроника. Выберите проект, чтобы увидеть требования. Заранее обучите хотя бы одного исследователя разным научным и техническим дисциплинам.</LLResearchRequirements.helpText>
+  <LLLeadResearcher.helpText>Если хотя бы один поселенец владеет всеми нужными компетенциями, назначен на исследования и не занят более важной работой, другие исследователи смогут ему помогать даже без специальной подготовки.</LLLeadResearcher.helpText>
+  <LLMedicalRequirements.helpText>Для лечения некоторых травм и болезней нужна специальная подготовка. Если другого выхода нет, во вкладке здоровья врача включите «Лечить всех». Без подготовки можно навредить пациенту, а риск заражения ран значительно выше.</LLMedicalRequirements.helpText>
+  <LLRecipeRequirements.helpText>Выберите рецепт, чтобы увидеть необходимые компетенции. Некоторые заказы можно выполнить без нужных знаний, но медленнее или с ограничением качества.</LLRecipeRequirements.helpText>
+  <LLBuildingRequirements.helpText>Выберите постройку, чтобы увидеть требования в информационной панели. Иногда строить можно и без подготовки, но медленнее или с ограничением качества.</LLBuildingRequirements.helpText>
+  <LLCommsRequirement.helpText>Для использования консоли связи нужно уметь говорить и работать с компьютером. Нужны обе компетенции.</LLCommsRequirement.helpText>
+  <LLSpeaking.helpText>Некоторые поселенцы не умеют говорить, но всё равно пытаются общаться. Со временем разговоры с окружающими помогут им освоить речь.</LLSpeaking.helpText>
+  <LLRareProficiency.helpText>У этого персонажа есть редкие и полезные для колонии знания. Подумайте, стоит ли пригласить его в колонию.</LLRareProficiency.helpText>
+  <LLLessonPlanToolIntro1.helpText>Сначала создайте расписание во вкладке обучения. Затем выберите место для занятий и нажмите подсвеченную кнопку расписания.</LLLessonPlanToolIntro1.helpText>
+  <LLLessonPlanToolIntro2.helpText>Нажмите подсвеченную кнопку, чтобы в любой момент пройти краткое обучение работе с планами занятий.</LLLessonPlanToolIntro2.helpText>
+</LanguageData>

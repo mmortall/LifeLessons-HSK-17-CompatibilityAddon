@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ProficiencyCategory_FundamentalCapability.label>Базовые умения</ProficiencyCategory_FundamentalCapability.label>
+  <ProficiencyCategory_Medical.label>Медицина</ProficiencyCategory_Medical.label>
+  <ProficiencyCategory_AdvancedCapability.label>Специальные умения</ProficiencyCategory_AdvancedCapability.label>
+  <ProficiencyCategory_PlantCare.label>Растениеводство</ProficiencyCategory_PlantCare.label>
+  <ProficiencyCategory_Cooking.label>Основы кулинарии</ProficiencyCategory_Cooking.label>
+  <ProficiencyCategory_CookingAdvanced.label>Кулинарное мастерство</ProficiencyCategory_CookingAdvanced.label>
+  <ProficiencyCategory_Fabrication.label>Основы ремесла</ProficiencyCategory_Fabrication.label>
+  <ProficiencyCategory_FabricationAdvanced.label>Сложное производство</ProficiencyCategory_FabricationAdvanced.label>
+  <ProficiencyCategory_Engineering.label>Инженерное дело</ProficiencyCategory_Engineering.label>
+  <ProficiencyCategory_Construction.label>Строительство</ProficiencyCategory_Construction.label>
+  <ProficiencyCategory_Knowledge.label>Общие знания</ProficiencyCategory_Knowledge.label>
+  <ProficiencyCategory_KnowledgePhysics.label>Физика</ProficiencyCategory_KnowledgePhysics.label>
+  <ProficiencyCategory_KnowledgeExoticPhysics.label>Экзотическая физика</ProficiencyCategory_KnowledgeExoticPhysics.label>
+  <ProficiencyCategory_KnowledgeChemistry.label>Химия</ProficiencyCategory_KnowledgeChemistry.label>
+  <ProficiencyCategory_KnowledgeChemistryAdvanced.label>Углублённая химия</ProficiencyCategory_KnowledgeChemistryAdvanced.label>
+  <ProficiencyCategory_KnowledgeGeology.label>Геология</ProficiencyCategory_KnowledgeGeology.label>
+  <ProficiencyCategory_KnowledgeGeologyAdvanced.label>Углублённая геология</ProficiencyCategory_KnowledgeGeologyAdvanced.label>
+  <ProficiencyCategory_Biology.label>Биология</ProficiencyCategory_Biology.label>
+  <ProficiencyCategory_FundamentalCapability.description>Повседневные умения, например речь и ходьба.</ProficiencyCategory_FundamentalCapability.description>
+  <ProficiencyCategory_Medical.description>Лечение, хирургия и другие медицинские процедуры.</ProficiencyCategory_Medical.description>
+  <ProficiencyCategory_AdvancedCapability.description>Сложные или редкие практические умения.</ProficiencyCategory_AdvancedCapability.description>
+  <ProficiencyCategory_PlantCare.description>Выращивание растений и уход за ними.</ProficiencyCategory_PlantCare.description>
+  <ProficiencyCategory_Cooking.description>Основные способы приготовления пищи.</ProficiencyCategory_Cooking.description>
+  <ProficiencyCategory_CookingAdvanced.description>Сложные кулинарные приёмы.</ProficiencyCategory_CookingAdvanced.description>
+  <ProficiencyCategory_Fabrication.description>Изготовление предметов и одежды с помощью простых инструментов.</ProficiencyCategory_Fabrication.description>
+  <ProficiencyCategory_FabricationAdvanced.description>Использование сложных станков и инструментов для изготовления изделий.</ProficiencyCategory_FabricationAdvanced.description>
+  <ProficiencyCategory_Engineering.description>Создание сложных устройств, инструментов и роботов.</ProficiencyCategory_Engineering.description>
+  <ProficiencyCategory_Construction.description>Возведение сооружений и создание транспортных средств.</ProficiencyCategory_Construction.description>
+  <ProficiencyCategory_Knowledge.description>Теоретические знания об истории и науке.</ProficiencyCategory_Knowledge.description>
+  <ProficiencyCategory_KnowledgePhysics.description>Теория физических явлений.</ProficiencyCategory_KnowledgePhysics.description>
+  <ProficiencyCategory_KnowledgeExoticPhysics.description>Теория необычных физических процессов.</ProficiencyCategory_KnowledgeExoticPhysics.description>
+  <ProficiencyCategory_KnowledgeChemistry.description>Основы химии веществ и реакций.</ProficiencyCategory_KnowledgeChemistry.description>
+  <ProficiencyCategory_KnowledgeChemistryAdvanced.description>Специальные разделы химии.</ProficiencyCategory_KnowledgeChemistryAdvanced.description>
+  <ProficiencyCategory_KnowledgeGeology.description>Знания о горных породах и минералах.</ProficiencyCategory_KnowledgeGeology.description>
+  <ProficiencyCategory_KnowledgeGeologyAdvanced.description>Специальные разделы геологии.</ProficiencyCategory_KnowledgeGeologyAdvanced.description>
+  <ProficiencyCategory_Biology.description>Науки о живых организмах.</ProficiencyCategory_Biology.description>
+</LanguageData>

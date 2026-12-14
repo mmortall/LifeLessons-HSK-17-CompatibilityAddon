@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Speaking.label>Речь</Speaking.label>
+  <ReadingWriting.label>Чтение и письмо</ReadingWriting.label>
+  <Computers.label>Работа с компьютером</Computers.label>
+  <BasicMathematics.label>Основы математики</BasicMathematics.label>
+  <Construction.label>Строительство</Construction.label>
+  <AdvancedMathematics.label>Высшая математика</AdvancedMathematics.label>
+  <Piloting.label>Пилотирование</Piloting.label>
+  <AdvancedConstruction.label>Сложное строительство</AdvancedConstruction.label>
+  <ShipBuilding.label>Кораблестроение</ShipBuilding.label>
+  <BasicScience.label>Основы науки</BasicScience.label>
+  <AdvancedScience.label>Углублённые научные знания</AdvancedScience.label>
+  <Astronomy.label>Астрономия</Astronomy.label>
+  <AdvancedPiloting.label>Космическое пилотирование</AdvancedPiloting.label>
+  <Chemistry.label>Основы химии</Chemistry.label>
+  <MedicinalChemistry.label>Медицинская химия</MedicinalChemistry.label>
+  <BasicPsychochemistry.label>Основы психохимии</BasicPsychochemistry.label>
+  <EnvironmentalChemistry.label>Химия окружающей среды</EnvironmentalChemistry.label>
+  <MaterialsChemistry.label>Химия материалов</MaterialsChemistry.label>
+  <Geology.label>Основы геологии</Geology.label>
+  <Mineralogy.label>Минералогия</Mineralogy.label>
+  <SoilScience.label>Почвоведение</SoilScience.label>
+  <AdvancedGeology.label>Углублённая геология</AdvancedGeology.label>
+  <Geochemistry.label>Геохимия</Geochemistry.label>
+  <Hydrogeology.label>Гидрогеология</Hydrogeology.label>
+  <PetroleumGeology.label>Геология нефти и газа</PetroleumGeology.label>
+  <AdvancedChemistry.label>Углублённая химия</AdvancedChemistry.label>
+  <PharmaceuticalChemistry.label>Фармацевтическая химия</PharmaceuticalChemistry.label>
+  <PsychochemistryAdvanced.label>Углублённая психохимия</PsychochemistryAdvanced.label>
+  <Agrochemistry.label>Агрохимия</Agrochemistry.label>
+  <IndustrialChemistry.label>Промышленная химия</IndustrialChemistry.label>
+  <Petrochemistry.label>Нефтехимия</Petrochemistry.label>
+  <PolymerChemistry.label>Химия полимеров</PolymerChemistry.label>
+  <Biology.label>Углублённая биология</Biology.label>
+  <Hydroponics.label>Гидропоника</Hydroponics.label>
+  <FirstAid.label>Первая помощь</FirstAid.label>
+  <AdvancedFirstAid.label>Расширенная первая помощь</AdvancedFirstAid.label>
+  <Medical.label>Медицина</Medical.label>
+  <TransplantSurgery.label>Трансплантология</TransplantSurgery.label>
+  <TraumaSurgery.label>Травматология</TraumaSurgery.label>
+  <PlasticSurgery.label>Пластическая хирургия</PlasticSurgery.label>
+  <GeneralSurgery.label>Общая хирургия</GeneralSurgery.label>
+  <Orthopedics.label>Ортопедия</Orthopedics.label>
+  <Neurosurgery.label>Нейрохирургия</Neurosurgery.label>
+  <CardiothoracicSurgery.label>Кардиоторакальная хирургия</CardiothoracicSurgery.label>
+  <PlantCare.label>Основы биологии</PlantCare.label>
+  <Forestry.label>Лесное хозяйство</Forestry.label>
+  <Ecology.label>Экология</Ecology.label>
+  <Cultivation.label>Земледелие</Cultivation.label>
+  <Fertilization.label>Удобрение почвы</Fertilization.label>
+  <BasicFabrication.label>Основы ремесла</BasicFabrication.label>
+  <Tailoring.label>Портняжное дело</Tailoring.label>
+  <Smithing.label>Кузнечное дело</Smithing.label>
+  <ArmorSmith.label>Изготовление брони</ArmorSmith.label>
+  <Labourer.label>Ручной труд</Labourer.label>
+  <Artisan.label>Тонкое ремесло</Artisan.label>
+  <Glassworking.label>Стеклоделие</Glassworking.label>
+  <Mechanics.label>Механика</Mechanics.label>
+  <AdvancedFabrication.label>Сложное производство</AdvancedFabrication.label>
+  <Machining.label>Станочная обработка</Machining.label>
+  <PowerarmorAssembly.label>Сборка силовой брони</PowerarmorAssembly.label>
+  <Electronics.label>Электроника</Electronics.label>
+  <LaserManipulation.label>Лазерные технологии</LaserManipulation.label>
+  <PlasmaManipulation.label>Плазменные технологии</PlasmaManipulation.label>
+  <Physics.label>Физика</Physics.label>
+  <ExoticPhysics.label>Экзотическая физика</ExoticPhysics.label>
+  <ParticlePhysics.label>Физика частиц</ParticlePhysics.label>
+  <QuantumPhysics.label>Квантовая физика</QuantumPhysics.label>
+  <Biosynthesis.label>Биосинтез</Biosynthesis.label>
+  <Bioelectronics.label>Биоэлектроника</Bioelectronics.label>
+  <Robotics.label>Робототехника</Robotics.label>
+  <Fusion.label>Термоядерный синтез</Fusion.label>
+  <Nuclear.label>Ядерное деление</Nuclear.label>
+  <Electromagnetism.label>Электромагнетизм</Electromagnetism.label>
+  <Wavelengths.label>Волновая физика</Wavelengths.label>
+  <Engineering.label>Инженерное дело</Engineering.label>
+  <Cooking.label>Кулинария</Cooking.label>
+  <Grilling.label>Готовка на гриле</Grilling.label>
+  <Roasting.label>Запекание</Roasting.label>
+  <Baking.label>Выпечка</Baking.label>
+  <Boiling.label>Варка</Boiling.label>
+  <Brewing.label>Приготовление напитков</Brewing.label>
+  <Stew.label>Тушение</Stew.label>
+  <PanFrying.label>Жарка на сковороде</PanFrying.label>
+  <Searing.label>Быстрая обжарка</Searing.label>
+  <Simmering.label>Томление</Simmering.label>
+  <SkilledCooking.label>Кулинарное мастерство</SkilledCooking.label>
+  <StirFrying.label>Жарка с перемешиванием</StirFrying.label>
+  <Sauteing.label>Пассерование</Sauteing.label>
+  <Braising.label>Брезирование</Braising.label>
+  <Basting.label>Поливание при запекании</Basting.label>
+  <Poaching.label>Припускание</Poaching.label>
+  <SousVide.label>Су-вид</SousVide.label>
+  <PressureCooking.label>Готовка под давлением</PressureCooking.label>
+  <Fermentation.label>Ферментация</Fermentation.label>
+  <CheeseMaking.label>Сыроделие</CheeseMaking.label>
+  <DeepFrying.label>Жарка во фритюре</DeepFrying.label>
+  <Caramelization.label>Карамелизация</Caramelization.label>
+  <Bionics.label>Бионика</Bionics.label>
+  <Programming.label>Программирование</Programming.label>
+  <EVATraining.label>Работа в открытом космосе</EVATraining.label>
+  <Speaking.description>Умение понимать речь и общаться. Без него поселенцу трудно объясниться с другими.</Speaking.description>
+  <ReadingWriting.description>Умение читать и записывать информацию. Необходимо для работы с текстами.</ReadingWriting.description>
+  <Computers.description>Умение выполнять повседневные задачи на компьютере.</Computers.description>
+  <BasicMathematics.description>Владение счётом и простыми математическими операциями.</BasicMathematics.description>
+  <Construction.description>Изготовление мебели и возведение простых построек.</Construction.description>
+  <AdvancedMathematics.description>Применение сложных математических методов для решения прикладных задач.</AdvancedMathematics.description>
+  <Piloting.description>Управление летательными аппаратами в атмосфере.</Piloting.description>
+  <AdvancedConstruction.description>Возведение сложных сооружений и монтаж механизмов.</AdvancedConstruction.description>
+  <ShipBuilding.description>Проектирование и сборка модулей космических кораблей.</ShipBuilding.description>
+  <BasicScience.description>Знание научного метода и основ проведения исследований.</BasicScience.description>
+  <AdvancedScience.description>Понимание сложных научных методов и процессов.</AdvancedScience.description>
+  <Astronomy.description>Изучение свойств и взаимодействия небесных тел.</Astronomy.description>
+  <AdvancedPiloting.description>Управление космическим кораблём на орбите и в невесомости.</AdvancedPiloting.description>
+  <Chemistry.description>Знание простых химических реакций и смесей.</Chemistry.description>
+  <MedicinalChemistry.description>Изготовление лекарственных средств из доступного сырья.</MedicinalChemistry.description>
+  <BasicPsychochemistry.description>Получение простых психоактивных веществ.</BasicPsychochemistry.description>
+  <EnvironmentalChemistry.description>Понимание того, как химические вещества влияют на окружающую среду.</EnvironmentalChemistry.description>
+  <MaterialsChemistry.description>Знание химических свойств сырья и способов получения материалов.</MaterialsChemistry.description>
+  <Geology.description>Умение распознавать распространённые минералы и горные породы.</Geology.description>
+  <Mineralogy.description>Изучение состава, строения кристаллов и физических свойств минералов.</Mineralogy.description>
+  <SoilScience.description>Знание почв и природных ресурсов поверхностного слоя земли.</SoilScience.description>
+  <AdvancedGeology.description>Изучение редких минералов и сложных геологических образований.</AdvancedGeology.description>
+  <Geochemistry.description>Изучение химического состава горных пород и распределения элементов.</Geochemistry.description>
+  <Hydrogeology.description>Изучение распределения и движения подземных вод.</Hydrogeology.description>
+  <PetroleumGeology.description>Знание процессов образования, накопления и перемещения углеводородов.</PetroleumGeology.description>
+  <AdvancedChemistry.description>Работа со сложными химическими реакциями и смесями.</AdvancedChemistry.description>
+  <PharmaceuticalChemistry.description>Знание свойств и способов получения сложных лекарственных веществ.</PharmaceuticalChemistry.description>
+  <PsychochemistryAdvanced.description>Изучение влияния химических веществ на психику и поведение.</PsychochemistryAdvanced.description>
+  <Agrochemistry.description>Применение удобрений, средств защиты растений и других веществ в сельском хозяйстве.</Agrochemistry.description>
+  <IndustrialChemistry.description>Переработка сырья химическими и физическими методами в промышленных масштабах.</IndustrialChemistry.description>
+  <Petrochemistry.description>Получение химических продуктов из нефти и газа.</Petrochemistry.description>
+  <PolymerChemistry.description>Изучение строения, синтеза и свойств полимеров.</PolymerChemistry.description>
+  <Biology.description>Знание анатомии и сложных процессов в живых организмах.</Biology.description>
+  <Hydroponics.description>Выращивание пищевых и лекарственных растений без почвы.</Hydroponics.description>
+  <FirstAid.description>Умение оказать базовую помощь при угрозе жизни.</FirstAid.description>
+  <AdvancedFirstAid.description>Владение более сложными приёмами экстренной помощи.</AdvancedFirstAid.description>
+  <Medical.description>Глубокое знание анатомии, диагностики и методов лечения.</Medical.description>
+  <TransplantSurgery.description>Пересадка органов от донора к реципиенту.</TransplantSurgery.description>
+  <TraumaSurgery.description>Неотложная хирургическая помощь при тяжёлых травмах.</TraumaSurgery.description>
+  <PlasticSurgery.description>Восстановление и изменение формы тканей и частей тела.</PlasticSurgery.description>
+  <GeneralSurgery.description>Проведение распространённых хирургических операций.</GeneralSurgery.description>
+  <Orthopedics.description>Лечение заболеваний и травм опорно-двигательной системы.</Orthopedics.description>
+  <Neurosurgery.description>Хирургическое лечение головного мозга и нервной системы.</Neurosurgery.description>
+  <CardiothoracicSurgery.description>Операции на сердце и других органах грудной клетки.</CardiothoracicSurgery.description>
+  <PlantCare.description>Знание основ жизни растений и животных и правил ухода за ними.</PlantCare.description>
+  <Forestry.description>Заготовка древесины и уход за лесом.</Forestry.description>
+  <Ecology.description>Понимание связей животных с другими организмами и окружающей средой.</Ecology.description>
+  <Cultivation.description>Подготовка почвы, посев и выращивание культур.</Cultivation.description>
+  <Fertilization.description>Приготовление и применение удобрений с учётом их влияния на почву и урожай.</Fertilization.description>
+  <BasicFabrication.description>Работа с ручными инструментами и простыми станками.</BasicFabrication.description>
+  <Tailoring.description>Пошив одежды из ткани и кожи.</Tailoring.description>
+  <Smithing.description>Ковка и обработка металла для изготовления полезных изделий.</Smithing.description>
+  <ArmorSmith.description>Изготовление защитного снаряжения.</ArmorSmith.description>
+  <Labourer.description>Выполнение повторяющихся операций, требующих силы и точности.</Labourer.description>
+  <Artisan.description>Изготовление изделий с мелкими деталями, требующее аккуратности.</Artisan.description>
+  <Glassworking.description>Варка стекла и придание ему нужной формы.</Glassworking.description>
+  <Mechanics.description>Понимание устройства механизмов, их сборки и обслуживания.</Mechanics.description>
+  <AdvancedFabrication.description>Изготовление сложных изделий с помощью специализированного оборудования.</AdvancedFabrication.description>
+  <Machining.description>Изготовление точных деталей на промышленных станках.</Machining.description>
+  <PowerarmorAssembly.description>Сборка брони с силовыми приводами.</PowerarmorAssembly.description>
+  <Electronics.description>Знание электрических явлений, схем и электронных компонентов.</Electronics.description>
+  <LaserManipulation.description>Изготовление лазерных устройств и их компонентов.</LaserManipulation.description>
+  <PlasmaManipulation.description>Изготовление устройств, использующих плазму.</PlasmaManipulation.description>
+  <Physics.description>Изучение свойств материи и физических взаимодействий.</Physics.description>
+  <ExoticPhysics.description>Применение сложных физических принципов в необычных технологиях.</ExoticPhysics.description>
+  <ParticlePhysics.description>Изучение элементарных частиц и их взаимодействий.</ParticlePhysics.description>
+  <QuantumPhysics.description>Понимание законов, действующих на квантовом уровне.</QuantumPhysics.description>
+  <Biosynthesis.description>Понимание того, как живые организмы синтезируют вещества.</Biosynthesis.description>
+  <Bioelectronics.description>Изучение взаимодействия электроники с живыми тканями.</Bioelectronics.description>
+  <Robotics.description>Проектирование и создание роботов.</Robotics.description>
+  <Fusion.description>Знание процессов слияния атомных ядер.</Fusion.description>
+  <Nuclear.description>Знание процессов деления атомных ядер.</Nuclear.description>
+  <Electromagnetism.description>Изучение связи электрических и магнитных явлений.</Electromagnetism.description>
+  <Wavelengths.description>Знание свойств волн и значения длины волны.</Wavelengths.description>
+  <Engineering.description>Проектирование и создание сложных механических и электрических систем.</Engineering.description>
+  <Cooking.description>Основы приготовления пищи и безопасного обращения с продуктами.</Cooking.description>
+  <Grilling.description>Приготовление продуктов на решётке над источником жара.</Grilling.description>
+  <Roasting.description>Приготовление блюд сухим жаром в печи.</Roasting.description>
+  <Baking.description>Приготовление хлеба и других изделий из теста.</Baking.description>
+  <Boiling.description>Приготовление продуктов в кипящей жидкости.</Boiling.description>
+  <Brewing.description>Приготовление напитков из различного сырья.</Brewing.description>
+  <Stew.description>Длительное приготовление продуктов в небольшом количестве жидкости.</Stew.description>
+  <PanFrying.description>Обжаривание продуктов на сковороде с небольшим количеством жира.</PanFrying.description>
+  <Searing.description>Обжаривание поверхности продукта на сильном огне до образования корочки.</Searing.description>
+  <Simmering.description>Медленное приготовление на слабом огне.</Simmering.description>
+  <SkilledCooking.description>Организация работы на кухне и приготовление сложных блюд.</SkilledCooking.description>
+  <StirFrying.description>Быстрая жарка мелко нарезанных продуктов при постоянном перемешивании.</StirFrying.description>
+  <Sauteing.description>Мягкое обжаривание продуктов в жире.</Sauteing.description>
+  <Braising.description>Сочетание предварительного обжаривания с медленным тушением под крышкой.</Braising.description>
+  <Basting.description>Поливание блюда соком, жиром или соусом во время приготовления.</Basting.description>
+  <Poaching.description>Бережное приготовление в жидкости без бурного кипения.</Poaching.description>
+  <SousVide.description>Приготовление продуктов в герметичной упаковке при точно заданной температуре.</SousVide.description>
+  <PressureCooking.description>Приготовление блюд под повышенным давлением.</PressureCooking.description>
+  <Fermentation.description>Использование микроорганизмов для преобразования продуктов.</Fermentation.description>
+  <CheeseMaking.description>Приготовление и созревание сыра.</CheeseMaking.description>
+  <DeepFrying.description>Обжаривание продуктов с полным погружением в горячий жир.</DeepFrying.description>
+  <Caramelization.description>Нагревание сахаров до образования карамели.</Caramelization.description>
+  <Bionics.description>Проектирование и установка биомеханических частей тела.</Bionics.description>
+  <Programming.description>Разработка алгоритмов и сложных программ.</Programming.description>
+  <EVATraining.description>Умение работать в открытом космосе и в невесомости.</EVATraining.description>
+</LanguageData>

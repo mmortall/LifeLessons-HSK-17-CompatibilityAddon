@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLTCreateLessonPlan.text>Здесь можно составлять планы занятий и расписания. В плане указывают предметы, учеников и учителя. Нажмите «+» на левой панели, чтобы создать план.</LLTCreateLessonPlan.text>
+  <LLTAssignProfToPlan.text>Нажмите на компетенцию слева, чтобы добавить её в план. При наведении на неё вы увидите, кто уже освоил предмет и у кого достаточно базовых знаний для обучения.</LLTAssignProfToPlan.text>
+  <LLTProfEffectivenessReview.text>Опыт за урок делится между всеми предметами. Чем их больше, тем меньше опыта приходится на каждый. Наведите указатель на процент эффективности, чтобы увидеть подробности.</LLTProfEffectivenessReview.text>
+  <LLTAddStudent.text>Ученики получают опыт по каждому предмету занятия. Перетащите поселенца на панель учеников.</LLTAddStudent.text>
+  <LLTAddTeacher.text>Учитель должен знать предмет, который преподаёт. Чем выше его интеллект, тем больше опыта ученики получают за час. Перетащите поселенца на панель учителя.</LLTAddTeacher.text>
+  <LLTCreateSchedule.text>Теперь укажите, когда поселенцам собираться на урок. Нажмите «+» на центральной панели, чтобы создать расписание.</LLTCreateSchedule.text>
+  <LLTAssignHour.text>Расписание составляется на сезон из 15 дней. Соседние часы с одним планом образуют непрерывное занятие. Выделяйте по 2–3 часа, чтобы ученики успели дойти до класса. Оставляйте перерывы на 1–2 часа. Выберите план в центре и нажмите на нужный час.</LLTAssignHour.text>
+  <LLTBulkAssign.text>Нажмите на название дня слева или на час сверху, чтобы заполнить сразу всю строку или столбец.</LLTBulkAssign.text>
+  <LLTEnd.text>Выберите на карте учительский стол или место для занятий и назначьте расписание. Обучение требует времени. Иногда проще найти готового специалиста. Закройте окно, чтобы завершить обучение.</LLTEnd.text>
+  <LLTCreateLessonPlan.rejectInputMessage>Сначала создайте план занятия.</LLTCreateLessonPlan.rejectInputMessage>
+  <LLTAssignProfToPlan.rejectInputMessage>Нажмите на компетенцию, чтобы добавить её в план.</LLTAssignProfToPlan.rejectInputMessage>
+  <LLTProfEffectivenessReview.rejectInputMessage>Наведите указатель на процент эффективности.</LLTProfEffectivenessReview.rejectInputMessage>
+  <LLTAddStudent.rejectInputMessage>Добавьте ученика в план занятия.</LLTAddStudent.rejectInputMessage>
+  <LLTAddTeacher.rejectInputMessage>Назначьте учителя.</LLTAddTeacher.rejectInputMessage>
+  <LLTCreateSchedule.rejectInputMessage>Создайте расписание.</LLTCreateSchedule.rejectInputMessage>
+  <LLTAssignHour.rejectInputMessage>Выберите план и назначьте его на нужный час.</LLTAssignHour.rejectInputMessage>
+  <LLTBulkAssign.rejectInputMessage>Нажмите на заголовок строки или столбца расписания.</LLTBulkAssign.rejectInputMessage>
+  <LLTEnd.rejectInputMessage>Нажмите Esc для выхода.</LLTEnd.rejectInputMessage>
+</LanguageData>

@@ -1,0 +1,30 @@
+name: Build independent addon
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build and verify distribution boundaries
+        shell: pwsh
+        run: ./tools/Build-Addon.ps1 -UseReferenceAssemblies -BuildRoot "$env:RUNNER_TEMP/ll-addon-build" -OutputDirectory "$env:RUNNER_TEMP/ll-addon-output"
+      - name: Verify forbidden inputs are rejected
+        shell: pwsh
+        run: ./tools/Test-PackageRules.ps1 -Archive "$env:RUNNER_TEMP/ll-addon-output/LifeLessons-HSK-17-CompatibilityAddon-candidate.zip" -TestRoot "$env:RUNNER_TEMP/ll-addon-negative-tests"
+      - name: Export independent source without legacy history
+        shell: pwsh
+        run: ./tools/Export-Source.ps1 -OutputDirectory "$env:RUNNER_TEMP/ll-addon-output"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LifeLessons-HSK-17-independent-addon-candidate-${{ github.sha }}
+          path: ${{ runner.temp }}/ll-addon-output/*.zip
+          if-no-files-found: error

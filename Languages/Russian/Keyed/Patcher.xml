@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL-DisclaimerText>Редактор помогает создавать патчи совместимости для Life Lessons. Перед работой разберитесь, как писать и устанавливать патчи вручную, где искать журнал игры и как исправлять ошибки XML.</LL-DisclaimerText>
+  <LL-PatcherCapabilities1>Редактор создаёт XML-патчи для других модов. Для полной совместимости проверьте рецепты, операции, предметы, постройки, разборку, задания, источники работ, исследования и предыстории.</LL-PatcherCapabilities1>
+  <LL-Rewards>За работу опыт начисляется каждый тик, а за разборку — при завершении. По умолчанию начисляется 0,03 ед. за тик. Чтобы изменить это значение, задайте progressGain. Для длительных заданий используйте небольшие значения.</LL-Rewards>
+  <LL-DeconRewards>За разборку опыт начисляется один раз. В progressGain укажите полную сумму. За простые вещи вроде лампы давайте не более 1/100 опыта для освоения компетенции, за сложные модули корабля — не более 1/10. Можно начислять опыт сразу по нескольким предметам.</LL-DeconRewards>
+  <LL-Requirements>Для изготовления или строительства нужны все указанные компетенции. Достаточно указать высшую ступень каждой ветви. Не дублируйте её предпосылки. Необязательные требования позволяют работать со штрафом к скорости или качеству.</LL-Requirements>
+  <LL-PatchingWorkgivers>Для источника работ можно задать требования и опыт. По умолчанию начисляется 0,03 ед. за тик. Значение меняется через progressGain. Контекстное меню сообщит о нехватке знаний. Требования ко всему источнику работ могут перекрыть условия отдельных заказов. Используйте их только для общих ограничений, например для допуска к станку.</LL-PatchingWorkgivers>
+  <LL-PatchingInteractions>Редактор не поддерживает патчи взаимодействий. См. документацию по ручной настройке.</LL-PatchingInteractions>
+  <LL-PatchingResearch>Для исследований задаются только требования. Обычно подходят научные дисциплины, электроника и инженерное дело. Хотя бы один назначенный исследователь должен владеть всеми указанными компетенциями.</LL-PatchingResearch>
+  <LL-PatchingRecipes>Здесь перечислены явно заданные рецепты, включая операции. Если рецепт создаётся автоматически, изменяйте сам предмет. Для операций обычно нужны медицина или бионика, для изготовления — ремесленные компетенции.</LL-PatchingRecipes>
+  <LL-PatchingItems>Рецепты большинства предметов создаются при запуске игры. Меняйте сами предметы. При выборе компетенций учитывайте рекомендации по их назначению.</LL-PatchingItems>
+  <LL-PatchingHediffs>Редактор не поддерживает патчи состояний здоровья. См. документацию по ручной настройке.</LL-PatchingHediffs>
+  <LL-PatchingJobs>Для заданий можно задать только опыт. Требования для отдыха, чтения и игр не поддерживаются. Изменения могут нарушить работу других модов.</LL-PatchingJobs>
+  <LL-PatchingBuildings>Постройкам можно задать требования и опыт за строительство и разборку. За разборку корабельного модуля можно дать опыт по кораблестроению, механике, электронике и инженерному делу. За простые объекты и собственные постройки давайте опыт умеренно. Требования обычно выбирают из строительных и инженерных дисциплин.</LL-PatchingBuildings>
+  <LL-PatchingBackstories>При создании персонажа учитываются детство и взрослая жизнь. Неописанные предыстории не дают компетенций. Учитывайте образование и специализацию персонажа. Для племенного детства обычно подходят речь и прикладные навыки. Для солдат — первая помощь. Сложные научные знания оставляйте специалистам.\n\nКнопка «Добавить условие» позволяет задать набор возможных компетенций, число попыток и вероятность успеха. При каждом успехе персонаж получает одну компетенцию из списка. Чтобы изменить условие, выберите его.</LL-PatchingBackstories>
+  <LL-PatchOutput>Файлы сохраняются в %appdata%\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\DevOutput\LifeLessons. Перенесите патчи из Content в Life Lessons/Content/Mods или в загружаемую папку своего мода. Патчи основной игры и дополнений туда не помещайте.\n\nДобавьте записи из LoadFoldersAddon.xml в LoadFolders.xml. Для новых ProficiencyDef используется MayRequire. Учитываются обычный packageId и вариант с суффиксом _Steam. При наследовании учитываются оба определения.</LL-PatchOutput>
+  <LL-PatcherCapabilities2>Шаблоны предысторий сохраняются в настройках мода. Поиск не учитывает регистр. Кнопка «Добавить к отобранным» действует на все видимые предыстории. Категории можно перетаскивать за заголовок. Их порядок сохраняется. Состояния здоровья и взаимодействия доступны только для просмотра. Раздел объектов показывает все ThingDef выбранного мода.</LL-PatcherCapabilities2>
+  <LL-LabelCapabilities>Возможности редактора</LL-LabelCapabilities>
+  <LL-LabelCapabilities2>Советы по патчам</LL-LabelCapabilities2>
+  <LL-LabelRewards>Опыт</LL-LabelRewards>
+  <LL-LabelRequirements>Требования</LL-LabelRequirements>
+  <LL-LabelSoftRequirements>Необязательные требования</LL-LabelSoftRequirements>
+  <LL-LabelDeconRewards>Опыт за разборку</LL-LabelDeconRewards>
+  <LL-LabelWorkgivers>Источники работ</LL-LabelWorkgivers>
+  <LL-LabelInteractions>Взаимодействия</LL-LabelInteractions>
+  <LL-LabelResearch>Исследования</LL-LabelResearch>
+  <LL-LabelRecipes>Рецепты</LL-LabelRecipes>
+  <LL-LabelItems>Предметы</LL-LabelItems>
+  <LL-LabelHediffs>Состояния здоровья</LL-LabelHediffs>
+  <LL-LabelJobs>Задания</LL-LabelJobs>
+  <LL-LabelBuildings>Постройки</LL-LabelBuildings>
+  <LL-LabelBackstories>Предыстории</LL-LabelBackstories>
+  <LL-LabelOutput>Вывод</LL-LabelOutput>
+  <LL-ResearchUnlockedDefs>Открывает</LL-ResearchUnlockedDefs>
+  <LL-RequiredResearchBench>Место исследования</LL-RequiredResearchBench>
+  <LL-Prerequisites>Предпосылки</LL-Prerequisites>
+  <LL-Ingredients>Ингредиенты</LL-Ingredients>
+  <LL-RecipeUsers>Места изготовления</LL-RecipeUsers>
+  <LL-LabelProgressGain>Прирост опыта</LL-LabelProgressGain>
+  <LL-LabelProgressMult>Множитель опыта</LL-LabelProgressMult>
+  <LL-LabelMaxQuality>Предел качества</LL-LabelMaxQuality>
+  <LL-LabelWorkMult>Множитель скорости</LL-LabelWorkMult>
+  <LL-HasRecipe>Есть рецепт</LL-HasRecipe>
+  <LL-Deconstructible>Можно разобрать</LL-Deconstructible>
+  <LL-LabelSelectMod>Выбрать мод</LL-LabelSelectMod>
+  <LL-ThingComps>Компоненты объекта</LL-ThingComps>
+  <LL-SpawnCategories>Категории появления</LL-SpawnCategories>
+  <LL-SkillChanges>Изменения навыков</LL-SkillChanges>
+  <LL-ForcedTraits>Изменения навыков</LL-ForcedTraits>
+  <LL-DisabledWork>Недоступная работа</LL-DisabledWork>
+  <LL-LabelCopyTip>Копировать компетенции</LL-LabelCopyTip>
+  <LL-LabelPasteTip>Вставить компетенции</LL-LabelPasteTip>
+  <LL-LabelCopyAllTip>Применить скопированные компетенции ко всем отобранным предысториям</LL-LabelCopyAllTip>
+  <LL-LabelSearchDesc>Поиск по описанию</LL-LabelSearchDesc>
+  <LL-LabelSearchProf>Поиск компетенций</LL-LabelSearchProf>
+  <LL-LabelModFilter>Отбор по моду</LL-LabelModFilter>
+  <LL-LabelNone>Нет</LL-LabelNone>
+  <LL-LabelApplyFilters>Фильтр</LL-LabelApplyFilters>
+  <LL-FilterByDefNames>по defName</LL-FilterByDefNames>
+  <LL-FilterByLabels>по названию</LL-FilterByLabels>
+  <LL-FilterByDescription>по описанию</LL-FilterByDescription>
+  <LL-FilterByTitle>по названию предыстории</LL-FilterByTitle>
+  <LL-FilterBySpawnCategory>по категории предыстории</LL-FilterBySpawnCategory>
+  <LL-LabelAll>Все</LL-LabelAll>
+  <LL-LabelHelp>Помощь</LL-LabelHelp>
+  <LL-PatchTool>Редактор патчей</LL-PatchTool>
+  <LL-Hide>Скрыть</LL-Hide>
+  <LL-Show>Показать</LL-Show>
+  <LL-Patched>Есть патч</LL-Patched>
+  <LL-ButtonReward>Опыт</LL-ButtonReward>
+  <LL-ButtonRequire>Треб.</LL-ButtonRequire>
+  <LL-ButtonDeconReward>Разб.</LL-ButtonDeconReward>
+  <LL-ButtonAdd>Добавить</LL-ButtonAdd>
+  <LL-ButtonAddFiltered>Добавить к отобранным</LL-ButtonAddFiltered>
+  <LL-ButtonAddConditional>Добавить условие</LL-ButtonAddConditional>
+  <LL-ButtonAddTemplate>Добавить шаблон</LL-ButtonAddTemplate>
+  <LL-Conditional>Условие</LL-Conditional>
+  <LL-ConditionalRolls>Попытки</LL-ConditionalRolls>
+  <LL-ConditionalChance>Шанс за попытку, %</LL-ConditionalChance>
+  <LL-NewTemplateLabel>Новый шаблон</LL-NewTemplateLabel>
+  <LL-ApplyTemplate>Применить</LL-ApplyTemplate>
+  <LL-ReportActivityXp>Опыт за упражнения</LL-ReportActivityXp>
+  <LL-ReportsLabel>Отчёты</LL-ReportsLabel>
+</LanguageData>
