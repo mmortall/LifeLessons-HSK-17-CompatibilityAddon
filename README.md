@@ -10,7 +10,38 @@ Separate XML/Harmony compatibility addon, package ID `mmortall.lifelessons.hsk17
 - Waylith RimWorld 1.7.5028rev893 (.NET 10), HSK Alpha and Harmony.
 - TheLoneTec's [HSK Alternative Content](https://github.com/TheLoneTec/Life-Lessons-HSK-Alternative-Content) is a separate optional external customization. Its files are not included or relicensed. Compatibility with those replacements must be tested separately.
 
-Place this addon after Harmony and Core SK, immediately **before Life Lessons**. Its early runtime setup must run before the original mod constructor; this differs from ordinary translation-addon ordering. Do not combine with the old rebuilt `LifeLessons-HSK-17` DLL. Existing saves from that rebuild require explicit migration tests before use.
+## Installation
+
+[Русская инструкция с порядком загрузки](docs/INSTALL-RU.md).
+
+1. Use the supported Waylith RimWorld 1.7.5028rev893 / HSK Alpha profile with Harmony. Back up the profile and saves before testing this candidate.
+2. Download unchanged **Life Lessons 1.2.6** from the official release linked above. Extract its `LifeLessons` folder into `RimWorld/Mods`; keep all original files unchanged.
+3. Download `LifeLessons-HSK-17-CompatibilityAddon-candidate.zip` from this repository's [Releases](https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon/releases). Extract its `LifeLessonsHskAddon` folder separately into `RimWorld/Mods`. The source ZIP and GitHub's automatic Source code archives are for development and do not contain the compiled addon DLL.
+4. Disable the old rebuilt `LifeLessons-HSK-17` mod if installed. Enable the separate original mod and this addon. Keep other HSK mods in their normal relative order, with these constraints:
+
+   ```text
+   Harmony
+   Core SK
+   ResearchTreeSK (when present)
+   Life Lessons HSK 1.7 Compatibility Addon
+   Life Lessons 1.2.6
+   ...
+   HSK Russian localization addon (when used, last)
+   ```
+
+5. **Our addon must load immediately BEFORE Life Lessons**, after Harmony, Core SK and ResearchTreeSK. It installs runtime adapters before the original mod constructor. Copying the original folder first is fine; installation order and mod load order are different.
+6. Restart the game and test a new colony or a copy of a save. Select Russian in game settings if desired. Old saves from the rebuilt DLL need separate migration tests; do not assume compatibility.
+
+Expected folder layout:
+
+```text
+RimWorld/Mods/LifeLessons/About/About.xml
+RimWorld/Mods/LifeLessons/1.4/Assemblies/LifeLessons.dll
+RimWorld/Mods/LifeLessonsHskAddon/About/About.xml
+RimWorld/Mods/LifeLessonsHskAddon/Assemblies/LifeLessonsHskAddon.dll
+```
+
+The original assembly's `1.4` folder is part of the unchanged 1.2.6 release; do not rename it or merge the two mods. TheLoneTec replacement content is not required by this addon, is not bundled, and remains unverified. This candidate has passed isolated startup and save/reload checks; full classroom teaching and real production jobs remain unverified.
 
 ## Build and verification
 

@@ -48,5 +48,6 @@
   "tools/source-manifest.json",
   "Source/RuntimeBehaviorChecks.cs",
   "Source/CacheScanGuards.cs",
-  "docs/evidence/runtime-2026-12-14.json"
+  "docs/evidence/runtime-2026-12-14.json",
+  "docs/INSTALL-RU.md"
 ]
