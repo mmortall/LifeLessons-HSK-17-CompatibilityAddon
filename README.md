@@ -17,7 +17,7 @@ Separate XML/Harmony compatibility addon, package ID `mmortall.lifelessons.hsk17
 1. Use the supported Waylith RimWorld 1.7.5028rev893 / HSK Alpha profile with Harmony. Back up the profile and saves before testing this candidate.
 2. Download unchanged **Life Lessons 1.2.6** from the official release linked above. Extract its `LifeLessons` folder into `RimWorld/Mods`; keep all original files unchanged.
 3. Download `LifeLessons-HSK-17-CompatibilityAddon-candidate.zip` from this repository's [Releases](https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon/releases). Extract its `LifeLessonsHskAddon` folder separately into `RimWorld/Mods`. The source ZIP and GitHub's automatic Source code archives are for development and do not contain the compiled addon DLL.
-4. Disable the old rebuilt `LifeLessons-HSK-17` mod if installed. Enable the separate original mod and this addon. Keep other HSK mods in their normal relative order, with these constraints:
+4. Enable the separate original mod and this addon. Keep other HSK mods in their normal relative order, with these constraints:
 
    ```text
    Harmony
@@ -30,7 +30,7 @@ Separate XML/Harmony compatibility addon, package ID `mmortall.lifelessons.hsk17
    ```
 
 5. **Our addon must load immediately BEFORE Life Lessons**, after Harmony, Core SK and ResearchTreeSK. It installs runtime adapters before the original mod constructor. Copying the original folder first is fine; installation order and mod load order are different.
-6. Restart the game and test a new colony or a copy of a save. Select Russian in game settings if desired. Old saves from the rebuilt DLL need separate migration tests; do not assume compatibility.
+6. Restart the game and test a new colony or a copy of a save. Select Russian in game settings if desired.
 
 Expected folder layout:
 

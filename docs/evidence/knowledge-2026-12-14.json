@@ -82,7 +82,7 @@
   ],
   "unverified": [
     "Actual multi-tick bed construction job, production bills and classroom lessons",
-    "Migration from private rebuilt content tree to unchanged upstream content",
+    "Migration between different knowledge trees",
     "Rendered UI and screenshots",
     "Additional same-process legacy replay with final QA frame scheduling; separate cold reload passed"
   ]

@@ -41,7 +41,7 @@ Partial credit is a floor: it never reduces an existing record, completes a subj
 
 These mappings address knowledge checks. They do not bypass disabled work types, missing materials, research, reachability, health, ideology or other construction rules. A qualified pawn can still be unable to build for those reasons.
 
-The current private rebuilt installation has a different content tree from unchanged 1.2.6. A local repair using this same independent source can be applied there without publishing or replacing the legacy DLL. Switching that save to the original mod is a separate migration, not part of this repair.
+The addon restores knowledge within the installed content tree. Switching a save to a different content tree requires a separate migration test.
 
 ## Earlier validation (alpha.2)
 

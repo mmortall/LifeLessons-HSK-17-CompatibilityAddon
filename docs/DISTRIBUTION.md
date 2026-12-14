@@ -20,4 +20,4 @@ The separately compiled LifeLessonsHskAddon.dll and its allowlisted mod ZIP cont
 
 Compilation is insufficient. Isolated startup, zero unresolved compatibility methods, three pawn components, Russian proficiency labels, schedule registration, study counters/cancellation, research qualification overloads and save/reload passed on 14 December 2026. See docs/evidence/runtime-2026-12-14.json in the source export.
 
-Full classroom teaching and active schedule editing, actual recipe jobs/XP/quality, rendered UI, optional replacement content and old rebuilt-port save migration remain unverified. Keep the main installation unchanged until those gates pass. CI packaging does not establish full gameplay compatibility.
+Full classroom teaching and active schedule editing, actual recipe jobs/XP/quality, rendered UI, optional replacement content and save migration between different knowledge trees remain unverified. Keep the main installation unchanged until those gates pass. CI packaging does not establish full gameplay compatibility.

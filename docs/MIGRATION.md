@@ -37,7 +37,7 @@ These are implementation scope statements. Successful compilation does not verif
 
 1. Keep original saves and current installation backed up.
 2. Install unchanged Life Lessons 1.2.6 separately from the official release.
-3. Extract the addon ZIP into Mods. Do not mix it with the old rebuilt LifeLessons.dll.
+3. Extract the addon ZIP into Mods. Keep the addon and original dependency in separate mod folders.
 4. Load Harmony, Core SK and ResearchTreeSK first, then this addon immediately before Life Lessons. A general Russian localization addon may remain last.
 5. Test a new isolated profile before migrating an existing colony.
 
@@ -59,4 +59,4 @@ This standalone repository was initialized from the independent source manifest 
 - Isolated startup, three spawned colonists, 33 Russian proficiency labels, 30 generated books and ten runtime assertions: passed.
 - Save/reload restored the current activity reference and 123 ticks of progress. All 427 original dependency files still match the release archive.
 - No addon/Life Lessons runtime errors in the completed pass. Ten existing environment/HSK errors remain: eight missing Vulkan layer manifests and two Stratum patches from HSK More Balance.
-- Full classroom teaching, active schedule editing, rendered UI, actual production jobs, optional content and old rebuilt-port save migration remain unverified. This is a development candidate, not deployment certification. See [runtime evidence](evidence/runtime-2026-12-14.json).
+- Full classroom teaching, active schedule editing, rendered UI, actual production jobs, optional content and save migration between different knowledge trees remain unverified. This is a development candidate, not deployment certification. See [runtime evidence](evidence/runtime-2026-12-14.json).
