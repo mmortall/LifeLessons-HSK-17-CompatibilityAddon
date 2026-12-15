@@ -15,6 +15,8 @@ internal static class LocalizationPatches
     };
     internal static void Install(Harmony harmony)
     {
+        harmony.Patch(AccessTools.Method(typeof(LoadedLanguage),"InjectIntoData_AfterImpliedDefs"),
+            postfix:new HarmonyMethod(typeof(LocalizationPatches),nameof(LocalizeBooks)));
         foreach (var name in new[]{"LessonPlan", "ClassSchedule", "CompInspectStringTeacherDesk", "CompStatEntryClassEffectiveness", "LearningActivity", "JobDriver_Activity"})
         {
             var type = ApiBridges.Dependency.Assembly.GetType("LifeLessons." + name)!;
@@ -51,7 +53,41 @@ internal static class LocalizationPatches
             else yield return instruction;
         }
     }
-    private static string Subject(object proficiency) => LanguageDatabase.activeLanguage.LegacyFolderName == "Russian" ? ((Def)proficiency).label : (string)StateGuards.Read(proficiency,"proficiencyAdjective")!;
+    private static bool Translated => LanguageDatabase.activeLanguage.LegacyFolderName is
+        "Russian" or "Ukrainian" or "ChineseSimplified" or "Spanish" or "PortugueseBrazilian" or "Korean";
+
+    private static IEnumerable<Def> Definitions(string name)
+    {
+        var type=ApiBridges.Dependency.Assembly.GetType("LifeLessons."+name)!;
+        return ((System.Collections.IEnumerable)typeof(DefDatabase<>).MakeGenericType(type)
+            .GetProperty("AllDefsListForReading")!.GetValue(null)!).Cast<Def>();
+    }
+    private static void LocalizeBooks()
+    {
+        if(!Translated || !Translator.CanTranslate("TextbookItemLabel")) return;
+        var subjects=Definitions("ProficiencyDef").ToDictionary(d=>d.defName);
+        foreach(var subject in subjects.Values.Concat(Definitions("ProficiencyCategoryDef")))
+        {
+            // Variant-only entries must never be injected into a Def absent from this tree.
+            var key=DefinitionGuards.Expanded ? "LL17Tree_"+subject.defName+"_label" : "LL17Subject"+subject.defName;
+            if(!Translator.CanTranslate(key)) continue;
+            subject.label=Text(key);
+            var description="LL17Tree_"+subject.defName+"_description";
+            if(DefinitionGuards.Expanded && Translator.CanTranslate(description)) subject.description=Text(description);
+            subject.ClearCachedData();
+        }
+        foreach(var book in DefDatabase<ThingDef>.AllDefs.Where(d=>d.thingClass?.FullName=="LifeLessons.Textbook" && d.defName.StartsWith("LLTextbook_")))
+        {
+            var id=book.defName.Substring("LLTextbook_".Length);
+            var key="LL17Volume"+id;
+            var title=Translator.CanTranslate(key) ? Text(key) : subjects.GetValueOrDefault(id)?.label;
+            if(string.IsNullOrEmpty(title)) continue;
+            book.label="TextbookItemLabel".Translate(title);
+            book.description=Text("TextbookItemDescription");
+            book.ClearCachedData();
+        }
+    }
+    private static string Subject(object proficiency) => Translated ? ((Def)proficiency).label : (string)StateGuards.Read(proficiency,"proficiencyAdjective")!;
     private static string Label(object properties) => "LL17Classroom".Translate().ToString();
     private static string Description(object properties) => "LL17ClassroomDesc".Translate().ToString();
     private static string Text(string key) => key.Translate().ToString();

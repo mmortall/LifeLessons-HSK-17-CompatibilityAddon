@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLTCreateLessonPlan.text>여기에서 수업 계획과 시간표를 작성할 수 있습니다. 계획에는 과목, 학생, 교사를 지정합니다. 왼쪽 패널의 '+'를 클릭해 계획을 만드세요.</LLTCreateLessonPlan.text>
+  <LLTAssignProfToPlan.text>왼쪽에서 역량을 클릭해 계획에 추가하세요. 마우스 커서를 올리면 이미 해당 과목을 익힌 사람과 수강에 필요한 기초 지식을 갖춘 사람을 확인할 수 있습니다.</LLTAssignProfToPlan.text>
+  <LLTProfEffectivenessReview.text>수업에서 얻는 경험치는 모든 과목에 나뉘어 배분됩니다. 과목 수가 많을수록 각 과목에 돌아가는 경험치가 줄어듭니다. 자세한 내용을 보려면 효율 백분율에 마우스 커서를 올리세요.</LLTProfEffectivenessReview.text>
+  <LLTAddStudent.text>학생들은 수업의 각 과목에 대한 경험치를 얻습니다. 정착민을 학생 패널로 끌어다 놓으세요.</LLTAddStudent.text>
+  <LLTAddTeacher.text>교사는 자신이 가르치는 과목을 알고 있어야 합니다. 교사의 지능이 높을수록 학생들이 시간당 얻는 경험치가 많아집니다. 정착민을 교사 패널로 끌어다 놓으세요.</LLTAddTeacher.text>
+  <LLTCreateSchedule.text>이제 정착민들이 언제 수업에 모일지 지정하세요. 중앙 패널의 '+'를 클릭해 시간표를 만드세요.</LLTCreateSchedule.text>
+  <LLTAssignHour.text>시간표는 15일 단위의 한 계절을 기준으로 작성됩니다. 같은 계획이 배정된 인접한 시간대는 하나의 연속된 수업을 이룹니다. 학생들이 교실까지 이동할 시간을 고려해 2–3시간씩 배정하세요. 쉬는 시간도 1–2시간씩 남겨 두세요. 중앙에서 계획을 선택한 뒤 원하는 시간을 클릭하세요.</LLTAssignHour.text>
+  <LLTBulkAssign.text>왼쪽의 날짜 표시나 위쪽의 시간을 클릭하면 행이나 열 전체를 한 번에 채울 수 있습니다.</LLTBulkAssign.text>
+  <LLTEnd.text>지도에서 교사용 책상이나 수업 장소를 선택하고 시간표를 배정하세요. 교육에는 시간이 걸립니다. 때로는 이미 숙련된 전문가를 구하는 편이 더 쉬울 수도 있습니다. 창을 닫으면 튜토리얼이 완료됩니다.</LLTEnd.text>
+  <LLTCreateLessonPlan.rejectInputMessage>먼저 수업 계획을 만드세요.</LLTCreateLessonPlan.rejectInputMessage>
+  <LLTAssignProfToPlan.rejectInputMessage>역량을 클릭해 계획에 추가하세요.</LLTAssignProfToPlan.rejectInputMessage>
+  <LLTProfEffectivenessReview.rejectInputMessage>효율 백분율에 마우스 커서를 올리세요.</LLTProfEffectivenessReview.rejectInputMessage>
+  <LLTAddStudent.rejectInputMessage>수업 계획에 학생을 추가하세요.</LLTAddStudent.rejectInputMessage>
+  <LLTAddTeacher.rejectInputMessage>교사를 배정하세요.</LLTAddTeacher.rejectInputMessage>
+  <LLTCreateSchedule.rejectInputMessage>시간표를 만드세요.</LLTCreateSchedule.rejectInputMessage>
+  <LLTAssignHour.rejectInputMessage>계획을 선택해 원하는 시간에 배정하세요.</LLTAssignHour.rejectInputMessage>
+  <LLTBulkAssign.rejectInputMessage>시간표의 행 또는 열 머리글을 클릭하세요.</LLTBulkAssign.rejectInputMessage>
+  <LLTEnd.rejectInputMessage>나가려면 Esc 키를 누르세요.</LLTEnd.rejectInputMessage>
+</LanguageData>

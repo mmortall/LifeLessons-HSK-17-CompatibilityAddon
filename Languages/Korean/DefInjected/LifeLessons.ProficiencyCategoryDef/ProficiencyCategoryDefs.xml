@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ProficiencyCategory_FundamentalCapability.label>기초 기술</ProficiencyCategory_FundamentalCapability.label>
+  <ProficiencyCategory_AdvancedCapability.label>특수 기술</ProficiencyCategory_AdvancedCapability.label>
+  <ProficiencyCategory_Fabrication.label>기초 제작</ProficiencyCategory_Fabrication.label>
+  <ProficiencyCategory_Engineering.label>공학</ProficiencyCategory_Engineering.label>
+  <ProficiencyCategory_Construction.label>건설</ProficiencyCategory_Construction.label>
+  <ProficiencyCategory_Biology.label>생물학</ProficiencyCategory_Biology.label>
+  <ProficiencyCategory_FundamentalCapability.description>말하기와 걷기 같은 일상적인 능력입니다.</ProficiencyCategory_FundamentalCapability.description>
+  <ProficiencyCategory_AdvancedCapability.description>복잡하거나 드문 실용 기술입니다.</ProficiencyCategory_AdvancedCapability.description>
+  <ProficiencyCategory_Fabrication.description>간단한 도구를 이용한 물품 및 의복 제작입니다.</ProficiencyCategory_Fabrication.description>
+  <ProficiencyCategory_Engineering.description>복잡한 장치, 도구 및 로봇 제작입니다.</ProficiencyCategory_Engineering.description>
+  <ProficiencyCategory_Construction.description>구조물 건설 및 이동수단 제작입니다.</ProficiencyCategory_Construction.description>
+  <ProficiencyCategory_Biology.description>생명체에 관한 과학입니다.</ProficiencyCategory_Biology.description>
+</LanguageData>

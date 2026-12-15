@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachClass.reportString>正在授课。</TeachClass.reportString>
+  <AttendClass.reportString>正在上课学习。</AttendClass.reportString>
+  <LLBrainStorming.reportString>正在思考“{proficiency}”课题 (TargetA)。</LLBrainStorming.reportString>
+  <LLReadBookAt.reportString>正在阅读“{proficiency}”教材 (TargetA)。</LLReadBookAt.reportString>
+  <LLLanguageStudy.reportString>正在学习语言 (TargetA)。</LLLanguageStudy.reportString>
+  <LLDocumenting.reportString>正在记录“{proficiencyAdjective}”相关结果 (TargetA)。</LLDocumenting.reportString>
+  <LLDrafting.reportString>正在绘制“{proficiencyAdjective}”相关图纸 (TargetA)。</LLDrafting.reportString>
+  <LLAnalyzeConstellation.reportString>正在观测星辰与星座 (TargetA)。</LLAnalyzeConstellation.reportString>
+  <LLMathDocumenting.reportString>正在练习计算与测量 (TargetA)。</LLMathDocumenting.reportString>
+  <LLRigorization.reportString>正在完善“{proficiencyAdjective}”相关定理 (TargetA)。</LLRigorization.reportString>
+  <LLExperimenting.reportString>正在验证“{proficiencyAdjective}”相关理论 (TargetA)。</LLExperimenting.reportString>
+  <LLChemicalExperimenting.reportString>正在进行化学实验 (TargetA)。</LLChemicalExperimenting.reportString>
+  <LLTinkering.reportString>正在研究“{proficiencyAdjective}”相关零部件 (TargetA)。</LLTinkering.reportString>
+  <LLAnalyzeBuilding.reportString>正在围绕“{proficiencyAdjective}”研究 TargetA。</LLAnalyzeBuilding.reportString>
+  <LLAnalyzeGadget.reportString>正在围绕“{proficiencyAdjective}”研究物品。</LLAnalyzeGadget.reportString>
+  <LLReverseEngineer.reportString>正在围绕“{proficiencyAdjective}”拆解物品。</LLReverseEngineer.reportString>
+  <LLCritterAutopsy.reportString>正在进行解剖 (TargetB, TargetA)。</LLCritterAutopsy.reportString>
+  <LLHumanoidAutopsy.reportString>正在进行解剖 (TargetB, TargetA)。</LLHumanoidAutopsy.reportString>
+  <LLAnalyzePlant.reportString>正在研究有机物质 (TargetB, TargetA)。</LLAnalyzePlant.reportString>
+  <LLAnalyzeGeothermalVent.reportString>正在研究 TargetA 的地热特性。</LLAnalyzeGeothermalVent.reportString>
+</LanguageData>

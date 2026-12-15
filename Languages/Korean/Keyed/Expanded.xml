@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL17Tree_ProficiencyCategory_Medical_label>의학</LL17Tree_ProficiencyCategory_Medical_label>
+  <LL17Tree_ProficiencyCategory_PlantCare_label>재배</LL17Tree_ProficiencyCategory_PlantCare_label>
+  <LL17Tree_ProficiencyCategory_Cooking_label>기초 요리</LL17Tree_ProficiencyCategory_Cooking_label>
+  <LL17Tree_ProficiencyCategory_CookingAdvanced_label>고급 요리</LL17Tree_ProficiencyCategory_CookingAdvanced_label>
+  <LL17Tree_ProficiencyCategory_FabricationAdvanced_label>고급 제조</LL17Tree_ProficiencyCategory_FabricationAdvanced_label>
+  <LL17Tree_ProficiencyCategory_Knowledge_label>일반 지식</LL17Tree_ProficiencyCategory_Knowledge_label>
+  <LL17Tree_ProficiencyCategory_KnowledgePhysics_label>물리학</LL17Tree_ProficiencyCategory_KnowledgePhysics_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_label>특이 물리학</LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistry_label>화학</LL17Tree_ProficiencyCategory_KnowledgeChemistry_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_label>심화 화학</LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeology_label>지질학</LL17Tree_ProficiencyCategory_KnowledgeGeology_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_label>심화 지질학</LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_label>
+  <LL17Tree_ProficiencyCategory_Medical_description>치료, 수술 및 기타 의료 처치입니다.</LL17Tree_ProficiencyCategory_Medical_description>
+  <LL17Tree_ProficiencyCategory_PlantCare_description>식물의 재배와 관리입니다.</LL17Tree_ProficiencyCategory_PlantCare_description>
+  <LL17Tree_ProficiencyCategory_Cooking_description>음식을 조리하는 기본적인 방법입니다.</LL17Tree_ProficiencyCategory_Cooking_description>
+  <LL17Tree_ProficiencyCategory_CookingAdvanced_description>복잡한 조리 기법입니다.</LL17Tree_ProficiencyCategory_CookingAdvanced_description>
+  <LL17Tree_ProficiencyCategory_FabricationAdvanced_description>복잡한 공작기계와 도구를 이용한 제품 제조입니다.</LL17Tree_ProficiencyCategory_FabricationAdvanced_description>
+  <LL17Tree_ProficiencyCategory_Knowledge_description>역사와 과학에 관한 이론적 지식입니다.</LL17Tree_ProficiencyCategory_Knowledge_description>
+  <LL17Tree_ProficiencyCategory_KnowledgePhysics_description>물리 현상에 관한 이론입니다.</LL17Tree_ProficiencyCategory_KnowledgePhysics_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_description>특이한 물리 과정에 관한 이론입니다.</LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistry_description>물질과 반응에 관한 기초 화학입니다.</LL17Tree_ProficiencyCategory_KnowledgeChemistry_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_description>화학의 전문 분야입니다.</LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeology_description>암석과 광물에 관한 지식입니다.</LL17Tree_ProficiencyCategory_KnowledgeGeology_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_description>지질학의 전문 분야입니다.</LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_description>
+  <LL17Tree_BasicMathematics_label>기초 수학</LL17Tree_BasicMathematics_label>
+  <LL17Tree_Construction_label>건설</LL17Tree_Construction_label>
+  <LL17Tree_AdvancedMathematics_label>고등 수학</LL17Tree_AdvancedMathematics_label>
+  <LL17Tree_AdvancedConstruction_label>고급 건설</LL17Tree_AdvancedConstruction_label>
+  <LL17Tree_ShipBuilding_label>우주선 건조</LL17Tree_ShipBuilding_label>
+  <LL17Tree_BasicScience_label>기초 과학</LL17Tree_BasicScience_label>
+  <LL17Tree_AdvancedScience_label>고급 과학</LL17Tree_AdvancedScience_label>
+  <LL17Tree_Astronomy_label>천문학</LL17Tree_Astronomy_label>
+  <LL17Tree_Chemistry_label>기초 화학</LL17Tree_Chemistry_label>
+  <LL17Tree_MedicinalChemistry_label>의약 화학</LL17Tree_MedicinalChemistry_label>
+  <LL17Tree_BasicPsychochemistry_label>기초 정신화학</LL17Tree_BasicPsychochemistry_label>
+  <LL17Tree_EnvironmentalChemistry_label>환경 화학</LL17Tree_EnvironmentalChemistry_label>
+  <LL17Tree_MaterialsChemistry_label>재료 화학</LL17Tree_MaterialsChemistry_label>
+  <LL17Tree_Geology_label>기초 지질학</LL17Tree_Geology_label>
+  <LL17Tree_SoilScience_label>토양학</LL17Tree_SoilScience_label>
+  <LL17Tree_AdvancedGeology_label>고급 지질학</LL17Tree_AdvancedGeology_label>
+  <LL17Tree_Geochemistry_label>지구화학</LL17Tree_Geochemistry_label>
+  <LL17Tree_PetroleumGeology_label>석유 지질학</LL17Tree_PetroleumGeology_label>
+  <LL17Tree_AdvancedChemistry_label>고급 화학</LL17Tree_AdvancedChemistry_label>
+  <LL17Tree_PharmaceuticalChemistry_label>제약 화학</LL17Tree_PharmaceuticalChemistry_label>
+  <LL17Tree_PsychochemistryAdvanced_label>고급 정신화학</LL17Tree_PsychochemistryAdvanced_label>
+  <LL17Tree_Agrochemistry_label>농화학</LL17Tree_Agrochemistry_label>
+  <LL17Tree_IndustrialChemistry_label>공업 화학</LL17Tree_IndustrialChemistry_label>
+  <LL17Tree_Petrochemistry_label>석유화학</LL17Tree_Petrochemistry_label>
+  <LL17Tree_PolymerChemistry_label>고분자 화학</LL17Tree_PolymerChemistry_label>
+  <LL17Tree_Biology_label>고급 생물학</LL17Tree_Biology_label>
+  <LL17Tree_Hydroponics_label>수경 재배</LL17Tree_Hydroponics_label>
+  <LL17Tree_FirstAid_label>응급처치</LL17Tree_FirstAid_label>
+  <LL17Tree_AdvancedFirstAid_label>고급 응급처치</LL17Tree_AdvancedFirstAid_label>
+  <LL17Tree_Medical_label>임상 의학</LL17Tree_Medical_label>
+  <LL17Tree_TransplantSurgery_label>이식 외과</LL17Tree_TransplantSurgery_label>
+  <LL17Tree_TraumaSurgery_label>외상 외과</LL17Tree_TraumaSurgery_label>
+  <LL17Tree_PlasticSurgery_label>성형외과</LL17Tree_PlasticSurgery_label>
+  <LL17Tree_GeneralSurgery_label>일반외과</LL17Tree_GeneralSurgery_label>
+  <LL17Tree_Orthopedics_label>정형외과</LL17Tree_Orthopedics_label>
+  <LL17Tree_Neurosurgery_label>신경외과</LL17Tree_Neurosurgery_label>
+  <LL17Tree_CardiothoracicSurgery_label>심장혈관흉부외과</LL17Tree_CardiothoracicSurgery_label>
+  <LL17Tree_PlantCare_label>식물 관리</LL17Tree_PlantCare_label>
+  <LL17Tree_Forestry_label>임학</LL17Tree_Forestry_label>
+  <LL17Tree_Ecology_label>생태학</LL17Tree_Ecology_label>
+  <LL17Tree_Cultivation_label>작물 재배</LL17Tree_Cultivation_label>
+  <LL17Tree_Fertilization_label>시비</LL17Tree_Fertilization_label>
+  <LL17Tree_BasicFabrication_label>기초 제작</LL17Tree_BasicFabrication_label>
+  <LL17Tree_Smithing_label>대장 기술</LL17Tree_Smithing_label>
+  <LL17Tree_ArmorSmith_label>방어구 제작</LL17Tree_ArmorSmith_label>
+  <LL17Tree_Labourer_label>육체노동</LL17Tree_Labourer_label>
+  <LL17Tree_Artisan_label>세공</LL17Tree_Artisan_label>
+  <LL17Tree_Glassworking_label>유리 가공</LL17Tree_Glassworking_label>
+  <LL17Tree_Mechanics_label>기계학</LL17Tree_Mechanics_label>
+  <LL17Tree_AdvancedFabrication_label>고급 제작</LL17Tree_AdvancedFabrication_label>
+  <LL17Tree_PowerarmorAssembly_label>강화 갑옷 조립</LL17Tree_PowerarmorAssembly_label>
+  <LL17Tree_LaserManipulation_label>레이저 기술</LL17Tree_LaserManipulation_label>
+  <LL17Tree_PlasmaManipulation_label>플라스마 기술</LL17Tree_PlasmaManipulation_label>
+  <LL17Tree_Physics_label>물리학</LL17Tree_Physics_label>
+  <LL17Tree_Biosynthesis_label>생합성</LL17Tree_Biosynthesis_label>
+  <LL17Tree_Bioelectronics_label>생체 전자공학</LL17Tree_Bioelectronics_label>
+  <LL17Tree_Robotics_label>로봇공학</LL17Tree_Robotics_label>
+  <LL17Tree_Fusion_label>핵융합</LL17Tree_Fusion_label>
+  <LL17Tree_Nuclear_label>핵분열</LL17Tree_Nuclear_label>
+  <LL17Tree_Electromagnetism_label>전자기학</LL17Tree_Electromagnetism_label>
+  <LL17Tree_Wavelengths_label>파동 물리학</LL17Tree_Wavelengths_label>
+  <LL17Tree_Engineering_label>공학</LL17Tree_Engineering_label>
+  <LL17Tree_Cooking_label>요리</LL17Tree_Cooking_label>
+  <LL17Tree_Grilling_label>그릴 요리</LL17Tree_Grilling_label>
+  <LL17Tree_Roasting_label>오븐 구이</LL17Tree_Roasting_label>
+  <LL17Tree_Baking_label>제빵</LL17Tree_Baking_label>
+  <LL17Tree_Boiling_label>삶기</LL17Tree_Boiling_label>
+  <LL17Tree_Brewing_label>음료 제조</LL17Tree_Brewing_label>
+  <LL17Tree_Stew_label>스튜 요리</LL17Tree_Stew_label>
+  <LL17Tree_PanFrying_label>팬에 굽기</LL17Tree_PanFrying_label>
+  <LL17Tree_Searing_label>겉면 익히기</LL17Tree_Searing_label>
+  <LL17Tree_Simmering_label>약불로 끓이기</LL17Tree_Simmering_label>
+  <LL17Tree_SkilledCooking_label>고급 요리</LL17Tree_SkilledCooking_label>
+  <LL17Tree_StirFrying_label>센 불에 볶기</LL17Tree_StirFrying_label>
+  <LL17Tree_Sauteing_label>기름에 볶기</LL17Tree_Sauteing_label>
+  <LL17Tree_Braising_label>브레이징</LL17Tree_Braising_label>
+  <LL17Tree_Basting_label>육즙 끼얹기</LL17Tree_Basting_label>
+  <LL17Tree_Poaching_label>수란식 조리</LL17Tree_Poaching_label>
+  <LL17Tree_SousVide_label>수비드</LL17Tree_SousVide_label>
+  <LL17Tree_PressureCooking_label>압력 조리</LL17Tree_PressureCooking_label>
+  <LL17Tree_Fermentation_label>발효</LL17Tree_Fermentation_label>
+  <LL17Tree_CheeseMaking_label>치즈 제조</LL17Tree_CheeseMaking_label>
+  <LL17Tree_DeepFrying_label>튀김</LL17Tree_DeepFrying_label>
+  <LL17Tree_Caramelization_label>캐러멜화</LL17Tree_Caramelization_label>
+  <LL17Tree_Bionics_label>생체공학</LL17Tree_Bionics_label>
+  <LL17Tree_BasicMathematics_description>셈과 간단한 수학 연산을 다루는 능력입니다.</LL17Tree_BasicMathematics_description>
+  <LL17Tree_Construction_description>가구 제작 및 간단한 구조물 건설입니다.</LL17Tree_Construction_description>
+  <LL17Tree_AdvancedMathematics_description>응용 문제 해결을 위한 복잡한 수학적 기법의 활용입니다.</LL17Tree_AdvancedMathematics_description>
+  <LL17Tree_AdvancedConstruction_description>복잡한 구조물 건설 및 기계 장치 설치입니다.</LL17Tree_AdvancedConstruction_description>
+  <LL17Tree_ShipBuilding_description>우주선 모듈을 설계하고 조립하는 기술입니다.</LL17Tree_ShipBuilding_description>
+  <LL17Tree_BasicScience_description>과학적 방법론과 연구 수행의 기초에 대한 지식입니다.</LL17Tree_BasicScience_description>
+  <LL17Tree_AdvancedScience_description>복잡한 과학적 방법과 과정에 대한 이해입니다.</LL17Tree_AdvancedScience_description>
+  <LL17Tree_Astronomy_description>천체의 특성과 상호작용에 대한 연구입니다.</LL17Tree_Astronomy_description>
+  <LL17Tree_Chemistry_description>단순한 화학 반응과 혼합물에 대한 지식입니다.</LL17Tree_Chemistry_description>
+  <LL17Tree_MedicinalChemistry_description>구하기 쉬운 원료로 의약품을 제조하는 기술입니다.</LL17Tree_MedicinalChemistry_description>
+  <LL17Tree_BasicPsychochemistry_description>단순한 향정신성 물질을 제조하는 기술입니다.</LL17Tree_BasicPsychochemistry_description>
+  <LL17Tree_EnvironmentalChemistry_description>화학 물질이 환경에 미치는 영향에 대한 이해입니다.</LL17Tree_EnvironmentalChemistry_description>
+  <LL17Tree_MaterialsChemistry_description>원료의 화학적 특성과 소재 제조 방법에 대한 지식입니다.</LL17Tree_MaterialsChemistry_description>
+  <LL17Tree_Geology_description>흔한 광물과 암석을 식별하는 능력입니다.</LL17Tree_Geology_description>
+  <LL17Tree_SoilScience_description>토양과 지표층의 천연자원에 대한 지식입니다.</LL17Tree_SoilScience_description>
+  <LL17Tree_AdvancedGeology_description>희귀 광물과 복잡한 지질 구조에 대한 연구입니다.</LL17Tree_AdvancedGeology_description>
+  <LL17Tree_Geochemistry_description>암석의 화학적 조성과 원소의 분포에 대한 연구입니다.</LL17Tree_Geochemistry_description>
+  <LL17Tree_PetroleumGeology_description>탄화수소의 생성, 축적 및 이동 과정에 대한 지식입니다.</LL17Tree_PetroleumGeology_description>
+  <LL17Tree_AdvancedChemistry_description>복잡한 화학 반응과 혼합물을 다루는 기술입니다.</LL17Tree_AdvancedChemistry_description>
+  <LL17Tree_PharmaceuticalChemistry_description>복잡한 의약 물질의 특성과 제조 방법에 대한 지식입니다.</LL17Tree_PharmaceuticalChemistry_description>
+  <LL17Tree_PsychochemistryAdvanced_description>화학 물질이 정신과 행동에 미치는 영향에 대한 연구입니다.</LL17Tree_PsychochemistryAdvanced_description>
+  <LL17Tree_Agrochemistry_description>농업에서 비료와 작물 보호제 및 기타 물질을 활용하는 기술입니다.</LL17Tree_Agrochemistry_description>
+  <LL17Tree_IndustrialChemistry_description>화학적 및 물리적 방법을 이용해 산업 규모로 원료를 가공하는 기술입니다.</LL17Tree_IndustrialChemistry_description>
+  <LL17Tree_Petrochemistry_description>석유와 가스로부터 화학 제품을 제조하는 기술입니다.</LL17Tree_Petrochemistry_description>
+  <LL17Tree_PolymerChemistry_description>고분자의 구조, 합성 및 특성에 대한 연구입니다.</LL17Tree_PolymerChemistry_description>
+  <LL17Tree_Biology_description>해부학과 생물체 내에서 일어나는 복잡한 과정에 대한 지식입니다.</LL17Tree_Biology_description>
+  <LL17Tree_Hydroponics_description>토양 없이 식용 및 약용 식물을 재배하는 기술입니다.</LL17Tree_Hydroponics_description>
+  <LL17Tree_FirstAid_description>생명이 위급한 상황에서 기초 응급 처치를 수행하는 능력입니다.</LL17Tree_FirstAid_description>
+  <LL17Tree_AdvancedFirstAid_description>더 복잡한 응급 처치 기법을 능숙하게 구사하는 능력입니다.</LL17Tree_AdvancedFirstAid_description>
+  <LL17Tree_Medical_description>해부학, 진단 및 치료법에 대한 깊이 있는 지식입니다.</LL17Tree_Medical_description>
+  <LL17Tree_TransplantSurgery_description>기증자의 장기를 수혜자에게 이식하는 기술입니다.</LL17Tree_TransplantSurgery_description>
+  <LL17Tree_TraumaSurgery_description>중증 외상 시 시행하는 응급 외과 처치입니다.</LL17Tree_TraumaSurgery_description>
+  <LL17Tree_PlasticSurgery_description>조직과 신체 부위를 복원하고 그 형태를 바꾸는 기술입니다.</LL17Tree_PlasticSurgery_description>
+  <LL17Tree_GeneralSurgery_description>일반적인 외과 수술을 집도하는 기술입니다.</LL17Tree_GeneralSurgery_description>
+  <LL17Tree_Orthopedics_description>근골격계의 질환과 외상을 치료하는 기술입니다.</LL17Tree_Orthopedics_description>
+  <LL17Tree_Neurosurgery_description>뇌와 신경계를 외과적으로 치료하는 기술입니다.</LL17Tree_Neurosurgery_description>
+  <LL17Tree_CardiothoracicSurgery_description>심장 및 기타 흉부 장기에 대한 수술을 집도하는 기술입니다.</LL17Tree_CardiothoracicSurgery_description>
+  <LL17Tree_PlantCare_description>식물과 동물의 기초 생태 및 올바른 관리 방법에 대한 지식입니다.</LL17Tree_PlantCare_description>
+  <LL17Tree_Forestry_description>목재를 벌채하고 산림을 관리하는 기술입니다.</LL17Tree_Forestry_description>
+  <LL17Tree_Ecology_description>동물이 다른 생물 및 환경과 맺는 상호 관계에 대한 이해입니다.</LL17Tree_Ecology_description>
+  <LL17Tree_Cultivation_description>토양을 준비하고 파종하여 작물을 재배하는 기술입니다.</LL17Tree_Cultivation_description>
+  <LL17Tree_Fertilization_description>토양과 수확량에 미치는 영향을 고려하여 비료를 제조하고 사용하는 기술입니다.</LL17Tree_Fertilization_description>
+  <LL17Tree_BasicFabrication_description>수공구와 단순한 공작기계를 다루는 기술입니다.</LL17Tree_BasicFabrication_description>
+  <LL17Tree_Smithing_description>금속을 단조하고 가공하여 유용한 물품을 제작하는 기술입니다.</LL17Tree_Smithing_description>
+  <LL17Tree_ArmorSmith_description>보호 장비를 제작하는 기술입니다.</LL17Tree_ArmorSmith_description>
+  <LL17Tree_Labourer_description>힘과 정밀함을 요하는 반복 작업을 수행하는 기술입니다.</LL17Tree_Labourer_description>
+  <LL17Tree_Artisan_description>세심한 주의를 기울여 작은 부품이 들어간 물품을 제작하는 기술입니다.</LL17Tree_Artisan_description>
+  <LL17Tree_Glassworking_description>유리를 용해하여 원하는 형태로 성형하는 기술입니다.</LL17Tree_Glassworking_description>
+  <LL17Tree_Mechanics_description>기계 장치의 구조와 조립 및 유지 보수에 대한 이해입니다.</LL17Tree_Mechanics_description>
+  <LL17Tree_AdvancedFabrication_description>전문 장비를 사용하여 복잡한 물품을 제작하는 기술입니다.</LL17Tree_AdvancedFabrication_description>
+  <LL17Tree_PowerarmorAssembly_description>동력 구동 장치를 갖춘 방어구를 조립하는 기술입니다.</LL17Tree_PowerarmorAssembly_description>
+  <LL17Tree_LaserManipulation_description>레이저 장치와 그 부품을 제작하는 기술입니다.</LL17Tree_LaserManipulation_description>
+  <LL17Tree_PlasmaManipulation_description>플라즈마를 활용하는 장치를 제작하는 기술입니다.</LL17Tree_PlasmaManipulation_description>
+  <LL17Tree_Physics_description>물질의 특성과 물리적 상호작용에 대한 연구입니다.</LL17Tree_Physics_description>
+  <LL17Tree_Biosynthesis_description>생물체가 물질을 합성하는 방식에 대한 이해입니다.</LL17Tree_Biosynthesis_description>
+  <LL17Tree_Bioelectronics_description>전자 장치와 생체 조직 간의 상호작용에 대한 연구입니다.</LL17Tree_Bioelectronics_description>
+  <LL17Tree_Robotics_description>로봇을 설계하고 제작하는 기술입니다.</LL17Tree_Robotics_description>
+  <LL17Tree_Fusion_description>원자핵 융합 과정에 대한 지식입니다.</LL17Tree_Fusion_description>
+  <LL17Tree_Nuclear_description>원자핵 분열 과정에 대한 지식입니다.</LL17Tree_Nuclear_description>
+  <LL17Tree_Electromagnetism_description>전기 현상과 자기 현상 간의 연관성에 대한 연구입니다.</LL17Tree_Electromagnetism_description>
+  <LL17Tree_Wavelengths_description>파동의 특성과 파장이 갖는 의미에 대한 지식입니다.</LL17Tree_Wavelengths_description>
+  <LL17Tree_Engineering_description>복잡한 기계 및 전기 시스템을 설계하고 제작하는 기술입니다.</LL17Tree_Engineering_description>
+  <LL17Tree_Cooking_description>음식 조리와 안전한 식재료 취급의 기초입니다.</LL17Tree_Cooking_description>
+  <LL17Tree_Grilling_description>열원 위의 석쇠에서 식재료를 구워 익히는 조리법입니다.</LL17Tree_Grilling_description>
+  <LL17Tree_Roasting_description>오븐이나 화덕에서 건열로 요리를 익히는 조리법입니다.</LL17Tree_Roasting_description>
+  <LL17Tree_Baking_description>빵과 여러 가지 반죽 음식을 만드는 조리법입니다.</LL17Tree_Baking_description>
+  <LL17Tree_Boiling_description>끓는 액체 속에서 식재료를 익히는 조리법입니다.</LL17Tree_Boiling_description>
+  <LL17Tree_Brewing_description>다양한 원료로 음료를 제조하는 기술입니다.</LL17Tree_Brewing_description>
+  <LL17Tree_Stew_description>적은 양의 액체 속에서 식재료를 장시간 익히는 조리법입니다.</LL17Tree_Stew_description>
+  <LL17Tree_PanFrying_description>프라이팬에 소량의 기름을 두르고 식재료를 볶거나 구워 익히는 조리법입니다.</LL17Tree_PanFrying_description>
+  <LL17Tree_Searing_description>센 불에서 식재료 표면에 노릇한 막이 형성될 때까지 겉면을 익히는 조리법입니다.</LL17Tree_Searing_description>
+  <LL17Tree_Simmering_description>약한 불에서 음식을 천천히 익히는 조리법입니다.</LL17Tree_Simmering_description>
+  <LL17Tree_SkilledCooking_description>주방 업무를 체계적으로 운영하고 복잡한 요리를 조리하는 기술입니다.</LL17Tree_SkilledCooking_description>
+  <LL17Tree_StirFrying_description>잘게 썬 식재료를 계속 저어 가며 빠르게 볶아 내는 조리법입니다.</LL17Tree_StirFrying_description>
+  <LL17Tree_Sauteing_description>기름으로 식재료를 부드럽고 은근하게 볶아 익히는 조리법입니다.</LL17Tree_Sauteing_description>
+  <LL17Tree_Braising_description>식재료를 먼저 구워 낸 뒤 뚜껑을 덮고 천천히 졸여 익히는 과정을 결합한 조리법입니다.</LL17Tree_Braising_description>
+  <LL17Tree_Basting_description>조리 중에 육즙이나 기름, 소스를 요리에 끼얹어 주는 조리 기법입니다.</LL17Tree_Basting_description>
+  <LL17Tree_Poaching_description>액체가 격렬하게 끓지 않도록 유지하며 부드럽게 익히는 조리법입니다.</LL17Tree_Poaching_description>
+  <LL17Tree_SousVide_description>밀봉 포장한 식재료를 정확하게 설정된 온도에서 익히는 조리법입니다.</LL17Tree_SousVide_description>
+  <LL17Tree_PressureCooking_description>높은 압력 상태에서 요리를 익히는 조리법입니다.</LL17Tree_PressureCooking_description>
+  <LL17Tree_Fermentation_description>미생물을 이용해 식재료를 변환합니다.</LL17Tree_Fermentation_description>
+  <LL17Tree_CheeseMaking_description>치즈를 제조하고 숙성시킵니다.</LL17Tree_CheeseMaking_description>
+  <LL17Tree_DeepFrying_description>식재료를 뜨거운 기름에 완전히 담가 튀깁니다.</LL17Tree_DeepFrying_description>
+  <LL17Tree_Caramelization_description>당류를 가열하여 캐러멜을 만듭니다.</LL17Tree_Caramelization_description>
+  <LL17Tree_Bionics_description>생체기계 신체 부위를 설계하고 장착합니다.</LL17Tree_Bionics_description>
+  <LL17Tree_WoodWorking_label>목재 가공</LL17Tree_WoodWorking_label>
+  <LL17Tree_WoodWorking_description>목재 가공 도구를 다루는 능력입니다.</LL17Tree_WoodWorking_description>
+</LanguageData>

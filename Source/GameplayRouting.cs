@@ -19,6 +19,7 @@ internal static class GameplayRouting
             if (instruction.operand is MethodInfo method && method.DeclaringType == typeof(QualityUtility) && method.Name == "GenerateQualityCreatedByPawn" && method.ReturnType == typeof(QualityCategory))
             {
                 found++;
+                yield return new CodeInstruction(OpCodes.Ldarg_0);
                 yield return new CodeInstruction(OpCodes.Ldarg_1);
                 yield return new CodeInstruction(OpCodes.Ldarg_2);
                 yield return new CodeInstruction(OpCodes.Call, Original("GenRecipe_PostProcessProduct_Patch", "CapQuality"));
@@ -42,31 +43,28 @@ internal static class GameplayRouting
         if (found != 1) throw new InvalidOperationException("Recipe work site not found");
         return code;
     }
-    [ThreadStatic] private static int recipeTicks;
-    internal static void ScaleRecipeXp(ref float __0)
-    {
-        if (recipeTicks > 1) __0 *= recipeTicks;
-    }
     private static float AdjustWork(float amount, Pawn pawn, int delta)
     {
         if (delta <= 0) return amount;
-        int saved = recipeTicks;
-        recipeTicks = delta;
-        try
-        {
-            Original("ToilsRecipe_DoRecipeWork_Patch", "GainXp").Invoke(null, [pawn]);
-            return (float)Original("ToilsRecipe_DoRecipeWork_Patch", "ModifyWorkSpeed").Invoke(null, [amount, pawn])!;
-        }
-        finally { recipeTicks = saved; }
+        Original("ToilsRecipe_DoRecipeWork_Patch", "GainXp").Invoke(null, [pawn,delta]);
+        return (float)Original("ToilsRecipe_DoRecipeWork_Patch", "ModifyWorkSpeed").Invoke(null, [amount, pawn])!;
     }
-    internal static void FinishRecipe(Toil __result)
+    internal static IEnumerable<CodeInstruction> FinishRecipe(IEnumerable<CodeInstruction> instructions, MethodBase __originalMethod)
     {
-        var before = __result.initAction;
-        __result.initAction = () =>
+        int found=0;
+        foreach(var instruction in instructions)
         {
-            Original("ToilsRecipe_FinishRecipeAndStartStoringProduct_Patch", "GainXp").Invoke(null, [__result.actor]);
-            before?.Invoke();
-        };
+            yield return instruction;
+            if(instruction.operand is MethodInfo m && m.Name=="CalculateDominantIngredient")
+            {
+                var actor=__originalMethod.GetMethodBody()!.LocalVariables.First(v=>v.LocalType==typeof(Pawn));
+                yield return new CodeInstruction(OpCodes.Dup);
+                yield return CodeInstruction.LoadLocal(actor.LocalIndex);
+                yield return new CodeInstruction(OpCodes.Call,Original("ToilsRecipe_FinishRecipeAndStartStoringProduct_Patch","GainXp"));
+                found++;
+            }
+        }
+        if(found!=1) throw new InvalidOperationException("Recipe completion target changed");
     }
     internal static void ResearchNode(object node, Rect rect, Rect visibleRect)
     {

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLResearchRequirements.label>Requisitos de pesquisa</LLResearchRequirements.label>
+  <LLLeadResearcher.label>Pesquisador principal</LLLeadResearcher.label>
+  <LLMedicalRequirements.label>Treinamento médico</LLMedicalRequirements.label>
+  <LLRecipeRequirements.label>Requisitos de tarefas</LLRecipeRequirements.label>
+  <LLBuildingRequirements.label>Requisitos de construção</LLBuildingRequirements.label>
+  <LLCommsRequirement.label>Uso do console de comunicações</LLCommsRequirement.label>
+  <LLSpeaking.label>Aprendizado da fala</LLSpeaking.label>
+  <LLRareProficiency.label>Conhecimentos raros</LLRareProficiency.label>
+  <LLLessonPlanToolIntro1.label>Cronograma de aulas</LLLessonPlanToolIntro1.label>
+  <LLLessonPlanToolIntro2.label>Como montar um plano de aula</LLLessonPlanToolIntro2.label>
+  <LLResearchRequirements.helpText>Alguns projetos exigem conhecimentos específicos. Por exemplo, a energia geotérmica pode exigir geologia e eletrônica. Selecione um projeto para ver os requisitos. Treine com antecedência pelo menos um pesquisador em diferentes disciplinas científicas e técnicas.</LLResearchRequirements.helpText>
+  <LLLeadResearcher.helpText>Se pelo menos um colono possuir todas as competências necessárias, estiver designado para pesquisa e não estiver ocupado com um trabalho mais importante, outros pesquisadores poderão ajudá-lo mesmo sem treinamento específico.</LLLeadResearcher.helpText>
+  <LLMedicalRequirements.helpText>O tratamento de certos ferimentos e doenças exige treinamento específico. Se não houver outra saída, ative "Tratar todos" na aba Saúde do médico. Sem treinamento, pode-se prejudicar o paciente, e o risco de infecção nas feridas é significativamente maior.</LLMedicalRequirements.helpText>
+  <LLRecipeRequirements.helpText>Selecione uma receita para ver as competências necessárias. Algumas tarefas podem ser executadas sem os conhecimentos exigidos, mas de forma mais lenta ou com limite de qualidade.</LLRecipeRequirements.helpText>
+  <LLBuildingRequirements.helpText>Selecione uma construção para ver os requisitos no painel de informações. Às vezes é possível construir sem treinamento, mas de forma mais lenta ou com limite de qualidade.</LLBuildingRequirements.helpText>
+  <LLCommsRequirement.helpText>Para usar o console de comunicações, é preciso saber falar e operar um computador. Ambas as competências são necessárias.</LLCommsRequirement.helpText>
+  <LLSpeaking.helpText>Alguns colonos não sabem falar, mas ainda assim tentam se comunicar. Com o tempo, as conversas com os outros os ajudarão a dominar a fala.</LLSpeaking.helpText>
+  <LLRareProficiency.helpText>Este personagem possui conhecimentos raros e úteis para a colônia. Considere se vale a pena convidá-lo a se juntar a ela.</LLRareProficiency.helpText>
+  <LLLessonPlanToolIntro1.helpText>Primeiro, crie um cronograma na aba de ensino. Em seguida, selecione um local de aula e clique no botão de cronograma destacado.</LLLessonPlanToolIntro1.helpText>
+  <LLLessonPlanToolIntro2.helpText>Clique no botão destacado para acessar a qualquer momento um breve tutorial sobre planos de aula.</LLLessonPlanToolIntro2.helpText>
+</LanguageData>

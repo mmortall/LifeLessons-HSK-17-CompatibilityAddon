@@ -36,7 +36,7 @@ These are implementation scope statements. Successful compilation does not verif
 ## Installation candidate
 
 1. Keep original saves and current installation backed up.
-2. Install unchanged Life Lessons 1.2.6 separately from the official release.
+2. Install the supported Workshop Life Lessons 2.1.2.0 separately. See [installation](../README.md#installation) for the optional Duncanois tree.
 3. Extract the addon ZIP into Mods. Keep the addon and original dependency in separate mod folders.
 4. Load Harmony, Core SK and ResearchTreeSK first, then this addon immediately before Life Lessons. A general Russian localization addon may remain last.
 5. Test a new isolated profile before migrating an existing colony.
@@ -45,11 +45,15 @@ TheLoneTec alternative data remains a separate external installation and require
 
 ## Distribution outputs
 
-The mod ZIP contains own assembly, metadata, translations, license and documentation. Source review ZIP exports explicit own files without Git history. CI builds candidates only; no automatic public release is created.
+The mod ZIP contains own assembly, metadata, translations, license and documentation. Source review ZIP exports explicit own files without Git history. Successful push builds on main publish both ZIPs as a GitHub pre-release.
 
 This standalone repository was initialized from the independent source manifest with a fresh Git history. No legacy commits, fork relationship, releases or artifacts were imported. The older private repository was force-pushed, but its old reconstruction JSON remained accessible by SHA, so that repository must remain private. Its old clones, local bundles and full-port archives must not be published or merged into this repository.
 
-## Evidence
+## Current checks
+
+See [the two-tree test matrix](../README.md#runtime-qa) for Life Lessons 2.1.2.0.
+
+## Historical evidence for Life Lessons 1.2.6
 
 - Build with local game references: passed, zero warnings/errors.
 - Build with NuGet reference assemblies, without Life Lessons: passed, zero warnings/errors.

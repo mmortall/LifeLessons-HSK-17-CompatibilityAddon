@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLLearningTabLessons>수업 계획</LLLearningTabLessons>
+  <LLLearningTabPioneering>독학</LLLearningTabPioneering>
+  <LLLearningTabMentoring>멘토링</LLLearningTabMentoring>
+  <RequiredSoftLabel>권장 요구 사항</RequiredSoftLabel>
+  <RequiredSoftDesc>필요한 지식이 없어도 정착민이 이 건축물을 건설하거나 이 작업을 수행할 수 있지만, 작업 속도나 결과물의 품질이 저하될 수 있습니다.</RequiredSoftDesc>
+  <UnqualifiedWorkspeedPenaltyLabel>자격 미달 시 속도 배율</UnqualifiedWorkspeedPenaltyLabel>
+  <UnqualifiedWorkspeedPenaltyDesc>정착민에게 필요한 역량이 하나라도 부족하면 작업 속도에 이 값이 곱해집니다.</UnqualifiedWorkspeedPenaltyDesc>
+  <UnqualifiedQualityCapLabel>자격 미달 시 품질 상한</UnqualifiedQualityCapLabel>
+  <UnqualifiedQualityCapDesc>정착민에게 필요한 역량이 하나라도 부족하면 완성된 아이템이나 건축물의 품질이 이 수준을 넘지 못합니다.</UnqualifiedQualityCapDesc>
+  <RewardedProficienciesLabel>습득되는 역량</RewardedProficienciesLabel>
+  <RewardedProficienciesDesc>건설하거나 작업을 수행할 때 성장하는 역량입니다.</RewardedProficienciesDesc>
+  <DeconstructProficienciesAwardedLabel>해체 시 경험치</DeconstructProficienciesAwardedLabel>
+  <DeconstructProficienciesAwardedDesc>건축물을 해체할 때 성장하는 역량입니다.</DeconstructProficienciesAwardedDesc>
+  <RequiredProficienciesLabel>필수 역량</RequiredProficienciesLabel>
+  <RequiredProficienciesDesc>이 작업을 수행하는 데 반드시 필요한 지식입니다.</RequiredProficienciesDesc>
+  <LetterGainedProficiencyLabel>습득 완료 — {0}</LetterGainedProficiencyLabel>
+  <LetterGainedProficiency>{PAWN_labelShort}(이)가 이제 '{1}' 역량을 습득했습니다.</LetterGainedProficiency>
+  <EarnedByCrafting>제작 경험치:</EarnedByCrafting>
+  <EarnedByDeconstructing>해체 경험치:</EarnedByDeconstructing>
+  <EarnedByBuilding>건설 경험치:</EarnedByBuilding>
+  <RequiredToCraft>제작에 필요:</RequiredToCraft>
+  <RequiredToBuild>건설에 필요:</RequiredToBuild>
+  <RequiredToResearch>연구에 필요:</RequiredToResearch>
+  <EarnedByTeachingLabel>가르칠 수 있습니다.</EarnedByTeachingLabel>
+  <EarnedByTeachingDesc>이 역량을 이미 습득한 사람은 다른 사람에게 가르칠 수 있습니다.</EarnedByTeachingDesc>
+  <AllowUntrainedTendingLabel>모두 치료</AllowUntrainedTendingLabel>
+  <AllowUntrainedTendingDesc>정착민이 필요한 자격을 갖추지 못했더라도 치료를 맡습니다. 환자에게 해가 될 수 있습니다.</AllowUntrainedTendingDesc>
+  <NoTeacher>교사가 없습니다.</NoTeacher>
+  <TeacherLabel>교사</TeacherLabel>
+  <StudentLabel>학생</StudentLabel>
+  <LessonPlanProficienciesLabel>수업 과목</LessonPlanProficienciesLabel>
+  <EffectivenessLabel>효율</EffectivenessLabel>
+  <learnedLabel>습득 완료</learnedLabel>
+  <learnableLabel>습득 가능</learnableLabel>
+  <SchedulerLabel>시간표</SchedulerLabel>
+  <None>없음</None>
+  <PracticalExperience>실습 경험치</PracticalExperience>
+  <TheoreticalExperience>이론 경험치</TheoreticalExperience>
+  <PracticalLabel>실습</PracticalLabel>
+  <TheoreticalLabel>이론</TheoreticalLabel>
+  <PreferredLabel>우선 지정</PreferredLabel>
+  <FilterLabel>필터</FilterLabel>
+  <ActivityConsumesTargets>학습 대상이 소모됩니다!</ActivityConsumesTargets>
+  <WorkstationsLabel>작업대</WorkstationsLabel>
+  <StudyTargetsLabel>학습 대상</StudyTargetsLabel>
+  <ProficiencyAlreadyKnown>{PAWN_labelShort}(은)는 이미 '{1}' 역량을 습득했습니다.</ProficiencyAlreadyKnown>
+  <LackingPrerequisites>{PAWN_labelShort}에게는 '{1}' 주제를 학습하기 위한 기초 지식이 부족합니다.</LackingPrerequisites>
+  <PrettyStorageStoredItems>내용물</PrettyStorageStoredItems>
+  <TeacherXpText>시간당 기본 경험치: {0}\n교사 지능 보너스: 시간당 {1}\n시간당 총 경험치: {2}</TeacherXpText>
+  <TeachXpTooltip>다른 요인을 적용하기 전에 학생 한 명이 받는 경험치입니다. 경험치는 수업의 모든 과목에 나누어 배분됩니다.</TeachXpTooltip>
+  <TeacherEffectivenessText>전체 효율: {0}</TeacherEffectivenessText>
+  <TeacherEffectivenessTooltip>교사의 효율은 의식 수준과 언어 능력에 따라 달라집니다.</TeacherEffectivenessTooltip>
+  <EffectivenessTooltip>기본 효율: {0}\n페널티 없는 과목 수: {1}\n초과 과목당 효율 손실: {2}\n페널티 없는 학생 수: {3}\n초과 학생당 효율 손실: {4}</EffectivenessTooltip>
+  <PioneeringDescribedText>독학을 통해 교사 없이도 역량을 습득할 수 있습니다. 이는 매일 꾸준한 노력이 필요한 긴 과정입니다.\n\n주제를 선택하고 정착민에게 '연구' 작업을 배정하세요. 그러면 정착민이 매일 가능한 연습 과제를 스스로 수행합니다. 일부 과제에는 소모성 재료가 필요합니다. 대부분의 연습 과제는 자원을 요구하지 않거나, 학습 대상인 아이템과 건축물을 온전한 상태로 남겨 둡니다. 학습을 진행하려면 적합한 작업대가 필요합니다.\n\n각 연습 과제는 소량의 실습 또는 이론 경험치를 제공합니다. 하루에 반복할 수 있는 횟수는 제한되어 있습니다. 연습 과제를 비활성화하려면 카드 모서리의 체크 표시를 해제하세요.\n\n희귀한 역량은 보통 신경훈련기나 교사의 도움을 받는 편이 더 빠릅니다. 전문가를 정착지에 영입하는 방법도 있습니다. 심지어 건축물 해체나 아이템 제작이 더 많은 실습 경험치를 주는 경우도 많습니다.</PioneeringDescribedText>
+  <NoScheduleLabel>일정 없음</NoScheduleLabel>
+  <ScheduleGizmoDesc>이 방의 일정을 선택하세요.</ScheduleGizmoDesc>
+  <CancelClassGizmo>수업 취소</CancelClassGizmo>
+  <CancelClassGizmoDesc>수업을 조기에 종료합니다.</CancelClassGizmoDesc>
+  <LeaveClassGizmo>수업에서 나가기</LeaveClassGizmo>
+  <LeaveClassGizmoDesc>교실을 나와 다른 일을 합니다.</LeaveClassGizmoDesc>
+  <SettingsBaseXpPerHour>수업 시간당 기본 경험치</SettingsBaseXpPerHour>
+  <SettingsBaseXpPerHour_desc>학생 한 명이 수업 한 시간당 받는 경험치입니다.</SettingsBaseXpPerHour_desc>
+  <PatchedTooltip>이 정의에는 이미 직접 적용되거나 상속된 패치가 있습니다.</PatchedTooltip>
+  <UnpatchedTooltip>이 정의에는 패치가 없습니다.</UnpatchedTooltip>
+  <TextbookItemLabel>{0} 교과서</TextbookItemLabel>
+  <TextbookItemDescription>이 교과서에는 과목의 기초를 익히는 데 필요한 모든 내용이 담겨 있습니다. 상세한 설명과 자습용 문제, 해답을 통해 주제를 쉽게 이해할 수 있습니다.\n\n교실 선반에 교과서를 놓아두세요. 학생들이 알맞은 교재를 스스로 가져가 수업 효율을 높입니다.</TextbookItemDescription>
+  <ProficiencyNeurotrainerLabel>'{0}' 신경훈련기</ProficiencyNeurotrainerLabel>
+  <ProficiencyNeurotrainerUseLabel>'{0}' 신경훈련기 사용</ProficiencyNeurotrainerUseLabel>
+  <ProficiencyNeurotrainerDescription>특정 과목에 대한 지식을 전달하는 일회용 메카나이트입니다.\n\n메카나이트는 눈구멍을 통해 주입됩니다. 뇌에 도달하면 뇌 일부를 재구성하고, 필요하면 직접 신경 조직으로 변합니다.</ProficiencyNeurotrainerDescription>
+  <ProficiencyNeurotrainerUsed>{USER_labelShort}이(가) '{1}' 신경훈련기를 사용해 '{2}' 주제를 익혔습니다.</ProficiencyNeurotrainerUsed>
+  <LL17SkillBasedKnowledge>기술 수준에 따라 지식 부여</LL17SkillBasedKnowledge>
+  <LL17PresetOriginal>Life Lessons만 적용. 한쪽의 양식이 없으면 두 성장 배경을 모두 무시합니다.</LL17PresetOriginal>
+  <LL17PresetExtended>Life Lessons와 HSK 성장 배경만 적용</LL17PresetExtended>
+  <LL17PresetCustom>지식 출처와 기술 규칙 직접 설정</LL17PresetCustom>
+  <LL17Templates>Life Lessons의 기존 양식 사용</LL17Templates>
+  <LL17Scenarios>HSK 성장 배경 규칙 사용</LL17Scenarios>
+  <LL17Founders>시작 시나리오에 따라 초기 정착민에게 지식 부여</LL17Founders>
+  <LL17ShareResearch>모든 초기 정착민에게 시작 연구에 필요한 지식 부여</LL17ShareResearch>
+  <LL17Specialties>종족 특성에 따른 관련 학습 속도 +10%</LL17Specialties>
+  <LL17Aptitudes>양의 적성에 따른 관련 학습 속도 +10% (이념과 중첩 불가)</LL17Aptitudes>
+  <LL17Beliefs>이념에 따른 관련 학습 속도 +10% (적성과 중첩 불가)</LL17Beliefs>
+  <LL17PolicyMissing>적용할 규칙이 없는 성장 배경이 있을 때만 기술 반영</LL17PolicyMissing>
+  <LL17PolicyAdd>기준을 달성할 때마다 한 번씩 경험치 추가</LL17PolicyAdd>
+  <LL17PolicyUnlock>부분 경험치 없이 완전히 습득한 과목만 해금</LL17PolicyUnlock>
+  <LL17PolicyReplace>두 성장 배경을 무시하고 기술별 최소 지식만 적용</LL17PolicyReplace>
+  <LL17SkillBasedKnowledgeDesc>단계별로 해당 기술의 과목이 추가됩니다. 기본 설정에서는 건설 5레벨에 기초 건설, 15레벨에 고급 건설을 배웁니다. 부분 경험치 모드에서는 10레벨에 고급 건설의 50%를 습득합니다. 사용 불가능한 기술은 제외됩니다.</LL17SkillBasedKnowledgeDesc>
+  <LL17Tier0>첫 번째 기준</LL17Tier0>
+  <LL17Tier1>두 번째 기준</LL17Tier1>
+  <LL17Tier2>세 번째 기준</LL17Tier2>
+  <LL17Tier3>네 번째 기준</LL17Tier3>
+  <LL17Literacy>문해력에는 지능이 필요하며 아래 나이부터는 다른 기술로도 충족할 수 있습니다. 열정은 요구 수준만 낮춥니다.</LL17Literacy>
+  <LL17Intellect>나이와 무관한 지능 기준</LL17Intellect>
+  <LL17Passion>열정이 있는 기술</LL17Passion>
+  <LL17NoPassion>모든 기술</LL17NoPassion>
+  <LL17Age>다른 기술의 최소 적용 나이</LL17Age>
+  <LL17Keep>기존 지식과 경험치는 유지됩니다. 설정 변경 후 게임을 다시 시작하거나 저장 파일을 다시 불러오세요.</LL17Keep>
+  <LL17Reset>기본값 복원</LL17Reset>
+</LanguageData>

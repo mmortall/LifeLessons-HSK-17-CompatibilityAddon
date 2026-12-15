@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLTCreateLessonPlan.text>Aqui é possível montar planos de aula e cronogramas. O plano define as matérias, os alunos e o professor. Clique em "+" no painel esquerdo para criar um plano.</LLTCreateLessonPlan.text>
+  <LLTAssignProfToPlan.text>Clique em uma competência à esquerda para adicioná-la ao plano. Ao passar o cursor sobre ela, você verá quem já dominou a matéria e quem tem conhecimentos básicos suficientes para aprendê-la.</LLTAssignProfToPlan.text>
+  <LLTProfEffectivenessReview.text>A experiência da aula é dividida entre todas as matérias. Quanto mais matérias, menos experiência cada uma recebe. Passe o cursor sobre a porcentagem de eficiência para ver os detalhes.</LLTProfEffectivenessReview.text>
+  <LLTAddStudent.text>Os alunos ganham experiência em cada matéria da aula. Arraste um colono para o painel de alunos.</LLTAddStudent.text>
+  <LLTAddTeacher.text>O professor deve conhecer a matéria que ensina. Quanto maior o seu intelecto, mais experiência os alunos ganham por hora. Arraste um colono para o painel do professor.</LLTAddTeacher.text>
+  <LLTCreateSchedule.text>Agora defina quando os colonos devem se reunir para a aula. Clique em "+" no painel central para criar um cronograma.</LLTCreateSchedule.text>
+  <LLTAssignHour.text>O cronograma é montado para uma estação de 15 dias. Horas seguidas com o mesmo plano formam uma aula contínua. Reserve 2–3 horas para que os alunos tenham tempo de chegar à sala. Deixe intervalos de 1–2 horas. Selecione um plano no centro e clique na hora desejada.</LLTAssignHour.text>
+  <LLTBulkAssign.text>Clique no nome do dia à esquerda ou na hora no topo para preencher toda a linha ou coluna de uma só vez.</LLTBulkAssign.text>
+  <LLTEnd.text>Selecione no mapa uma mesa do professor ou um local de aula e atribua um cronograma. O ensino leva tempo. Às vezes é mais fácil encontrar um especialista já formado. Feche a janela para concluir o tutorial.</LLTEnd.text>
+  <LLTCreateLessonPlan.rejectInputMessage>Primeiro, crie um plano de aula.</LLTCreateLessonPlan.rejectInputMessage>
+  <LLTAssignProfToPlan.rejectInputMessage>Clique em uma competência para adicioná-la ao plano.</LLTAssignProfToPlan.rejectInputMessage>
+  <LLTProfEffectivenessReview.rejectInputMessage>Passe o cursor sobre a porcentagem de eficiência.</LLTProfEffectivenessReview.rejectInputMessage>
+  <LLTAddStudent.rejectInputMessage>Adicione um aluno ao plano de aula.</LLTAddStudent.rejectInputMessage>
+  <LLTAddTeacher.rejectInputMessage>Designe um professor.</LLTAddTeacher.rejectInputMessage>
+  <LLTCreateSchedule.rejectInputMessage>Crie um cronograma.</LLTCreateSchedule.rejectInputMessage>
+  <LLTAssignHour.rejectInputMessage>Selecione um plano e atribua-o à hora desejada.</LLTAssignHour.rejectInputMessage>
+  <LLTBulkAssign.rejectInputMessage>Clique no cabeçalho de uma linha ou coluna do cronograma.</LLTBulkAssign.rejectInputMessage>
+  <LLTEnd.rejectInputMessage>Pressione Esc para sair.</LLTEnd.rejectInputMessage>
+</LanguageData>

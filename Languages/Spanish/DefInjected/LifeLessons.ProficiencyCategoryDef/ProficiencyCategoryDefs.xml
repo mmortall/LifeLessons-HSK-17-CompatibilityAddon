@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ProficiencyCategory_FundamentalCapability.label>Habilidades básicas</ProficiencyCategory_FundamentalCapability.label>
+  <ProficiencyCategory_AdvancedCapability.label>Habilidades especiales</ProficiencyCategory_AdvancedCapability.label>
+  <ProficiencyCategory_Fabrication.label>Fundamentos de artesanía</ProficiencyCategory_Fabrication.label>
+  <ProficiencyCategory_Engineering.label>Ingeniería</ProficiencyCategory_Engineering.label>
+  <ProficiencyCategory_Construction.label>Construcción</ProficiencyCategory_Construction.label>
+  <ProficiencyCategory_Biology.label>Biología</ProficiencyCategory_Biology.label>
+  <ProficiencyCategory_FundamentalCapability.description>Habilidades cotidianas, como hablar y caminar.</ProficiencyCategory_FundamentalCapability.description>
+  <ProficiencyCategory_AdvancedCapability.description>Habilidades prácticas complejas o poco comunes.</ProficiencyCategory_AdvancedCapability.description>
+  <ProficiencyCategory_Fabrication.description>Fabricación de objetos y ropa con herramientas sencillas.</ProficiencyCategory_Fabrication.description>
+  <ProficiencyCategory_Engineering.description>Creación de dispositivos complejos, herramientas y robots.</ProficiencyCategory_Engineering.description>
+  <ProficiencyCategory_Construction.description>Construcción de estructuras y fabricación de vehículos.</ProficiencyCategory_Construction.description>
+  <ProficiencyCategory_Biology.description>Ciencias de los organismos vivos.</ProficiencyCategory_Biology.description>
+</LanguageData>

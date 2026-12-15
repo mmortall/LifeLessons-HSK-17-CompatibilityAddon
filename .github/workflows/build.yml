@@ -28,3 +28,41 @@ jobs:
           name: LifeLessons-HSK-17-independent-addon-candidate-${{ github.sha }}
           path: ${{ runner.temp }}/ll-addon-output/*.zip
           if-no-files-found: error
+  publish:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: LifeLessons-HSK-17-independent-addon-candidate-${{ github.sha }}
+          path: release
+      - name: Publish verified addon and source archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="v0.2.0-alpha.$GITHUB_RUN_NUMBER"
+          addon=LifeLessons-HSK-17-CompatibilityAddon-candidate.zip
+          source=LifeLessons-HSK-17-addon-source-without-history.zip
+          cd release
+          test -s "$addon" && test -s "$source" || exit 1
+          if gh release view "$tag" > /dev/null 2>&1; then
+            test "$(gh release view "$tag" --json targetCommitish --jq .targetCommitish)" = "$GITHUB_SHA"
+            gh release download "$tag" --dir existing
+            cmp "$addon" "existing/$addon"
+            cmp "$source" "existing/$source"
+            exit 0
+          fi
+          cat > notes.md <<EOF
+          **[Download addon](https://github.com/$GH_REPO/releases/download/$tag/$addon)** · [Installation](https://github.com/$GH_REPO/blob/$GITHUB_SHA/README.md#installation) · [Установка на русском](https://github.com/$GH_REPO/blob/$GITHUB_SHA/docs/INSTALL-RU.md)
+
+          Requires [Life Lessons 2.1.2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2920678419) installed separately. Load this addon immediately **before** Life Lessons. Supports the Workshop and Duncanois 2.0 trees, scenario knowledge and seven languages. Back up saves before switching trees.
+
+          Аддон для HSK 1.7. Оригинальный Life Lessons 2.1.2.0 устанавливается отдельно. Включите аддон непосредственно **перед** Life Lessons. Для игры скачайте $addon. Архив исходников не содержит DLL.
+
+          [Commit](https://github.com/$GH_REPO/commit/$GITHUB_SHA) · [CI checks](https://github.com/$GH_REPO/actions/runs/$GITHUB_RUN_ID)
+          EOF
+          gh release create "$tag" "$addon" "$source" --target "$GITHUB_SHA" --prerelease --title "$tag — Life Lessons 2.1.2.0 for HSK 1.7" --notes-file notes.md

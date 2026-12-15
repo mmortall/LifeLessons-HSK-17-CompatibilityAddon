@@ -13,7 +13,7 @@ try {
         if (-not $name.StartsWith('LifeLessonsHskAddon/')) { throw "Unexpected archive root: $name" }
         $relative = $name.Substring('LifeLessonsHskAddon/'.Length)
         if ($relative.Split('/') -contains '..' -or -not $seen.Add($relative)) { throw "Unsafe or duplicate path: $name" }
-        $allowed = $relative -in $required -or $relative -match '^Languages/(English|Russian)/(Keyed|DefInjected/[^/]+)/[^/]+\.xml$'
+        $allowed = $relative -in $required -or $relative -match '^Languages/(English|Russian|Ukrainian|Spanish|PortugueseBrazilian|ChineseSimplified|Korean)/(Keyed|DefInjected/[^/]+)/[^/]+\.xml$'
         if (-not $allowed) { throw "Forbidden distribution input: $relative" }
         if ($relative.EndsWith('.xml')) {
             $reader = [IO.StreamReader]::new($entry.Open())

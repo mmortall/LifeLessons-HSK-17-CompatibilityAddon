@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL-DisclaimerText>이 편집기는 Life Lessons 호환성 패치를 제작하는 데 도움을 줍니다. 작업을 시작하기 전에 패치를 직접 작성하고 설치하는 방법, 게임 로그 위치, XML 오류 수정 방법을 먼저 숙지하세요.</LL-DisclaimerText>
+  <LL-PatcherCapabilities1>편집기는 다른 모드용 XML 패치를 생성합니다. 완벽한 호환성을 위해 제작법, 수술, 아이템, 건물, 해체, 과업, 작업 제공자, 연구, 배경 이야기를 모두 확인하세요.</LL-PatcherCapabilities1>
+  <LL-Rewards>작업 경험치는 매 틱마다 부여되며, 해체 경험치는 완료 시 부여됩니다. 기본값은 틱당 0.03입니다. 이 값을 변경하려면 progressGain을 설정하세요. 장시간 이어지는 과업에는 작은 값을 사용하세요.</LL-Rewards>
+  <LL-DeconRewards>해체 경험치는 한 번만 부여됩니다. progressGain에 지급할 총량을 지정하세요. 조명처럼 단순한 물건은 역량 습득에 필요한 경험치의 1/100 이하로, 복잡한 우주선 모듈은 1/10 이하로 설정하세요. 여러 과목에 동시에 경험치를 부여할 수도 있습니다.</LL-DeconRewards>
+  <LL-Requirements>제작이나 건설에는 지정된 역량이 모두 필요합니다. 각 계통에서 가장 높은 단계의 역량만 지정하면 충분합니다. 그 역량의 선행 조건을 중복해서 지정하지 마세요. 선택적 요구 조건으로 설정하면 속도나 품질에 페널티를 받는 대신 작업 자체는 수행할 수 있습니다.</LL-Requirements>
+  <LL-PatchingWorkgivers>작업 제공자에는 요구 조건과 경험치를 설정할 수 있습니다. 기본적으로 틱당 0.03이 부여됩니다. 이 값은 progressGain으로 변경할 수 있습니다. 컨텍스트 메뉴에서 지식 부족 여부를 알려줍니다. 작업 제공자 전체에 걸린 요구 조건은 개별 계획서의 조건을 덮어쓸 수 있습니다. 작업대 사용 자격처럼 전반적인 제한을 걸 때만 사용하세요.</LL-PatchingWorkgivers>
+  <LL-PatchingInteractions>편집기는 상호작용 패치를 지원하지 않습니다. 수동 설정 문서를 참고하세요.</LL-PatchingInteractions>
+  <LL-PatchingResearch>연구에는 요구 조건만 설정할 수 있습니다. 보통 과학 계열 학문, 전자공학, 공학이 적합합니다. 배정된 연구원 중 적어도 한 명은 지정된 역량을 모두 갖추고 있어야 합니다.</LL-PatchingResearch>
+  <LL-PatchingRecipes>여기에는 수술을 포함해 명시적으로 정의된 제작법이 나열됩니다. 제작법이 자동으로 생성되는 경우에는 아이템 자체를 수정하세요. 보통 수술에는 의학이나 생체공학이, 제작에는 공예 계열 역량이 필요합니다.</LL-PatchingRecipes>
+  <LL-PatchingItems>대부분의 아이템 제작법은 게임 시작 시 자동으로 생성됩니다. 아이템 자체를 수정하세요. 역량을 선택할 때는 배정 권장 사항을 참고하세요.</LL-PatchingItems>
+  <LL-PatchingHediffs>편집기는 건강 상태 패치를 지원하지 않습니다. 수동 설정 문서를 참고하세요.</LL-PatchingHediffs>
+  <LL-PatchingJobs>과업에는 경험치만 설정할 수 있습니다. 휴식, 독서, 놀이에 대한 요구 조건은 지원되지 않습니다. 변경 시 다른 모드의 작동에 문제를 일으킬 수 있습니다.</LL-PatchingJobs>
+  <LL-PatchingBuildings>건물에는 건설 및 해체 시의 요구 조건과 경험치를 설정할 수 있습니다. 우주선 모듈 해체에는 함선 건조, 기계, 전자공학, 공학 경험치를 부여할 수 있습니다. 단순한 구조물이나 직접 지은 건물에는 경험치를 적당히 부여하세요. 요구 조건은 보통 건축 및 공학 분야에서 선택합니다.</LL-PatchingBuildings>
+  <LL-PatchingBackstories>캐릭터 생성 시 유년기와 성년기가 모두 반영됩니다. 설정되지 않은 배경 이야기는 역량을 부여하지 않습니다. 캐릭터의 교육 수준과 전문 분야를 고려하세요. 부족민 유년기에는 보통 언어와 실용 기술이 적합하며, 군인에게는 응급처치가 어울립니다. 고도의 과학 지식은 전문가용으로 남겨 두세요.\n\n'조건 추가' 버튼으로 획득 가능한 역량 목록, 시도 횟수, 성공 확률을 설정할 수 있습니다. 성공할 때마다 캐릭터는 목록에서 역량 하나를 획득합니다. 조건을 수정하려면 해당 항목을 선택하세요.</LL-PatchingBackstories>
+  <LL-PatchOutput>파일은 %appdata%\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\DevOutput\LifeLessons 경로에 저장됩니다. Content 폴더 안의 패치를 Life Lessons/Content/Mods 또는 자체 모드의 로드 폴더로 옮기세요. 기본 게임과 확장팩 패치는 그곳에 넣지 마세요.\n\nLoadFoldersAddon.xml의 항목을 LoadFolders.xml에 추가하세요. 새로운 ProficiencyDef에는 MayRequire가 사용됩니다. 기본 packageId와 _Steam 접미사가 붙은 형태가 모두 처리되며, 상속 시 두 정의가 모두 반영됩니다.</LL-PatchOutput>
+  <LL-PatcherCapabilities2>배경 이야기 템플릿은 모드 설정에 저장됩니다. 검색은 대소문자를 구분하지 않습니다. '선택 목록에 추가' 버튼은 화면에 보이는 모든 배경 이야기에 적용됩니다. 카테고리는 제목을 드래그하여 옮길 수 있습니다. 순서는 그대로 저장됩니다. 건강 상태와 상호작용은 열람만 가능합니다. 오브젝트 항목에서는 선택한 모드의 모든 ThingDef를 보여줍니다.</LL-PatcherCapabilities2>
+  <LL-LabelCapabilities>편집기 기능</LL-LabelCapabilities>
+  <LL-LabelCapabilities2>패치 작성 팁</LL-LabelCapabilities2>
+  <LL-LabelRewards>경험치</LL-LabelRewards>
+  <LL-LabelRequirements>요구 조건</LL-LabelRequirements>
+  <LL-LabelSoftRequirements>권장 요구 사항</LL-LabelSoftRequirements>
+  <LL-LabelDeconRewards>해체 경험치</LL-LabelDeconRewards>
+  <LL-LabelWorkgivers>작업 제공자</LL-LabelWorkgivers>
+  <LL-LabelInteractions>상호작용</LL-LabelInteractions>
+  <LL-LabelResearch>연구</LL-LabelResearch>
+  <LL-LabelRecipes>제작법</LL-LabelRecipes>
+  <LL-LabelItems>아이템</LL-LabelItems>
+  <LL-LabelHediffs>건강 상태</LL-LabelHediffs>
+  <LL-LabelJobs>과업</LL-LabelJobs>
+  <LL-LabelBuildings>건물</LL-LabelBuildings>
+  <LL-LabelBackstories>배경 이야기</LL-LabelBackstories>
+  <LL-LabelOutput>출력</LL-LabelOutput>
+  <LL-ResearchUnlockedDefs>잠금 해제</LL-ResearchUnlockedDefs>
+  <LL-RequiredResearchBench>연구 장소</LL-RequiredResearchBench>
+  <LL-Prerequisites>선행 조건</LL-Prerequisites>
+  <LL-Ingredients>재료</LL-Ingredients>
+  <LL-RecipeUsers>제작 장소</LL-RecipeUsers>
+  <LL-LabelProgressGain>경험치 획득량</LL-LabelProgressGain>
+  <LL-LabelProgressMult>경험치 배율</LL-LabelProgressMult>
+  <LL-LabelMaxQuality>품질 상한</LL-LabelMaxQuality>
+  <LL-LabelWorkMult>속도 배율</LL-LabelWorkMult>
+  <LL-HasRecipe>레시피 있음</LL-HasRecipe>
+  <LL-Deconstructible>해체 가능</LL-Deconstructible>
+  <LL-LabelSelectMod>모드 선택</LL-LabelSelectMod>
+  <LL-ThingComps>개체 컴포넌트</LL-ThingComps>
+  <LL-SpawnCategories>등장 카테고리</LL-SpawnCategories>
+  <LL-SkillChanges>기술 보정</LL-SkillChanges>
+  <LL-ForcedTraits>기술 보정</LL-ForcedTraits>
+  <LL-DisabledWork>불가능한 작업</LL-DisabledWork>
+  <LL-LabelCopyTip>역량 복사</LL-LabelCopyTip>
+  <LL-LabelPasteTip>역량 붙여넣기</LL-LabelPasteTip>
+  <LL-LabelCopyAllTip>복사한 역량을 필터링된 모든 배경에 적용</LL-LabelCopyAllTip>
+  <LL-LabelSearchDesc>설명으로 검색</LL-LabelSearchDesc>
+  <LL-LabelSearchProf>역량 검색</LL-LabelSearchProf>
+  <LL-LabelModFilter>모드별 필터</LL-LabelModFilter>
+  <LL-LabelNone>없음</LL-LabelNone>
+  <LL-LabelApplyFilters>필터</LL-LabelApplyFilters>
+  <LL-FilterByDefNames>defName 기준</LL-FilterByDefNames>
+  <LL-FilterByLabels>이름 기준</LL-FilterByLabels>
+  <LL-FilterByDescription>설명 기준</LL-FilterByDescription>
+  <LL-FilterByTitle>배경 이름 기준</LL-FilterByTitle>
+  <LL-FilterBySpawnCategory>배경 카테고리 기준</LL-FilterBySpawnCategory>
+  <LL-LabelAll>전체</LL-LabelAll>
+  <LL-LabelHelp>도움말</LL-LabelHelp>
+  <LL-PatchTool>패치 편집기</LL-PatchTool>
+  <LL-Hide>숨기기</LL-Hide>
+  <LL-Show>보이기</LL-Show>
+  <LL-Patched>패치 있음</LL-Patched>
+  <LL-ButtonReward>경험치</LL-ButtonReward>
+  <LL-ButtonRequire>요구</LL-ButtonRequire>
+  <LL-ButtonDeconReward>해체</LL-ButtonDeconReward>
+  <LL-ButtonAdd>추가</LL-ButtonAdd>
+  <LL-ButtonAddFiltered>필터링된 항목에 추가</LL-ButtonAddFiltered>
+  <LL-ButtonAddConditional>조건 추가</LL-ButtonAddConditional>
+  <LL-ButtonAddTemplate>템플릿 추가</LL-ButtonAddTemplate>
+  <LL-Conditional>조건</LL-Conditional>
+  <LL-ConditionalRolls>시도 횟수</LL-ConditionalRolls>
+  <LL-ConditionalChance>시도당 확률(%)</LL-ConditionalChance>
+  <LL-NewTemplateLabel>새 템플릿</LL-NewTemplateLabel>
+  <LL-ApplyTemplate>적용</LL-ApplyTemplate>
+  <LL-ReportActivityXp>연습 경험치</LL-ReportActivityXp>
+  <LL-ReportsLabel>보고서</LL-ReportsLabel>
+</LanguageData>

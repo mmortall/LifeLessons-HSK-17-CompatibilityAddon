@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LetterLabelTendingFailed>Tratamento malsucedido — {PATIENT_labelShort}</LetterLabelTendingFailed>
+  <MessageTendingFailed>{TENDER_labelShort} assume o tratamento sem o preparo necessário. Como resultado, {TENDER_pronoun} faz mais mal do que bem. Paciente: {PATIENT_labelShort}. Competências ausentes: {2}.</MessageTendingFailed>
+  <UnqualifiedResearch>Nenhum pesquisador adequado</UnqualifiedResearch>
+  <UnqualifiedResearchDesc>Nenhum dos pesquisadores designados possui todo o conhecimento necessário para o projeto selecionado.</UnqualifiedResearchDesc>
+  <UnqualifiedBuild>Nenhum construtor adequado</UnqualifiedBuild>
+  <UnqualifiedBuildDesc>Ninguém na colônia possui o conhecimento necessário para construir a partir destas plantas.</UnqualifiedBuildDesc>
+  <UnqualifiedDoctors>Nenhum médico qualificado</UnqualifiedDoctors>
+  <UnqualifiedDoctorsDesc>Colonos, hóspedes ou prisioneiros precisam de tratamento, mas não há nenhum médico na colônia com o conhecimento necessário.\n\nNa aba de saúde de um colono, é possível ativar "Tratar todos". Assim, ele realizará tratamentos mesmo sem preparo.\n\nIsso pode agravar seriamente o estado do paciente.</UnqualifiedDoctorsDesc>
+</LanguageData>

@@ -21,9 +21,9 @@ public sealed class CompatibilityAddon : Mod
         KnowledgeCompatibility.Options = settings;
         var dependency = AppDomain.CurrentDomain.GetAssemblies().SingleOrDefault(a => a.GetName().Name == "LifeLessons")
             ?? throw new InvalidOperationException("Separately installed Life Lessons assembly is required");
-        var expectedHash = "72f187f949e7f2f3840af4814f8c92a633bfc64f26c35872cb786c93801c836e";
+        var expectedHash = "9e6b650b47e040d3e8328b5612119b1114887776af2f697da19478558ac07b61";
         var hash = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(dependency.Location))).ToLowerInvariant();
-        if (hash != expectedHash) throw new InvalidOperationException("Unchanged Life Lessons 1.2.6 DLL required. Install the official release in its own mod folder.");
+        if (hash != expectedHash) throw new InvalidOperationException("Unchanged Life Lessons 2.1.2.0 DLL required. Install the supported Workshop package in its own mod folder.");
         var mods = LoadedModManager.RunningModsListForReading.ToList();
         var originalContent = mods.Single(m => m.PackageIdPlayerFacing.Equals("ghostdata.lifelessons", StringComparison.OrdinalIgnoreCase));
         if (mods.IndexOf(content) >= mods.IndexOf(originalContent)) throw new InvalidOperationException("Place LL-HSK compatibility addon BEFORE Life Lessons, after Harmony and Core SK.");
@@ -37,7 +37,7 @@ public sealed class CompatibilityAddon : Mod
         catch (ReflectionTypeLoadException exception) { types = exception.Types.Where(t => t is not null).Cast<Type>().ToArray(); }
         foreach (var type in types)
         {
-            if (type.FullName?.Contains("DebugMenuTools") == true || type.FullName?.Contains("ResearchReinvented") == true || type.FullName?.Contains("Carryalls") == true) continue;
+            if (type.FullName?.StartsWith("LifeLessons.Patches.PawnEditor+") == true || type.FullName?.Contains("DebugMenuTools") == true || type.FullName?.Contains("ResearchReinvented") == true || type.FullName?.Contains("Carryalls") == true) continue;
             IEnumerable<MethodBase> members = type.GetMethods(AccessTools.allDeclared).Cast<MethodBase>().Concat(type.GetConstructors(AccessTools.allDeclared));
             foreach (var method in members)
             {

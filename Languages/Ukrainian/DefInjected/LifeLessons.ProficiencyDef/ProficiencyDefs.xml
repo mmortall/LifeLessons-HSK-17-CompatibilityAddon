@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Speaking.label>Мовлення</Speaking.label>
+  <ReadingWriting.label>Читання й письмо</ReadingWriting.label>
+  <Computers.label>Робота з комп’ютером</Computers.label>
+  <Piloting.label>Пілотування</Piloting.label>
+  <AdvancedPiloting.label>Космічне пілотування</AdvancedPiloting.label>
+  <Mineralogy.label>Мінералогія</Mineralogy.label>
+  <Hydrogeology.label>Гідрогеологія</Hydrogeology.label>
+  <Tailoring.label>Кравецтво</Tailoring.label>
+  <Machining.label>Верстатна обробка</Machining.label>
+  <Electronics.label>Електроніка</Electronics.label>
+  <ExoticPhysics.label>Екзотична фізика</ExoticPhysics.label>
+  <ParticlePhysics.label>Фізика частинок</ParticlePhysics.label>
+  <QuantumPhysics.label>Квантова фізика</QuantumPhysics.label>
+  <Programming.label>Програмування</Programming.label>
+  <EVATraining.label>Робота у відкритому космосі</EVATraining.label>
+  <Speaking.description>Уміння розуміти мовлення та спілкуватися. Без нього поселенцю важко порозумітися з іншими.</Speaking.description>
+  <ReadingWriting.description>Уміння читати й записувати інформацію. Необхідне для роботи з текстами.</ReadingWriting.description>
+  <Computers.description>Уміння виконувати повсякденні завдання на комп'ютері.</Computers.description>
+  <Piloting.description>Керування літальними апаратами в атмосфері.</Piloting.description>
+  <AdvancedPiloting.description>Керування космічним кораблем на орбіті та в невагомості.</AdvancedPiloting.description>
+  <Mineralogy.description>Вивчення складу, будови кристалів і фізичних властивостей мінералів.</Mineralogy.description>
+  <Hydrogeology.description>Вивчення розподілу та руху підземних вод.</Hydrogeology.description>
+  <Tailoring.description>Пошиття одягу з тканини та шкіри.</Tailoring.description>
+  <Machining.description>Виготовлення точних деталей на промислових верстатах.</Machining.description>
+  <Electronics.description>Знання електричних явищ, схем та електронних компонентів.</Electronics.description>
+  <ExoticPhysics.description>Застосування складних фізичних принципів у незвичайних технологіях.</ExoticPhysics.description>
+  <ParticlePhysics.description>Вивчення елементарних частинок та їхніх взаємодій.</ParticlePhysics.description>
+  <QuantumPhysics.description>Розуміння законів, що діють на квантовому рівні.</QuantumPhysics.description>
+  <Programming.description>Розроблення алгоритмів і складних програм.</Programming.description>
+  <EVATraining.description>Уміння працювати у відкритому космосі та в невагомості.</EVATraining.description>
+</LanguageData>

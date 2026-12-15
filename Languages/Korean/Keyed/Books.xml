@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL17SubjectBasicConstruction>기초 건설</LL17SubjectBasicConstruction>
+  <LL17SubjectMachineOperator>기계 조작</LL17SubjectMachineOperator>
+  <LL17SubjectMechanicalAssembly>기계 조립</LL17SubjectMechanicalAssembly>
+  <LL17SubjectElectricalAssembly>전기 설비 조립</LL17SubjectElectricalAssembly>
+  <LL17SubjectPlumbing>배관</LL17SubjectPlumbing>
+  <LL17SubjectPressurizedSystems>가압 시스템</LL17SubjectPressurizedSystems>
+  <LL17SubjectFineMechanicsAssembly>정밀 기계</LL17SubjectFineMechanicsAssembly>
+  <LL17SubjectMicroelectronicsAssembly>미세 전자부품 조립</LL17SubjectMicroelectronicsAssembly>
+  <LL17SubjectEngines>엔진</LL17SubjectEngines>
+  <LL17SubjectAirframeEngineering>기체 설계</LL17SubjectAirframeEngineering>
+  <LL17SubjectSpaceHulls>우주선 선체</LL17SubjectSpaceHulls>
+  <LL17SubjectRoboticsAssembly>로봇 조립</LL17SubjectRoboticsAssembly>
+  <LL17SubjectBionicsAssembly>생체공학 장치 조립</LL17SubjectBionicsAssembly>
+  <LL17SubjectNeuralInterfacing>신경 인터페이스</LL17SubjectNeuralInterfacing>
+  <LL17SubjectOptronics>광전자공학</LL17SubjectOptronics>
+  <LL17SubjectHighEnergyApplications>고에너지 응용 기술</LL17SubjectHighEnergyApplications>
+  <LL17SubjectGlassblowing>유리 불기</LL17SubjectGlassblowing>
+  <LL17SubjectFoundationsAstronomy>기초 천문학</LL17SubjectFoundationsAstronomy>
+  <LL17SubjectAstrophysics>천체물리학</LL17SubjectAstrophysics>
+  <LL17SubjectAstrobiology>우주생물학</LL17SubjectAstrobiology>
+  <LL17SubjectAstrometry>천체측량학</LL17SubjectAstrometry>
+  <LL17SubjectFoundationsBiology>기초 생물학</LL17SubjectFoundationsBiology>
+  <LL17SubjectAnatomy>해부학</LL17SubjectAnatomy>
+  <LL17SubjectMolecularBiology>분자생물학</LL17SubjectMolecularBiology>
+  <LL17SubjectMycology>균류학</LL17SubjectMycology>
+  <LL17SubjectPhytology>식물학</LL17SubjectPhytology>
+  <LL17SubjectEntomology>곤충학</LL17SubjectEntomology>
+  <LL17SubjectMicroBiology>미생물학</LL17SubjectMicroBiology>
+  <LL17SubjectPharmacology>약리학</LL17SubjectPharmacology>
+  <LL17SubjectGenetics>유전학</LL17SubjectGenetics>
+  <LL17SubjectBioengineering>생명공학</LL17SubjectBioengineering>
+  <LL17SubjectBiotechnology>생명공학 기술</LL17SubjectBiotechnology>
+  <LL17SubjectMicrobionics>미세 생체공학</LL17SubjectMicrobionics>
+  <LL17SubjectNeurology>신경학</LL17SubjectNeurology>
+  <LL17SubjectPsionics>초능력학</LL17SubjectPsionics>
+  <LL17SubjectPsychology>심리학</LL17SubjectPsychology>
+  <LL17SubjectCarving>조각</LL17SubjectCarving>
+  <LL17SubjectPrinciplesWoodworking>기초 목공</LL17SubjectPrinciplesWoodworking>
+  <LL17SubjectCarpentry>목공</LL17SubjectCarpentry>
+  <LL17SubjectFoundationChemistry>기초 화학</LL17SubjectFoundationChemistry>
+  <LL17SubjectPhysicalChemistry>물리화학</LL17SubjectPhysicalChemistry>
+  <LL17SubjectOrganicChemistry>유기화학</LL17SubjectOrganicChemistry>
+  <LL17SubjectInorganicChemistry>무기화학</LL17SubjectInorganicChemistry>
+  <LL17SubjectBiochemistry>생화학</LL17SubjectBiochemistry>
+  <LL17SubjectChemicalSynthesis>화학 합성</LL17SubjectChemicalSynthesis>
+  <LL17SubjectMedicineCompounding>약물 조제</LL17SubjectMedicineCompounding>
+  <LL17SubjectMechanicalEngineering>기계공학</LL17SubjectMechanicalEngineering>
+  <LL17SubjectElectricalEngineering>전기공학</LL17SubjectElectricalEngineering>
+  <LL17SubjectAerospaceEngineering>항공우주공학</LL17SubjectAerospaceEngineering>
+  <LL17SubjectIntegratedSystems>통합 시스템</LL17SubjectIntegratedSystems>
+  <LL17SubjectNanomechanicalEngineering>나노기계공학</LL17SubjectNanomechanicalEngineering>
+  <LL17SubjectFoundationsGeology>기초 지질학</LL17SubjectFoundationsGeology>
+  <LL17SubjectPetrology>암석학</LL17SubjectPetrology>
+  <LL17SubjectGeophysics>지구물리학</LL17SubjectGeophysics>
+  <LL17SubjectPrinciplesStoneworking>기초 석재 가공</LL17SubjectPrinciplesStoneworking>
+  <LL17SubjectMasonry>석조 건축</LL17SubjectMasonry>
+  <LL17SubjectSimpleMathematics>기초 수학</LL17SubjectSimpleMathematics>
+  <LL17SubjectAlgebra>대수학</LL17SubjectAlgebra>
+  <LL17SubjectGeometry>기하학</LL17SubjectGeometry>
+  <LL17SubjectCalculus>미적분학</LL17SubjectCalculus>
+  <LL17SubjectDiscreteMathematics>이산수학</LL17SubjectDiscreteMathematics>
+  <LL17SubjectDifferentialEquations>미분방정식</LL17SubjectDifferentialEquations>
+  <LL17SubjectExoticMath>특수 수학</LL17SubjectExoticMath>
+  <LL17SubjectArchotechMath>초월공학 수학</LL17SubjectArchotechMath>
+  <LL17SubjectPrinciplesMetalworking>기초 금속 가공</LL17SubjectPrinciplesMetalworking>
+  <LL17SubjectMetalWorking>금속 가공</LL17SubjectMetalWorking>
+  <LL17SubjectWelding>용접</LL17SubjectWelding>
+  <LL17SubjectExoticsWelding>특수 재료 용접</LL17SubjectExoticsWelding>
+  <LL17SubjectBlacksmithing>대장 기술</LL17SubjectBlacksmithing>
+  <LL17SubjectExoticsSmithing>특수 재료 단조</LL17SubjectExoticsSmithing>
+  <LL17SubjectPrimitiveGunsmithing>원시 총기 제작</LL17SubjectPrimitiveGunsmithing>
+  <LL17SubjectBladesmithing>도검 제작</LL17SubjectBladesmithing>
+  <LL17SubjectArmorsmithing>방어구 제작</LL17SubjectArmorsmithing>
+  <LL17SubjectGunsmithing>총기 제작</LL17SubjectGunsmithing>
+  <LL17SubjectFoundationPhysics>기초 물리학</LL17SubjectFoundationPhysics>
+  <LL17SubjectMaterialsPhysics>재료 물리학</LL17SubjectMaterialsPhysics>
+  <LL17SubjectPhysicsMechanics>역학</LL17SubjectPhysicsMechanics>
+  <LL17SubjectSimplePhotonics>기초 광자학</LL17SubjectSimplePhotonics>
+  <LL17SubjectAdvancedPhotonics>고급 광자학</LL17SubjectAdvancedPhotonics>
+  <LL17SubjectNuclearPhysics>핵물리학</LL17SubjectNuclearPhysics>
+  <LL17SubjectFluiddynamics>유체역학</LL17SubjectFluiddynamics>
+  <LL17SubjectThermodynamics>열역학</LL17SubjectThermodynamics>
+  <LL17SubjectElectrodynamics>전기역학</LL17SubjectElectrodynamics>
+  <LL17SubjectVehicleOperation>차량 운전</LL17SubjectVehicleOperation>
+  <LL17SubjectArtificialIntelligence>인공지능</LL17SubjectArtificialIntelligence>
+  <LL17SubjectAdaptiveIntelligence>적응형 지능</LL17SubjectAdaptiveIntelligence>
+  <LL17SubjectThreadcraft>실 가공</LL17SubjectThreadcraft>
+  <LL17SubjectPolymerTailoring>고분자 소재 재봉</LL17SubjectPolymerTailoring>
+  <LL17SubjectCobbling>제화</LL17SubjectCobbling>
+  <LL17SubjectLeatherTanning>무두질</LL17SubjectLeatherTanning>
+  <LL17SubjectLeatherworking>가죽 가공</LL17SubjectLeatherworking>
+  <LL17VolumeMathematics>수학</LL17VolumeMathematics>
+  <LL17VolumeGeneralScience>자연과학</LL17VolumeGeneralScience>
+  <LL17VolumeComputerScience>컴퓨터 과학</LL17VolumeComputerScience>
+  <LL17VolumeAstronomy>천문학</LL17VolumeAstronomy>
+  <LL17VolumePiloting>조종</LL17VolumePiloting>
+  <LL17VolumeBiology>생물학</LL17VolumeBiology>
+  <LL17VolumeAgriculture>농업</LL17VolumeAgriculture>
+  <LL17VolumeMedicine>기초 의학</LL17VolumeMedicine>
+  <LL17VolumeSurgery>외과학</LL17VolumeSurgery>
+  <LL17VolumeChemistry>화학</LL17VolumeChemistry>
+  <LL17VolumeAdvancedChemistry>고급 화학</LL17VolumeAdvancedChemistry>
+  <LL17VolumeGeology>지질학</LL17VolumeGeology>
+  <LL17VolumePhysics>물리학</LL17VolumePhysics>
+  <LL17VolumeExoticPhysics>특수 물리학</LL17VolumeExoticPhysics>
+  <LL17VolumeFabrication>제작</LL17VolumeFabrication>
+  <LL17VolumeTailoring>재봉</LL17VolumeTailoring>
+  <LL17VolumeMetalworking>금속 가공</LL17VolumeMetalworking>
+  <LL17VolumeConstruction>건설과 기계학</LL17VolumeConstruction>
+  <LL17VolumeElectricalEngineering>전기공학</LL17VolumeElectricalEngineering>
+  <LL17VolumeRobotics>로봇공학</LL17VolumeRobotics>
+  <LL17VolumeBionics>생체공학</LL17VolumeBionics>
+  <LL17VolumeAdvancedAssembly>고급 조립</LL17VolumeAdvancedAssembly>
+  <LL17VolumeExoticEngineering>특수 공학</LL17VolumeExoticEngineering>
+  <LL17VolumeCooking>요리</LL17VolumeCooking>
+  <LL17VolumeSkilledCooking>고급 요리</LL17VolumeSkilledCooking>
+  <LL17VolumeBeginnerMath>기초 수학</LL17VolumeBeginnerMath>
+  <LL17VolumeDiscreteMath>이산수학</LL17VolumeDiscreteMath>
+  <LL17VolumeBasicPhysics>기초 물리학</LL17VolumeBasicPhysics>
+  <LL17VolumeMechanics>역학</LL17VolumeMechanics>
+  <LL17VolumePhotonics>광자학</LL17VolumePhotonics>
+  <LL17VolumeAdvancedPhysics>핵물리학</LL17VolumeAdvancedPhysics>
+  <LL17VolumeMolecularBiology>미생물학</LL17VolumeMolecularBiology>
+  <LL17VolumeNanotechnology>나노기계공학</LL17VolumeNanotechnology>
+  <LL17VolumeHydrogeology>수리지질학</LL17VolumeHydrogeology>
+  <LL17VolumeBasicMechanicAssembly>자동차 정비</LL17VolumeBasicMechanicAssembly>
+  <LL17VolumePowerArmor>강화 갑옷 설계</LL17VolumePowerArmor>
+  <LL17VolumeBionicsAssembly>생체공학</LL17VolumeBionicsAssembly>
+  <LL17VolumeSmithing>대장 기술</LL17VolumeSmithing>
+  <LL17VolumeGunsmithing>총기 제작</LL17VolumeGunsmithing>
+  <LL17VolumeWoodworking>목공</LL17VolumeWoodworking>
+  <LL17VolumeStoneworking>석조 건축</LL17VolumeStoneworking>
+  <LL17VolumeSculpting>조소</LL17VolumeSculpting>
+</LanguageData>

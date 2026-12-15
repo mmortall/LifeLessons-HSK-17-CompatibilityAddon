@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachClass.reportString>수업을 진행하는 중.</TeachClass.reportString>
+  <AttendClass.reportString>수업을 듣는 중.</AttendClass.reportString>
+  <LLBrainStorming.reportString>{proficiency} 주제를 숙고하는 중 (TargetA).</LLBrainStorming.reportString>
+  <LLReadBookAt.reportString>{proficiency} 교재를 읽는 중 (TargetA).</LLReadBookAt.reportString>
+  <LLLanguageStudy.reportString>언어를 학습하는 중 (TargetA).</LLLanguageStudy.reportString>
+  <LLDocumenting.reportString>{proficiencyAdjective} 연구 결과를 기록하는 중 (TargetA).</LLDocumenting.reportString>
+  <LLDrafting.reportString>{proficiencyAdjective} 설계도를 작성하는 중 (TargetA).</LLDrafting.reportString>
+  <LLAnalyzeConstellation.reportString>별과 별자리를 관측하는 중 (TargetA).</LLAnalyzeConstellation.reportString>
+  <LLMathDocumenting.reportString>계산과 측정을 연습하는 중 (TargetA).</LLMathDocumenting.reportString>
+  <LLRigorization.reportString>{proficiencyAdjective} 정리를 보완하는 중 (TargetA).</LLRigorization.reportString>
+  <LLExperimenting.reportString>{proficiencyAdjective} 이론을 검증하는 중 (TargetA).</LLExperimenting.reportString>
+  <LLChemicalExperimenting.reportString>화학 실험을 진행하는 중 (TargetA).</LLChemicalExperimenting.reportString>
+  <LLTinkering.reportString>{proficiencyAdjective} 부품을 연구하는 중 (TargetA).</LLTinkering.reportString>
+  <LLAnalyzeBuilding.reportString>{proficiencyAdjective} 측면에서 TargetA 연구 중.</LLAnalyzeBuilding.reportString>
+  <LLAnalyzeGadget.reportString>{proficiencyAdjective} 측면에서 물품을 연구하는 중.</LLAnalyzeGadget.reportString>
+  <LLReverseEngineer.reportString>{proficiencyAdjective} 연구를 위해 물품을 분해하는 중.</LLReverseEngineer.reportString>
+  <LLCritterAutopsy.reportString>해부를 진행하는 중 (TargetB, TargetA).</LLCritterAutopsy.reportString>
+  <LLHumanoidAutopsy.reportString>해부를 진행하는 중 (TargetB, TargetA).</LLHumanoidAutopsy.reportString>
+  <LLAnalyzePlant.reportString>유기 물질을 연구하는 중 (TargetB, TargetA).</LLAnalyzePlant.reportString>
+  <LLAnalyzeGeothermalVent.reportString>TargetA의 지열 특성을 연구하는 중.</LLAnalyzeGeothermalVent.reportString>
+</LanguageData>

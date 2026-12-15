@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL17Tree_ProficiencyCategory_Medical_label>Medicina</LL17Tree_ProficiencyCategory_Medical_label>
+  <LL17Tree_ProficiencyCategory_PlantCare_label>Cultivo de plantas</LL17Tree_ProficiencyCategory_PlantCare_label>
+  <LL17Tree_ProficiencyCategory_Cooking_label>Fundamentos de cocina</LL17Tree_ProficiencyCategory_Cooking_label>
+  <LL17Tree_ProficiencyCategory_CookingAdvanced_label>Maestría culinaria</LL17Tree_ProficiencyCategory_CookingAdvanced_label>
+  <LL17Tree_ProficiencyCategory_FabricationAdvanced_label>Producción compleja</LL17Tree_ProficiencyCategory_FabricationAdvanced_label>
+  <LL17Tree_ProficiencyCategory_Knowledge_label>Conocimientos generales</LL17Tree_ProficiencyCategory_Knowledge_label>
+  <LL17Tree_ProficiencyCategory_KnowledgePhysics_label>Física</LL17Tree_ProficiencyCategory_KnowledgePhysics_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_label>Física exótica</LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistry_label>Química</LL17Tree_ProficiencyCategory_KnowledgeChemistry_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_label>Química avanzada</LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeology_label>Geología</LL17Tree_ProficiencyCategory_KnowledgeGeology_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_label>Geología avanzada</LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_label>
+  <LL17Tree_ProficiencyCategory_Medical_description>Tratamiento, cirugía y otros procedimientos médicos.</LL17Tree_ProficiencyCategory_Medical_description>
+  <LL17Tree_ProficiencyCategory_PlantCare_description>Cultivo y cuidado de las plantas.</LL17Tree_ProficiencyCategory_PlantCare_description>
+  <LL17Tree_ProficiencyCategory_Cooking_description>Métodos básicos de preparación de alimentos.</LL17Tree_ProficiencyCategory_Cooking_description>
+  <LL17Tree_ProficiencyCategory_CookingAdvanced_description>Técnicas culinarias complejas.</LL17Tree_ProficiencyCategory_CookingAdvanced_description>
+  <LL17Tree_ProficiencyCategory_FabricationAdvanced_description>Uso de maquinaria y herramientas complejas para la fabricación de productos.</LL17Tree_ProficiencyCategory_FabricationAdvanced_description>
+  <LL17Tree_ProficiencyCategory_Knowledge_description>Conocimientos teóricos sobre historia y ciencia.</LL17Tree_ProficiencyCategory_Knowledge_description>
+  <LL17Tree_ProficiencyCategory_KnowledgePhysics_description>Teoría de los fenómenos físicos.</LL17Tree_ProficiencyCategory_KnowledgePhysics_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_description>Teoría de los procesos físicos inusuales.</LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistry_description>Fundamentos de la química de sustancias y reacciones.</LL17Tree_ProficiencyCategory_KnowledgeChemistry_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_description>Ramas especializadas de la química.</LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeology_description>Conocimientos sobre rocas y minerales.</LL17Tree_ProficiencyCategory_KnowledgeGeology_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_description>Ramas especializadas de la geología.</LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_description>
+  <LL17Tree_BasicMathematics_label>Matemáticas básicas</LL17Tree_BasicMathematics_label>
+  <LL17Tree_Construction_label>Construcción</LL17Tree_Construction_label>
+  <LL17Tree_AdvancedMathematics_label>Matemáticas avanzadas</LL17Tree_AdvancedMathematics_label>
+  <LL17Tree_AdvancedConstruction_label>Construcción avanzada</LL17Tree_AdvancedConstruction_label>
+  <LL17Tree_ShipBuilding_label>Construcción de naves</LL17Tree_ShipBuilding_label>
+  <LL17Tree_BasicScience_label>Ciencias básicas</LL17Tree_BasicScience_label>
+  <LL17Tree_AdvancedScience_label>Ciencias avanzadas</LL17Tree_AdvancedScience_label>
+  <LL17Tree_Astronomy_label>Astronomía</LL17Tree_Astronomy_label>
+  <LL17Tree_Chemistry_label>Química básica</LL17Tree_Chemistry_label>
+  <LL17Tree_MedicinalChemistry_label>Química medicinal</LL17Tree_MedicinalChemistry_label>
+  <LL17Tree_BasicPsychochemistry_label>Psicoquímica básica</LL17Tree_BasicPsychochemistry_label>
+  <LL17Tree_EnvironmentalChemistry_label>Química ambiental</LL17Tree_EnvironmentalChemistry_label>
+  <LL17Tree_MaterialsChemistry_label>Química de materiales</LL17Tree_MaterialsChemistry_label>
+  <LL17Tree_Geology_label>Geología básica</LL17Tree_Geology_label>
+  <LL17Tree_SoilScience_label>Edafología</LL17Tree_SoilScience_label>
+  <LL17Tree_AdvancedGeology_label>Geología avanzada</LL17Tree_AdvancedGeology_label>
+  <LL17Tree_Geochemistry_label>Geoquímica</LL17Tree_Geochemistry_label>
+  <LL17Tree_PetroleumGeology_label>Geología del petróleo</LL17Tree_PetroleumGeology_label>
+  <LL17Tree_AdvancedChemistry_label>Química avanzada</LL17Tree_AdvancedChemistry_label>
+  <LL17Tree_PharmaceuticalChemistry_label>Química farmacéutica</LL17Tree_PharmaceuticalChemistry_label>
+  <LL17Tree_PsychochemistryAdvanced_label>Psicoquímica avanzada</LL17Tree_PsychochemistryAdvanced_label>
+  <LL17Tree_Agrochemistry_label>Agroquímica</LL17Tree_Agrochemistry_label>
+  <LL17Tree_IndustrialChemistry_label>Química industrial</LL17Tree_IndustrialChemistry_label>
+  <LL17Tree_Petrochemistry_label>Petroquímica</LL17Tree_Petrochemistry_label>
+  <LL17Tree_PolymerChemistry_label>Química de polímeros</LL17Tree_PolymerChemistry_label>
+  <LL17Tree_Biology_label>Biología avanzada</LL17Tree_Biology_label>
+  <LL17Tree_Hydroponics_label>Hidroponía</LL17Tree_Hydroponics_label>
+  <LL17Tree_FirstAid_label>Primeros auxilios</LL17Tree_FirstAid_label>
+  <LL17Tree_AdvancedFirstAid_label>Primeros auxilios avanzados</LL17Tree_AdvancedFirstAid_label>
+  <LL17Tree_Medical_label>Medicina clínica</LL17Tree_Medical_label>
+  <LL17Tree_TransplantSurgery_label>Cirugía de trasplantes</LL17Tree_TransplantSurgery_label>
+  <LL17Tree_TraumaSurgery_label>Cirugía traumatológica</LL17Tree_TraumaSurgery_label>
+  <LL17Tree_PlasticSurgery_label>Cirugía plástica</LL17Tree_PlasticSurgery_label>
+  <LL17Tree_GeneralSurgery_label>Cirugía general</LL17Tree_GeneralSurgery_label>
+  <LL17Tree_Orthopedics_label>Ortopedia</LL17Tree_Orthopedics_label>
+  <LL17Tree_Neurosurgery_label>Neurocirugía</LL17Tree_Neurosurgery_label>
+  <LL17Tree_CardiothoracicSurgery_label>Cirugía cardiotorácica</LL17Tree_CardiothoracicSurgery_label>
+  <LL17Tree_PlantCare_label>Cuidado de plantas</LL17Tree_PlantCare_label>
+  <LL17Tree_Forestry_label>Silvicultura</LL17Tree_Forestry_label>
+  <LL17Tree_Ecology_label>Ecología</LL17Tree_Ecology_label>
+  <LL17Tree_Cultivation_label>Cultivo</LL17Tree_Cultivation_label>
+  <LL17Tree_Fertilization_label>Fertilización</LL17Tree_Fertilization_label>
+  <LL17Tree_BasicFabrication_label>Fabricación básica</LL17Tree_BasicFabrication_label>
+  <LL17Tree_Smithing_label>Herrería</LL17Tree_Smithing_label>
+  <LL17Tree_ArmorSmith_label>Fabricación de armaduras</LL17Tree_ArmorSmith_label>
+  <LL17Tree_Labourer_label>Trabajo manual</LL17Tree_Labourer_label>
+  <LL17Tree_Artisan_label>Artesanía</LL17Tree_Artisan_label>
+  <LL17Tree_Glassworking_label>Trabajo del vidrio</LL17Tree_Glassworking_label>
+  <LL17Tree_Mechanics_label>Mecánica</LL17Tree_Mechanics_label>
+  <LL17Tree_AdvancedFabrication_label>Fabricación avanzada</LL17Tree_AdvancedFabrication_label>
+  <LL17Tree_PowerarmorAssembly_label>Montaje de servoarmaduras</LL17Tree_PowerarmorAssembly_label>
+  <LL17Tree_LaserManipulation_label>Tecnología láser</LL17Tree_LaserManipulation_label>
+  <LL17Tree_PlasmaManipulation_label>Tecnología de plasma</LL17Tree_PlasmaManipulation_label>
+  <LL17Tree_Physics_label>Física</LL17Tree_Physics_label>
+  <LL17Tree_Biosynthesis_label>Biosíntesis</LL17Tree_Biosynthesis_label>
+  <LL17Tree_Bioelectronics_label>Bioelectrónica</LL17Tree_Bioelectronics_label>
+  <LL17Tree_Robotics_label>Robótica</LL17Tree_Robotics_label>
+  <LL17Tree_Fusion_label>Fusión nuclear</LL17Tree_Fusion_label>
+  <LL17Tree_Nuclear_label>Fisión nuclear</LL17Tree_Nuclear_label>
+  <LL17Tree_Electromagnetism_label>Electromagnetismo</LL17Tree_Electromagnetism_label>
+  <LL17Tree_Wavelengths_label>Física de ondas</LL17Tree_Wavelengths_label>
+  <LL17Tree_Engineering_label>Ingeniería</LL17Tree_Engineering_label>
+  <LL17Tree_Cooking_label>Cocina</LL17Tree_Cooking_label>
+  <LL17Tree_Grilling_label>Cocina a la parrilla</LL17Tree_Grilling_label>
+  <LL17Tree_Roasting_label>Asado al horno</LL17Tree_Roasting_label>
+  <LL17Tree_Baking_label>Horneado</LL17Tree_Baking_label>
+  <LL17Tree_Boiling_label>Hervido</LL17Tree_Boiling_label>
+  <LL17Tree_Brewing_label>Elaboración de bebidas</LL17Tree_Brewing_label>
+  <LL17Tree_Stew_label>Estofados</LL17Tree_Stew_label>
+  <LL17Tree_PanFrying_label>Fritura en sartén</LL17Tree_PanFrying_label>
+  <LL17Tree_Searing_label>Sellado</LL17Tree_Searing_label>
+  <LL17Tree_Simmering_label>Cocción a fuego lento</LL17Tree_Simmering_label>
+  <LL17Tree_SkilledCooking_label>Cocina avanzada</LL17Tree_SkilledCooking_label>
+  <LL17Tree_StirFrying_label>Salteado al wok</LL17Tree_StirFrying_label>
+  <LL17Tree_Sauteing_label>Sofrito</LL17Tree_Sauteing_label>
+  <LL17Tree_Braising_label>Braseado</LL17Tree_Braising_label>
+  <LL17Tree_Basting_label>Rociado durante el asado</LL17Tree_Basting_label>
+  <LL17Tree_Poaching_label>Escalfado</LL17Tree_Poaching_label>
+  <LL17Tree_SousVide_label>Cocción al vacío</LL17Tree_SousVide_label>
+  <LL17Tree_PressureCooking_label>Cocción a presión</LL17Tree_PressureCooking_label>
+  <LL17Tree_Fermentation_label>Fermentación</LL17Tree_Fermentation_label>
+  <LL17Tree_CheeseMaking_label>Elaboración de queso</LL17Tree_CheeseMaking_label>
+  <LL17Tree_DeepFrying_label>Fritura por inmersión</LL17Tree_DeepFrying_label>
+  <LL17Tree_Caramelization_label>Caramelización</LL17Tree_Caramelization_label>
+  <LL17Tree_Bionics_label>Biónica</LL17Tree_Bionics_label>
+  <LL17Tree_BasicMathematics_description>Dominio del conteo y de las operaciones matemáticas sencillas.</LL17Tree_BasicMathematics_description>
+  <LL17Tree_Construction_description>Fabricación de muebles y construcción de estructuras sencillas.</LL17Tree_Construction_description>
+  <LL17Tree_AdvancedMathematics_description>Aplicación de métodos matemáticos complejos para resolver problemas prácticos.</LL17Tree_AdvancedMathematics_description>
+  <LL17Tree_AdvancedConstruction_description>Construcción de estructuras complejas y montaje de mecanismos.</LL17Tree_AdvancedConstruction_description>
+  <LL17Tree_ShipBuilding_description>Diseño y ensamblaje de módulos de naves espaciales.</LL17Tree_ShipBuilding_description>
+  <LL17Tree_BasicScience_description>Conocimiento del método científico y de los fundamentos de la investigación.</LL17Tree_BasicScience_description>
+  <LL17Tree_AdvancedScience_description>Comprensión de métodos y procesos científicos complejos.</LL17Tree_AdvancedScience_description>
+  <LL17Tree_Astronomy_description>Estudio de las propiedades y la interacción de los cuerpos celestes.</LL17Tree_Astronomy_description>
+  <LL17Tree_Chemistry_description>Conocimiento de reacciones y mezclas químicas simples.</LL17Tree_Chemistry_description>
+  <LL17Tree_MedicinalChemistry_description>Elaboración de medicamentos a partir de materias primas disponibles.</LL17Tree_MedicinalChemistry_description>
+  <LL17Tree_BasicPsychochemistry_description>Obtención de sustancias psicoactivas simples.</LL17Tree_BasicPsychochemistry_description>
+  <LL17Tree_EnvironmentalChemistry_description>Comprensión de cómo afectan las sustancias químicas al medio ambiente.</LL17Tree_EnvironmentalChemistry_description>
+  <LL17Tree_MaterialsChemistry_description>Conocimiento de las propiedades químicas de las materias primas y de los métodos de obtención de materiales.</LL17Tree_MaterialsChemistry_description>
+  <LL17Tree_Geology_description>Capacidad para identificar minerales y rocas comunes.</LL17Tree_Geology_description>
+  <LL17Tree_SoilScience_description>Conocimiento de los suelos y de los recursos naturales de la capa superficial de la tierra.</LL17Tree_SoilScience_description>
+  <LL17Tree_AdvancedGeology_description>Estudio de minerales raros y formaciones geológicas complejas.</LL17Tree_AdvancedGeology_description>
+  <LL17Tree_Geochemistry_description>Estudio de la composición química de las rocas y de la distribución de los elementos.</LL17Tree_Geochemistry_description>
+  <LL17Tree_PetroleumGeology_description>Conocimiento de los procesos de formación, acumulación y migración de hidrocarburos.</LL17Tree_PetroleumGeology_description>
+  <LL17Tree_AdvancedChemistry_description>Trabajo con reacciones y mezclas químicas complejas.</LL17Tree_AdvancedChemistry_description>
+  <LL17Tree_PharmaceuticalChemistry_description>Conocimiento de las propiedades y los métodos de obtención de sustancias medicinales complejas.</LL17Tree_PharmaceuticalChemistry_description>
+  <LL17Tree_PsychochemistryAdvanced_description>Estudio de los efectos de las sustancias químicas sobre la psique y el comportamiento.</LL17Tree_PsychochemistryAdvanced_description>
+  <LL17Tree_Agrochemistry_description>Aplicación de fertilizantes, productos fitosanitarios y otras sustancias en la agricultura.</LL17Tree_Agrochemistry_description>
+  <LL17Tree_IndustrialChemistry_description>Procesamiento de materias primas mediante métodos químicos y físicos a escala industrial.</LL17Tree_IndustrialChemistry_description>
+  <LL17Tree_Petrochemistry_description>Obtención de productos químicos a partir del petróleo y el gas.</LL17Tree_Petrochemistry_description>
+  <LL17Tree_PolymerChemistry_description>Estudio de la estructura, la síntesis y las propiedades de los polímeros.</LL17Tree_PolymerChemistry_description>
+  <LL17Tree_Biology_description>Conocimiento de la anatomía y de los procesos complejos en los organismos vivos.</LL17Tree_Biology_description>
+  <LL17Tree_Hydroponics_description>Cultivo de plantas alimenticias y medicinales sin suelo.</LL17Tree_Hydroponics_description>
+  <LL17Tree_FirstAid_description>Capacidad para prestar asistencia básica en situaciones de riesgo vital.</LL17Tree_FirstAid_description>
+  <LL17Tree_AdvancedFirstAid_description>Dominio de técnicas más complejas de atención de emergencia.</LL17Tree_AdvancedFirstAid_description>
+  <LL17Tree_Medical_description>Conocimiento profundo de la anatomía, el diagnóstico y los métodos de tratamiento.</LL17Tree_Medical_description>
+  <LL17Tree_TransplantSurgery_description>Trasplante de órganos de un donante a un receptor.</LL17Tree_TransplantSurgery_description>
+  <LL17Tree_TraumaSurgery_description>Atención quirúrgica de urgencia ante traumatismos graves.</LL17Tree_TraumaSurgery_description>
+  <LL17Tree_PlasticSurgery_description>Reconstrucción y remodelación de tejidos y partes del cuerpo.</LL17Tree_PlasticSurgery_description>
+  <LL17Tree_GeneralSurgery_description>Realización de intervenciones quirúrgicas comunes.</LL17Tree_GeneralSurgery_description>
+  <LL17Tree_Orthopedics_description>Tratamiento de enfermedades y lesiones del sistema musculoesquelético.</LL17Tree_Orthopedics_description>
+  <LL17Tree_Neurosurgery_description>Tratamiento quirúrgico del cerebro y del sistema nervioso.</LL17Tree_Neurosurgery_description>
+  <LL17Tree_CardiothoracicSurgery_description>Intervenciones quirúrgicas en el corazón y otros órganos de la cavidad torácica.</LL17Tree_CardiothoracicSurgery_description>
+  <LL17Tree_PlantCare_description>Conocimiento de los fundamentos de la vida vegetal y animal y de las pautas para su cuidado.</LL17Tree_PlantCare_description>
+  <LL17Tree_Forestry_description>Extracción de madera y cuidado de los bosques.</LL17Tree_Forestry_description>
+  <LL17Tree_Ecology_description>Comprensión de las relaciones de los animales con otros organismos y con el medio ambiente.</LL17Tree_Ecology_description>
+  <LL17Tree_Cultivation_description>Preparación del suelo, siembra y producción de cultivos.</LL17Tree_Cultivation_description>
+  <LL17Tree_Fertilization_description>Preparación y aplicación de fertilizantes teniendo en cuenta su efecto en el suelo y la cosecha.</LL17Tree_Fertilization_description>
+  <LL17Tree_BasicFabrication_description>Manejo de herramientas manuales y máquinas herramienta sencillas.</LL17Tree_BasicFabrication_description>
+  <LL17Tree_Smithing_description>Forja y trabajo del metal para la fabricación de objetos útiles.</LL17Tree_Smithing_description>
+  <LL17Tree_ArmorSmith_description>Fabricación de equipo de protección.</LL17Tree_ArmorSmith_description>
+  <LL17Tree_Labourer_description>Realización de operaciones repetitivas que requieren fuerza y precisión.</LL17Tree_Labourer_description>
+  <LL17Tree_Artisan_description>Fabricación de objetos con piezas pequeñas que requiere minuciosidad.</LL17Tree_Artisan_description>
+  <LL17Tree_Glassworking_description>Fusión del vidrio y modelado hasta darle la forma deseada.</LL17Tree_Glassworking_description>
+  <LL17Tree_Mechanics_description>Comprensión de la estructura, el montaje y el mantenimiento de los mecanismos.</LL17Tree_Mechanics_description>
+  <LL17Tree_AdvancedFabrication_description>Fabricación de artículos complejos mediante equipos especializados.</LL17Tree_AdvancedFabrication_description>
+  <LL17Tree_PowerarmorAssembly_description>Ensamblaje de armaduras con accionamientos motorizados.</LL17Tree_PowerarmorAssembly_description>
+  <LL17Tree_LaserManipulation_description>Fabricación de dispositivos láser y sus componentes.</LL17Tree_LaserManipulation_description>
+  <LL17Tree_PlasmaManipulation_description>Fabricación de dispositivos que utilizan plasma.</LL17Tree_PlasmaManipulation_description>
+  <LL17Tree_Physics_description>Estudio de las propiedades de la materia y de las interacciones físicas.</LL17Tree_Physics_description>
+  <LL17Tree_Biosynthesis_description>Comprensión de cómo los organismos vivos sintetizan sustancias.</LL17Tree_Biosynthesis_description>
+  <LL17Tree_Bioelectronics_description>Estudio de la interacción entre la electrónica y los tejidos vivos.</LL17Tree_Bioelectronics_description>
+  <LL17Tree_Robotics_description>Diseño y creación de robots.</LL17Tree_Robotics_description>
+  <LL17Tree_Fusion_description>Conocimiento de los procesos de fusión de núcleos atómicos.</LL17Tree_Fusion_description>
+  <LL17Tree_Nuclear_description>Conocimiento de los procesos de fisión de núcleos atómicos.</LL17Tree_Nuclear_description>
+  <LL17Tree_Electromagnetism_description>Estudio de la relación entre los fenómenos eléctricos y magnéticos.</LL17Tree_Electromagnetism_description>
+  <LL17Tree_Wavelengths_description>Conocimiento de las propiedades de las ondas y de la importancia de la longitud de onda.</LL17Tree_Wavelengths_description>
+  <LL17Tree_Engineering_description>Diseño y creación de sistemas mecánicos y eléctricos complejos.</LL17Tree_Engineering_description>
+  <LL17Tree_Cooking_description>Fundamentos de la preparación de alimentos y su manipulación segura.</LL17Tree_Cooking_description>
+  <LL17Tree_Grilling_description>Cocción de alimentos en una rejilla sobre una fuente de calor.</LL17Tree_Grilling_description>
+  <LL17Tree_Roasting_description>Cocción de platos con calor seco en un horno.</LL17Tree_Roasting_description>
+  <LL17Tree_Baking_description>Elaboración de pan y otros productos hechos con masa.</LL17Tree_Baking_description>
+  <LL17Tree_Boiling_description>Cocción de alimentos en un líquido hirviendo.</LL17Tree_Boiling_description>
+  <LL17Tree_Brewing_description>Elaboración de bebidas a partir de diversas materias primas.</LL17Tree_Brewing_description>
+  <LL17Tree_Stew_description>Cocción prolongada de alimentos en una pequeña cantidad de líquido.</LL17Tree_Stew_description>
+  <LL17Tree_PanFrying_description>Fritura de alimentos en sartén con una pequeña cantidad de grasa.</LL17Tree_PanFrying_description>
+  <LL17Tree_Searing_description>Dorado de la superficie de un alimento a fuego fuerte hasta formar una costra.</LL17Tree_Searing_description>
+  <LL17Tree_Simmering_description>Cocción lenta a fuego bajo.</LL17Tree_Simmering_description>
+  <LL17Tree_SkilledCooking_description>Organización del trabajo en la cocina y preparación de platos complejos.</LL17Tree_SkilledCooking_description>
+  <LL17Tree_StirFrying_description>Fritura rápida de alimentos cortados en trozos pequeños removiendo constantemente.</LL17Tree_StirFrying_description>
+  <LL17Tree_Sauteing_description>Fritura suave de alimentos en grasa.</LL17Tree_Sauteing_description>
+  <LL17Tree_Braising_description>Combinación de un dorado previo con un estofado lento en recipiente tapado.</LL17Tree_Braising_description>
+  <LL17Tree_Basting_description>Bañado del plato con jugo, grasa o salsa durante la cocción.</LL17Tree_Basting_description>
+  <LL17Tree_Poaching_description>Cocción delicada en un líquido sin ebullición vigorosa.</LL17Tree_Poaching_description>
+  <LL17Tree_SousVide_description>Cocción de alimentos en un envase hermético a una temperatura fijada con precisión.</LL17Tree_SousVide_description>
+  <LL17Tree_PressureCooking_description>Cocción de platos a presión elevada.</LL17Tree_PressureCooking_description>
+  <LL17Tree_Fermentation_description>Uso de microorganismos para transformar alimentos.</LL17Tree_Fermentation_description>
+  <LL17Tree_CheeseMaking_description>Elaboración y maduración de queso.</LL17Tree_CheeseMaking_description>
+  <LL17Tree_DeepFrying_description>Fritura de alimentos sumergiéndolos por completo en grasa caliente.</LL17Tree_DeepFrying_description>
+  <LL17Tree_Caramelization_description>Calentamiento de azúcares hasta formar caramelo.</LL17Tree_Caramelization_description>
+  <LL17Tree_Bionics_description>Diseño e instalación de partes biomecánicas del cuerpo.</LL17Tree_Bionics_description>
+  <LL17Tree_WoodWorking_label>Carpintería</LL17Tree_WoodWorking_label>
+  <LL17Tree_WoodWorking_description>Habilidad en el manejo de herramientas para trabajar la madera.</LL17Tree_WoodWorking_description>
+</LanguageData>

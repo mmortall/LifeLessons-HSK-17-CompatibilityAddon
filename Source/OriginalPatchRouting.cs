@@ -45,8 +45,9 @@ internal static class OriginalPatchRouting
         }
         if (patch == "ToilsRecipe_FinishRecipeAndStartStoringProduct_Patch")
         {
-            original = AccessTools.Method(typeof(Verse.AI.Toils_Recipe), "FinishRecipeAndStartStoringProduct");
-            transpiler = null; postfix = new HarmonyMethod(typeof(GameplayRouting), nameof(GameplayRouting.FinishRecipe));
+            original = typeof(Verse.AI.Toils_Recipe).GetNestedTypes(AccessTools.all).SelectMany(AccessTools.GetDeclaredMethods)
+                .Single(m=>m.Name.StartsWith("<FinishRecipeAndStartStoringProduct>") && PatchProcessor.GetOriginalInstructions(m).Any(i=>i.operand is MethodInfo called && called.Name=="CalculateDominantIngredient"));
+            transpiler = new HarmonyMethod(typeof(GameplayRouting), nameof(GameplayRouting.FinishRecipe));
         }
         if (patch == "Node_Draw_Patch")
         {

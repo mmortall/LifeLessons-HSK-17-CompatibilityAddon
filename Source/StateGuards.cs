@@ -26,7 +26,7 @@ internal static class StateGuards
         harmony.Patch(AccessTools.Method(Type("LearningActivity"), "CanStartNow"), prefix: new HarmonyMethod(typeof(StateGuards), nameof(WithinHours)));
         harmony.Patch(AccessTools.Method(typeof(LordJob), "get_LostImportantReferenceDuringLoading"), postfix: new HarmonyMethod(typeof(StateGuards), nameof(InvalidClass)));
         harmony.Patch(AccessTools.Method(typeof(LordJob), nameof(LordJob.EndPawnJobOnCleanup)), postfix: new HarmonyMethod(typeof(StateGuards), nameof(EndClassJob)));
-        harmony.Patch(AccessTools.Method(Type("PioneeringComp"), "ExposeData"), postfix: new HarmonyMethod(typeof(StateGuards), nameof(CurrentActivityReference)));
+        harmony.Patch(AccessTools.Method(Type("PioneeringComp"), "PostExposeData"), postfix: new HarmonyMethod(typeof(StateGuards), nameof(CurrentActivityReference)));
         foreach(var method in new[]{"GetLearningActivity","GetUnexhaustedActivities","GetUnexhaustedPreferredActivities"})
             harmony.Patch(AccessTools.Method(Type("PioneeringComp"),method), prefix: new HarmonyMethod(typeof(StateGuards), nameof(FilterActivities)), finalizer: new HarmonyMethod(typeof(StateGuards), nameof(RestoreActivities)));
     }
@@ -35,12 +35,13 @@ internal static class StateGuards
         if (__0 is not null && Read(__0,"canBePioneered") is false) return;
         object? activity = Read(__instance,"currentActivity");
         Write(__instance,"currentActivity",null);
-        if (Read(__instance,"pawn") is Pawn pawn && activity is not null && ReferenceEquals(Read(pawn.jobs?.curDriver,"activity"),activity))
+        if (Read(__instance,"parentPawn") is Pawn pawn && activity is not null && ReferenceEquals(Read(pawn.jobs?.curDriver,"activity"),activity))
             pawn.jobs?.EndCurrentJob(JobCondition.InterruptForced, startNewJob:false);
     }
     private static bool HasActivity(object __instance) => Read(__instance,"currentActivity") is not null;
     private static bool CountActivity(object __instance, object __0)
     {
+        if(!ValidActivity(__0)) return false;
         var definition = Read(__0,"def");
         int limit = (int)Read(definition,"dailyRepetitionsUntilExhausted")!;
         if (limit <= 0) return false;
@@ -61,6 +62,7 @@ internal static class StateGuards
             var filtered = (IList)Activator.CreateInstance(source.GetType())!;
             foreach(var activity in source)
             {
+                if(!ValidActivity(activity)) continue;
                 int limit = (int)Read(Read(activity,"def"),"dailyRepetitionsUntilExhausted")!;
                 string id = (string)AccessTools.Property(activity.GetType(),"Id").GetValue(activity)!;
                 var counts = Read(__instance,"activityRepetitionsToday") as IDictionary;
@@ -72,14 +74,28 @@ internal static class StateGuards
     }
     private static void RestoreActivities(object __instance, Dictionary<string,object>? __state)
     { if(__state is not null) foreach(var entry in __state) Write(__instance,entry.Key,entry.Value); }
+    private static bool ValidActivity(object? activity) =>
+        Read(activity,"def") is Def && Read(activity,"proficiency") is Def;
+
+    internal static void RepairActivities(object component)
+    {
+        foreach(var name in new[]{"theoreticalLearningActivities","practicalLearningActivities","preferredLearningActivities","exhaustedActivities"})
+            if(Read(component,name) is IList entries)
+                for(int i=entries.Count-1;i>=0;i--)
+                    if(!ValidActivity(entries[i])) entries.RemoveAt(i);
+        if(Read(component,"currentActivity") is {} active && !ValidActivity(active))
+            Write(component,"currentActivity",null);
+    }
+
     private sealed class SavedActivity { public string? Id; }
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<object,SavedActivity> activityIds = new();
     private static void CurrentActivityReference(object __instance)
     {
         var saved = activityIds.GetOrCreateValue(__instance);
         if(Scribe.mode == LoadSaveMode.Saving)
-            saved.Id = Read(__instance,"currentActivity") is {} current ? (string?)AccessTools.Property(current.GetType(),"Id").GetValue(current) : null;
+            saved.Id = Read(__instance,"currentActivity") is {} current && ValidActivity(current) ? (string?)AccessTools.Property(current.GetType(),"Id").GetValue(current) : null;
         Scribe_Values.Look(ref saved.Id,"hskAddonCurrentActivity");
+        if(Scribe.mode == LoadSaveMode.PostLoadInit) RepairActivities(__instance);
         if(Scribe.mode == LoadSaveMode.PostLoadInit && saved.Id is not null)
         {
             var activities = new[]{"theoreticalLearningActivities","practicalLearningActivities","preferredLearningActivities"}.SelectMany(name => (Read(__instance,name) as IEnumerable)?.Cast<object>() ?? []);
@@ -115,6 +131,7 @@ internal static class StateGuards
     }
     private static bool WithinHours(object __instance, Pawn __0, ref bool __result)
     {
+        if(!ValidActivity(__instance)) { __result=false; return false; }
         object definition = Read(__instance,"def")!;
         var hours = (IntRange)Read(definition,"betweenHours")!;
         int start = hours.min * GenDate.TicksPerHour;

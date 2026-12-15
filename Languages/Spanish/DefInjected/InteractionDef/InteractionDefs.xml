@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ChatWithSpeechlessFailed.label>conversación fallida</ChatWithSpeechlessFailed.label>
+  <ChatFromSpeechlessFailed.label>conversación fallida</ChatFromSpeechlessFailed.label>
+  <ChatWithSpeechlessSuccess.label>charla</ChatWithSpeechlessSuccess.label>
+  <ChatFromSpeechlessSuccess.label>charla</ChatFromSpeechlessSuccess.label>
+  <UnintelligibleChat.label>intento de conversar</UnintelligibleChat.label>
+  <InsultFromSpeechless.label>insulto</InsultFromSpeechless.label>
+  <ChatWithSpeechlessFailed.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] intenta entablar conversación. [RECIPIENT_nameDef] no entiende ni una palabra.</li>
+    <li>r_logentry-&gt;[RECIPIENT_labelShort] murmura algo ininteligible. [INITIATOR_nameDef] no logra distinguir ni una palabra.</li>
+  </ChatWithSpeechlessFailed.logRulesInitiator.rulesStrings>
+  <ChatFromSpeechlessFailed.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] intenta explicar algo con gestos. [RECIPIENT_nameDef] no entiende nada.</li>
+  </ChatFromSpeechlessFailed.logRulesInitiator.rulesStrings>
+  <ChatWithSpeechlessSuccess.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] pronuncia unas cuantas palabras. [RECIPIENT_nameDef] aprende a repetirlas.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] y [RECIPIENT_nameDef] apenas se entienden, pero la charla les resulta agradable.</li>
+  </ChatWithSpeechlessSuccess.logRulesInitiator.rulesStrings>
+  <ChatFromSpeechlessSuccess.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] aprende a repetir las palabras que pronuncia [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] y [RECIPIENT_nameDef] intercambian un par de palabras. La conversación resulta algo torpe, pero agradable.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] explica algo gesticulando desesperadamente. [RECIPIENT_nameDef] sigue sus gestos.</li>
+  </ChatFromSpeechlessSuccess.logRulesInitiator.rulesStrings>
+  <UnintelligibleChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] se explica mediante gestos. Parece que [RECIPIENT_nameDef] lo entiende todo.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] y [RECIPIENT_nameDef] intentan mantener una conversación, aunque les cuesta entenderse.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] y [RECIPIENT_nameDef] conversan sobre algo con una mezcla de palabras y gestos.</li>
+  </UnintelligibleChat.logRulesInitiator.rulesStrings>
+  <InsultFromSpeechless.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] hace un gesto obsceno. [RECIPIENT_nameDef] lo nota.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] grita algo ininteligible. [RECIPIENT_nameDef] claramente se lo toma como un insulto.</li>
+  </InsultFromSpeechless.logRulesInitiator.rulesStrings>
+</LanguageData>

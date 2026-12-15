@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachersDesk.label>教师桌</TeachersDesk.label>
+  <TeachingSpot.label>上课点</TeachingSpot.label>
+  <LLChemistryStation.label>化学实验台</LLChemistryStation.label>
+  <LLTinkeringStation.label>技术实验台</LLTinkeringStation.label>
+  <LLAutopsyTable.label>解剖台</LLAutopsyTable.label>
+  <LLBookCase.label>书柜</LLBookCase.label>
+  <TeachersDesk.description>摆放教学材料的大桌子。教师可以在这里授课。</TeachersDesk.description>
+  <TeachingSpot.description>无需独立教室，可供学生聚集听课的地点。</TeachingSpot.description>
+  <LLChemistryStation.description>配有参考书、图表、试管和化学器皿的小型实验台。</LLChemistryStation.description>
+  <LLTinkeringStation.description>用于进行机械与电子实验的工作台。</LLTinkeringStation.description>
+  <LLAutopsyTable.description>用于研究和解剖尸体的金属台。</LLAutopsyTable.description>
+  <LLBookCase.description>用于存放教科书的简易书柜。</LLBookCase.description>
+</LanguageData>

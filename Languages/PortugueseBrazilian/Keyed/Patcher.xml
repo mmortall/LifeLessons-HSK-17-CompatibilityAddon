@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL-DisclaimerText>O editor ajuda a criar patches de compatibilidade para Life Lessons. Antes de começar, entenda como escrever e instalar patches manualmente, onde encontrar o log do jogo e como corrigir erros de XML.</LL-DisclaimerText>
+  <LL-PatcherCapabilities1>O editor cria patches XML para outros mods. Para garantir compatibilidade completa, verifique receitas, cirurgias, itens, construções, desmontagem, tarefas, fontes de trabalho, pesquisas e históricos.</LL-PatcherCapabilities1>
+  <LL-Rewards>No trabalho, a experiência é concedida a cada tick, e na desmontagem, ao concluir. Por padrão, são concedidas 0,03 un. por tick. Para alterar esse valor, defina progressGain. Para tarefas longas, use valores pequenos.</LL-Rewards>
+  <LL-DeconRewards>Na desmontagem, a experiência é concedida uma única vez. Em progressGain, informe o valor total. Para objetos simples, como uma lâmpada, conceda no máximo 1/100 da experiência necessária para dominar uma competência; para módulos complexos de nave, no máximo 1/10. É possível conceder experiência em várias disciplinas ao mesmo tempo.</LL-DeconRewards>
+  <LL-Requirements>Para fabricar ou construir, são necessárias todas as competências indicadas. Basta especificar o nível mais alto de cada ramo. Não duplique seus pré-requisitos. Requisitos opcionais permitem trabalhar com penalidade de velocidade ou qualidade.</LL-Requirements>
+  <LL-PatchingWorkgivers>Para uma fonte de trabalho, é possível definir requisitos e experiência. Por padrão, são concedidas 0,03 un. por tick. O valor pode ser alterado via progressGain. O menu de contexto informará sobre a falta de conhecimento. Requisitos aplicados a toda a fonte de trabalho podem sobrepor as condições de ordens individuais. Use-os apenas para restrições gerais, como a permissão de uso de uma bancada.</LL-PatchingWorkgivers>
+  <LL-PatchingInteractions>O editor não oferece suporte a patches de interações. Consulte a documentação para configuração manual.</LL-PatchingInteractions>
+  <LL-PatchingResearch>Para pesquisas, definem-se apenas requisitos. Geralmente são adequadas disciplinas científicas, eletrônica e engenharia. Pelo menos um pesquisador designado deve dominar todas as competências indicadas.</LL-PatchingResearch>
+  <LL-PatchingRecipes>Aqui estão listadas as receitas definidas explicitamente, incluindo cirurgias. Se a receita for gerada automaticamente, edite o próprio item. Cirurgias geralmente exigem medicina ou biônica; a fabricação, competências artesanais.</LL-PatchingRecipes>
+  <LL-PatchingItems>As receitas da maioria dos itens são geradas ao iniciar o jogo. Edite os próprios itens. Ao escolher as competências, leve em conta as recomendações de atribuição.</LL-PatchingItems>
+  <LL-PatchingHediffs>O editor não oferece suporte a patches de condições de saúde. Consulte a documentação para configuração manual.</LL-PatchingHediffs>
+  <LL-PatchingJobs>Para tarefas, só é possível definir a experiência. Requisitos para descanso, leitura e jogos não são suportados. Alterações podem comprometer o funcionamento de outros mods.</LL-PatchingJobs>
+  <LL-PatchingBuildings>Para construções, é possível definir requisitos e experiência de construção e desmontagem. Pela desmontagem de um módulo de nave, pode-se conceder experiência em construção de naves, mecânica, eletrônica e engenharia. Para objetos simples e construções próprias, conceda experiência com moderação. Os requisitos geralmente são escolhidos entre disciplinas de construção e engenharia.</LL-PatchingBuildings>
+  <LL-PatchingBackstories>Na criação do personagem, são considerados a infância e a vida adulta. Históricos não configurados não concedem competências. Leve em conta a formação e a especialização do personagem. Para uma infância tribal, geralmente são adequadas fala e habilidades práticas. Para soldados, primeiros socorros. Deixe conhecimentos científicos avançados para especialistas.\n\nO botão "Adicionar condição" permite definir um conjunto de competências possíveis, o número de tentativas e a chance de sucesso. A cada sucesso, o personagem recebe uma competência da lista. Para editar uma condição, selecione-a.</LL-PatchingBackstories>
+  <LL-PatchOutput>Os arquivos são salvos em %appdata%\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\DevOutput\LifeLessons. Mova os patches de Content para Life Lessons/Content/Mods ou para uma pasta carregável do seu mod. Não coloque patches do jogo base e das expansões nesse local.\n\nAdicione as entradas de LoadFoldersAddon.xml ao LoadFolders.xml. Para novos ProficiencyDef, utiliza-se MayRequire. São considerados tanto o packageId padrão quanto a variante com o sufixo _Steam. Na herança, ambas as definições são levadas em conta.</LL-PatchOutput>
+  <LL-PatcherCapabilities2>Os modelos de históricos são salvos nas configurações do mod. A busca não diferencia maiúsculas de minúsculas. O botão "Adicionar aos selecionados" aplica-se a todos os históricos visíveis. As categorias podem ser arrastadas pelo cabeçalho. Sua ordem é salva. Condições de saúde e interações estão disponíveis apenas para visualização. A seção de objetos exibe todos os ThingDef do mod selecionado.</LL-PatcherCapabilities2>
+  <LL-LabelCapabilities>Recursos do editor</LL-LabelCapabilities>
+  <LL-LabelCapabilities2>Dicas para patches</LL-LabelCapabilities2>
+  <LL-LabelRewards>Experiência</LL-LabelRewards>
+  <LL-LabelRequirements>Requisitos</LL-LabelRequirements>
+  <LL-LabelSoftRequirements>Requisitos opcionais</LL-LabelSoftRequirements>
+  <LL-LabelDeconRewards>Experiência por desmontagem</LL-LabelDeconRewards>
+  <LL-LabelWorkgivers>Fontes de trabalho</LL-LabelWorkgivers>
+  <LL-LabelInteractions>Interações</LL-LabelInteractions>
+  <LL-LabelResearch>Pesquisas</LL-LabelResearch>
+  <LL-LabelRecipes>Receitas</LL-LabelRecipes>
+  <LL-LabelItems>Itens</LL-LabelItems>
+  <LL-LabelHediffs>Condições de saúde</LL-LabelHediffs>
+  <LL-LabelJobs>Tarefas</LL-LabelJobs>
+  <LL-LabelBuildings>Construções</LL-LabelBuildings>
+  <LL-LabelBackstories>Históricos</LL-LabelBackstories>
+  <LL-LabelOutput>Saída</LL-LabelOutput>
+  <LL-ResearchUnlockedDefs>Desbloqueia</LL-ResearchUnlockedDefs>
+  <LL-RequiredResearchBench>Local de pesquisa</LL-RequiredResearchBench>
+  <LL-Prerequisites>Pré-requisitos</LL-Prerequisites>
+  <LL-Ingredients>Ingredientes</LL-Ingredients>
+  <LL-RecipeUsers>Locais de fabricação</LL-RecipeUsers>
+  <LL-LabelProgressGain>Ganho de experiência</LL-LabelProgressGain>
+  <LL-LabelProgressMult>Multiplicador de experiência</LL-LabelProgressMult>
+  <LL-LabelMaxQuality>Limite de qualidade</LL-LabelMaxQuality>
+  <LL-LabelWorkMult>Multiplicador de velocidade</LL-LabelWorkMult>
+  <LL-HasRecipe>Tem receita</LL-HasRecipe>
+  <LL-Deconstructible>Desmontável</LL-Deconstructible>
+  <LL-LabelSelectMod>Selecionar mod</LL-LabelSelectMod>
+  <LL-ThingComps>Componentes do objeto</LL-ThingComps>
+  <LL-SpawnCategories>Categorias de surgimento</LL-SpawnCategories>
+  <LL-SkillChanges>Alterações de habilidades</LL-SkillChanges>
+  <LL-ForcedTraits>Alterações de habilidades</LL-ForcedTraits>
+  <LL-DisabledWork>Trabalhos indisponíveis</LL-DisabledWork>
+  <LL-LabelCopyTip>Copiar competências</LL-LabelCopyTip>
+  <LL-LabelPasteTip>Colar competências</LL-LabelPasteTip>
+  <LL-LabelCopyAllTip>Aplicar competências copiadas a todos os históricos filtrados</LL-LabelCopyAllTip>
+  <LL-LabelSearchDesc>Pesquisar por descrição</LL-LabelSearchDesc>
+  <LL-LabelSearchProf>Pesquisar competências</LL-LabelSearchProf>
+  <LL-LabelModFilter>Filtrar por mod</LL-LabelModFilter>
+  <LL-LabelNone>Nenhum</LL-LabelNone>
+  <LL-LabelApplyFilters>Filtro</LL-LabelApplyFilters>
+  <LL-FilterByDefNames>por defName</LL-FilterByDefNames>
+  <LL-FilterByLabels>por nome</LL-FilterByLabels>
+  <LL-FilterByDescription>por descrição</LL-FilterByDescription>
+  <LL-FilterByTitle>por nome do histórico</LL-FilterByTitle>
+  <LL-FilterBySpawnCategory>por categoria do histórico</LL-FilterBySpawnCategory>
+  <LL-LabelAll>Todos</LL-LabelAll>
+  <LL-LabelHelp>Ajuda</LL-LabelHelp>
+  <LL-PatchTool>Editor de patches</LL-PatchTool>
+  <LL-Hide>Ocultar</LL-Hide>
+  <LL-Show>Mostrar</LL-Show>
+  <LL-Patched>Tem patch</LL-Patched>
+  <LL-ButtonReward>Experiência</LL-ButtonReward>
+  <LL-ButtonRequire>Req.</LL-ButtonRequire>
+  <LL-ButtonDeconReward>Desm.</LL-ButtonDeconReward>
+  <LL-ButtonAdd>Adicionar</LL-ButtonAdd>
+  <LL-ButtonAddFiltered>Adicionar aos filtrados</LL-ButtonAddFiltered>
+  <LL-ButtonAddConditional>Adicionar condição</LL-ButtonAddConditional>
+  <LL-ButtonAddTemplate>Adicionar modelo</LL-ButtonAddTemplate>
+  <LL-Conditional>Condição</LL-Conditional>
+  <LL-ConditionalRolls>Tentativas</LL-ConditionalRolls>
+  <LL-ConditionalChance>Chance por tentativa, %</LL-ConditionalChance>
+  <LL-NewTemplateLabel>Novo modelo</LL-NewTemplateLabel>
+  <LL-ApplyTemplate>Aplicar</LL-ApplyTemplate>
+  <LL-ReportActivityXp>Experiência por exercícios</LL-ReportActivityXp>
+  <LL-ReportsLabel>Relatórios</LL-ReportsLabel>
+</LanguageData>

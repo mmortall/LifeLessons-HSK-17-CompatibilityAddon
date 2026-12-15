@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL17SubjectBasicConstruction>Основи будівництва</LL17SubjectBasicConstruction>
+  <LL17SubjectMachineOperator>Робота на верстатах</LL17SubjectMachineOperator>
+  <LL17SubjectMechanicalAssembly>Складання механізмів</LL17SubjectMechanicalAssembly>
+  <LL17SubjectElectricalAssembly>Електромонтаж</LL17SubjectElectricalAssembly>
+  <LL17SubjectPlumbing>Сантехніка</LL17SubjectPlumbing>
+  <LL17SubjectPressurizedSystems>Системи під тиском</LL17SubjectPressurizedSystems>
+  <LL17SubjectFineMechanicsAssembly>Точна механіка</LL17SubjectFineMechanicsAssembly>
+  <LL17SubjectMicroelectronicsAssembly>Складання мікроелектроніки</LL17SubjectMicroelectronicsAssembly>
+  <LL17SubjectEngines>Двигуни</LL17SubjectEngines>
+  <LL17SubjectAirframeEngineering>Проєктування планера</LL17SubjectAirframeEngineering>
+  <LL17SubjectSpaceHulls>Корпуси космічних кораблів</LL17SubjectSpaceHulls>
+  <LL17SubjectRoboticsAssembly>Складання роботів</LL17SubjectRoboticsAssembly>
+  <LL17SubjectBionicsAssembly>Складання біонічних пристроїв</LL17SubjectBionicsAssembly>
+  <LL17SubjectNeuralInterfacing>Нейроінтерфейси</LL17SubjectNeuralInterfacing>
+  <LL17SubjectOptronics>Оптоелектроніка</LL17SubjectOptronics>
+  <LL17SubjectHighEnergyApplications>Високоенергетичні технології</LL17SubjectHighEnergyApplications>
+  <LL17SubjectGlassblowing>Видування скла</LL17SubjectGlassblowing>
+  <LL17SubjectFoundationsAstronomy>Основи астрономії</LL17SubjectFoundationsAstronomy>
+  <LL17SubjectAstrophysics>Астрофізика</LL17SubjectAstrophysics>
+  <LL17SubjectAstrobiology>Астробіологія</LL17SubjectAstrobiology>
+  <LL17SubjectAstrometry>Астрометрія</LL17SubjectAstrometry>
+  <LL17SubjectFoundationsBiology>Основи біології</LL17SubjectFoundationsBiology>
+  <LL17SubjectAnatomy>Анатомія</LL17SubjectAnatomy>
+  <LL17SubjectMolecularBiology>Молекулярна біологія</LL17SubjectMolecularBiology>
+  <LL17SubjectMycology>Мікологія</LL17SubjectMycology>
+  <LL17SubjectPhytology>Ботаніка</LL17SubjectPhytology>
+  <LL17SubjectEntomology>Ентомологія</LL17SubjectEntomology>
+  <LL17SubjectMicroBiology>Мікробіологія</LL17SubjectMicroBiology>
+  <LL17SubjectPharmacology>Фармакологія</LL17SubjectPharmacology>
+  <LL17SubjectGenetics>Генетика</LL17SubjectGenetics>
+  <LL17SubjectBioengineering>Біоінженерія</LL17SubjectBioengineering>
+  <LL17SubjectBiotechnology>Біотехнологія</LL17SubjectBiotechnology>
+  <LL17SubjectMicrobionics>Мікробіоніка</LL17SubjectMicrobionics>
+  <LL17SubjectNeurology>Неврологія</LL17SubjectNeurology>
+  <LL17SubjectPsionics>Псіоніка</LL17SubjectPsionics>
+  <LL17SubjectPsychology>Психологія</LL17SubjectPsychology>
+  <LL17SubjectCarving>Різьблення</LL17SubjectCarving>
+  <LL17SubjectPrinciplesWoodworking>Основи деревообробки</LL17SubjectPrinciplesWoodworking>
+  <LL17SubjectCarpentry>Теслярство</LL17SubjectCarpentry>
+  <LL17SubjectFoundationChemistry>Основи хімії</LL17SubjectFoundationChemistry>
+  <LL17SubjectPhysicalChemistry>Фізична хімія</LL17SubjectPhysicalChemistry>
+  <LL17SubjectOrganicChemistry>Органічна хімія</LL17SubjectOrganicChemistry>
+  <LL17SubjectInorganicChemistry>Неорганічна хімія</LL17SubjectInorganicChemistry>
+  <LL17SubjectBiochemistry>Біохімія</LL17SubjectBiochemistry>
+  <LL17SubjectChemicalSynthesis>Хімічний синтез</LL17SubjectChemicalSynthesis>
+  <LL17SubjectMedicineCompounding>Виготовлення ліків</LL17SubjectMedicineCompounding>
+  <LL17SubjectMechanicalEngineering>Машинобудування</LL17SubjectMechanicalEngineering>
+  <LL17SubjectElectricalEngineering>Електротехніка</LL17SubjectElectricalEngineering>
+  <LL17SubjectAerospaceEngineering>Аерокосмічна техніка</LL17SubjectAerospaceEngineering>
+  <LL17SubjectIntegratedSystems>Інтегровані системи</LL17SubjectIntegratedSystems>
+  <LL17SubjectNanomechanicalEngineering>Наномеханіка</LL17SubjectNanomechanicalEngineering>
+  <LL17SubjectFoundationsGeology>Основи геології</LL17SubjectFoundationsGeology>
+  <LL17SubjectPetrology>Петрологія</LL17SubjectPetrology>
+  <LL17SubjectGeophysics>Геофізика</LL17SubjectGeophysics>
+  <LL17SubjectPrinciplesStoneworking>Основи каменеобробки</LL17SubjectPrinciplesStoneworking>
+  <LL17SubjectMasonry>Кам’яне мурування</LL17SubjectMasonry>
+  <LL17SubjectSimpleMathematics>Основи математики</LL17SubjectSimpleMathematics>
+  <LL17SubjectAlgebra>Алгебра</LL17SubjectAlgebra>
+  <LL17SubjectGeometry>Геометрія</LL17SubjectGeometry>
+  <LL17SubjectCalculus>Математичний аналіз</LL17SubjectCalculus>
+  <LL17SubjectDiscreteMathematics>Дискретна математика</LL17SubjectDiscreteMathematics>
+  <LL17SubjectDifferentialEquations>Диференціальні рівняння</LL17SubjectDifferentialEquations>
+  <LL17SubjectExoticMath>Екзотична математика</LL17SubjectExoticMath>
+  <LL17SubjectArchotechMath>Математика архотеків</LL17SubjectArchotechMath>
+  <LL17SubjectPrinciplesMetalworking>Основи металообробки</LL17SubjectPrinciplesMetalworking>
+  <LL17SubjectMetalWorking>Металообробка</LL17SubjectMetalWorking>
+  <LL17SubjectWelding>Зварювання</LL17SubjectWelding>
+  <LL17SubjectExoticsWelding>Зварювання екзотичних матеріалів</LL17SubjectExoticsWelding>
+  <LL17SubjectBlacksmithing>Ковальство</LL17SubjectBlacksmithing>
+  <LL17SubjectExoticsSmithing>Кування екзотичних матеріалів</LL17SubjectExoticsSmithing>
+  <LL17SubjectPrimitiveGunsmithing>Примітивне зброярство</LL17SubjectPrimitiveGunsmithing>
+  <LL17SubjectBladesmithing>Кування клинків</LL17SubjectBladesmithing>
+  <LL17SubjectArmorsmithing>Виготовлення обладунків</LL17SubjectArmorsmithing>
+  <LL17SubjectGunsmithing>Зброярство</LL17SubjectGunsmithing>
+  <LL17SubjectFoundationPhysics>Основи фізики</LL17SubjectFoundationPhysics>
+  <LL17SubjectMaterialsPhysics>Фізика матеріалів</LL17SubjectMaterialsPhysics>
+  <LL17SubjectPhysicsMechanics>Механіка</LL17SubjectPhysicsMechanics>
+  <LL17SubjectSimplePhotonics>Основи фотоніки</LL17SubjectSimplePhotonics>
+  <LL17SubjectAdvancedPhotonics>Поглиблена фотоніка</LL17SubjectAdvancedPhotonics>
+  <LL17SubjectNuclearPhysics>Ядерна фізика</LL17SubjectNuclearPhysics>
+  <LL17SubjectFluiddynamics>Гідродинаміка</LL17SubjectFluiddynamics>
+  <LL17SubjectThermodynamics>Термодинаміка</LL17SubjectThermodynamics>
+  <LL17SubjectElectrodynamics>Електродинаміка</LL17SubjectElectrodynamics>
+  <LL17SubjectVehicleOperation>Керування транспортом</LL17SubjectVehicleOperation>
+  <LL17SubjectArtificialIntelligence>Штучний інтелект</LL17SubjectArtificialIntelligence>
+  <LL17SubjectAdaptiveIntelligence>Адаптивний інтелект</LL17SubjectAdaptiveIntelligence>
+  <LL17SubjectThreadcraft>Робота з нитками</LL17SubjectThreadcraft>
+  <LL17SubjectPolymerTailoring>Пошиття з полімерів</LL17SubjectPolymerTailoring>
+  <LL17SubjectCobbling>Шевство</LL17SubjectCobbling>
+  <LL17SubjectLeatherTanning>Дублення шкіри</LL17SubjectLeatherTanning>
+  <LL17SubjectLeatherworking>Обробка шкіри</LL17SubjectLeatherworking>
+  <LL17VolumeMathematics>Математика</LL17VolumeMathematics>
+  <LL17VolumeGeneralScience>Природничі науки</LL17VolumeGeneralScience>
+  <LL17VolumeComputerScience>Інформатика</LL17VolumeComputerScience>
+  <LL17VolumeAstronomy>Астрономія</LL17VolumeAstronomy>
+  <LL17VolumePiloting>Пілотування</LL17VolumePiloting>
+  <LL17VolumeBiology>Біологія</LL17VolumeBiology>
+  <LL17VolumeAgriculture>Сільське господарство</LL17VolumeAgriculture>
+  <LL17VolumeMedicine>Основи медицини</LL17VolumeMedicine>
+  <LL17VolumeSurgery>Хірургія</LL17VolumeSurgery>
+  <LL17VolumeChemistry>Хімія</LL17VolumeChemistry>
+  <LL17VolumeAdvancedChemistry>Поглиблена хімія</LL17VolumeAdvancedChemistry>
+  <LL17VolumeGeology>Геологія</LL17VolumeGeology>
+  <LL17VolumePhysics>Фізика</LL17VolumePhysics>
+  <LL17VolumeExoticPhysics>Екзотична фізика</LL17VolumeExoticPhysics>
+  <LL17VolumeFabrication>Виробництво</LL17VolumeFabrication>
+  <LL17VolumeTailoring>Кравецтво</LL17VolumeTailoring>
+  <LL17VolumeMetalworking>Металообробка</LL17VolumeMetalworking>
+  <LL17VolumeConstruction>Будівництво й механіка</LL17VolumeConstruction>
+  <LL17VolumeElectricalEngineering>Електротехніка</LL17VolumeElectricalEngineering>
+  <LL17VolumeRobotics>Робототехніка</LL17VolumeRobotics>
+  <LL17VolumeBionics>Біоніка</LL17VolumeBionics>
+  <LL17VolumeAdvancedAssembly>Складне складання</LL17VolumeAdvancedAssembly>
+  <LL17VolumeExoticEngineering>Екзотична інженерія</LL17VolumeExoticEngineering>
+  <LL17VolumeCooking>Кулінарія</LL17VolumeCooking>
+  <LL17VolumeSkilledCooking>Кулінарна майстерність</LL17VolumeSkilledCooking>
+  <LL17VolumeBeginnerMath>Основи математики</LL17VolumeBeginnerMath>
+  <LL17VolumeDiscreteMath>Дискретна математика</LL17VolumeDiscreteMath>
+  <LL17VolumeBasicPhysics>Основи фізики</LL17VolumeBasicPhysics>
+  <LL17VolumeMechanics>Механіка</LL17VolumeMechanics>
+  <LL17VolumePhotonics>Фотоніка</LL17VolumePhotonics>
+  <LL17VolumeAdvancedPhysics>Ядерна фізика</LL17VolumeAdvancedPhysics>
+  <LL17VolumeMolecularBiology>Мікробіологія</LL17VolumeMolecularBiology>
+  <LL17VolumeNanotechnology>Наномеханіка</LL17VolumeNanotechnology>
+  <LL17VolumeHydrogeology>Гідрогеологія</LL17VolumeHydrogeology>
+  <LL17VolumeBasicMechanicAssembly>Ремонт автомобілів</LL17VolumeBasicMechanicAssembly>
+  <LL17VolumePowerArmor>Проєктування силової броні</LL17VolumePowerArmor>
+  <LL17VolumeBionicsAssembly>Біоніка</LL17VolumeBionicsAssembly>
+  <LL17VolumeSmithing>Ковальство</LL17VolumeSmithing>
+  <LL17VolumeGunsmithing>Зброярство</LL17VolumeGunsmithing>
+  <LL17VolumeWoodworking>Теслярство</LL17VolumeWoodworking>
+  <LL17VolumeStoneworking>Кам’яне мурування</LL17VolumeStoneworking>
+  <LL17VolumeSculpting>Скульптура</LL17VolumeSculpting>
+</LanguageData>

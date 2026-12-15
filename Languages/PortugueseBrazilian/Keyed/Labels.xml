@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLLearningTabLessons>Planos de aula</LLLearningTabLessons>
+  <LLLearningTabPioneering>Autoaprendizado</LLLearningTabPioneering>
+  <LLLearningTabMentoring>Mentoria</LLLearningTabMentoring>
+  <RequiredSoftLabel>Requisitos opcionais</RequiredSoftLabel>
+  <RequiredSoftDesc>Mesmo sem o conhecimento necessário, o colono pode trabalhar nesta construção ou executar esta tarefa, mas a velocidade de trabalho ou a qualidade do resultado podem diminuir.</RequiredSoftDesc>
+  <UnqualifiedWorkspeedPenaltyLabel>Multiplicador de velocidade sem qualificação</UnqualifiedWorkspeedPenaltyLabel>
+  <UnqualifiedWorkspeedPenaltyDesc>Se faltar pelo menos uma competência ao colono, a velocidade de trabalho é multiplicada por este valor.</UnqualifiedWorkspeedPenaltyDesc>
+  <UnqualifiedQualityCapLabel>Limite de qualidade sem qualificação</UnqualifiedQualityCapLabel>
+  <UnqualifiedQualityCapDesc>Se faltar pelo menos uma competência ao colono, a qualidade do item pronto ou da construção não ultrapassará este nível.</UnqualifiedQualityCapDesc>
+  <RewardedProficienciesLabel>Competências desenvolvidas</RewardedProficienciesLabel>
+  <RewardedProficienciesDesc>Essas competências são desenvolvidas ao construir ou executar a tarefa.</RewardedProficienciesDesc>
+  <DeconstructProficienciesAwardedLabel>Experiência ao desconstruir</DeconstructProficienciesAwardedLabel>
+  <DeconstructProficienciesAwardedDesc>Essas competências são desenvolvidas ao desconstruir a estrutura.</DeconstructProficienciesAwardedDesc>
+  <RequiredProficienciesLabel>Competências necessárias</RequiredProficienciesLabel>
+  <RequiredProficienciesDesc>Conhecimentos sem os quais não é possível executar esta tarefa.</RequiredProficienciesDesc>
+  <LetterGainedProficiencyLabel>Dominado — {0}</LetterGainedProficiencyLabel>
+  <LetterGainedProficiency>{PAWN_labelShort} agora domina a competência "{1}".</LetterGainedProficiency>
+  <EarnedByCrafting>Experiência por fabricação:</EarnedByCrafting>
+  <EarnedByDeconstructing>Experiência por desconstrução:</EarnedByDeconstructing>
+  <EarnedByBuilding>Experiência por construção:</EarnedByBuilding>
+  <RequiredToCraft>Necessário para fabricar:</RequiredToCraft>
+  <RequiredToBuild>Necessário para construir:</RequiredToBuild>
+  <RequiredToResearch>Necessário para pesquisar:</RequiredToResearch>
+  <EarnedByTeachingLabel>Pode ser ensinada.</EarnedByTeachingLabel>
+  <EarnedByTeachingDesc>Quem já dominou esta competência pode ensiná-la a outros.</EarnedByTeachingDesc>
+  <AllowUntrainedTendingLabel>Tratar todos</AllowUntrainedTendingLabel>
+  <AllowUntrainedTendingDesc>O colono realizará tratamentos mesmo sem a qualificação necessária. Isso pode prejudicar o paciente.</AllowUntrainedTendingDesc>
+  <NoTeacher>Sem professor.</NoTeacher>
+  <TeacherLabel>Professor</TeacherLabel>
+  <StudentLabel>Alunos</StudentLabel>
+  <LessonPlanProficienciesLabel>Matérias da aula</LessonPlanProficienciesLabel>
+  <EffectivenessLabel>Eficiência</EffectivenessLabel>
+  <learnedLabel>Dominado</learnedLabel>
+  <learnableLabel>Pode aprender</learnableLabel>
+  <SchedulerLabel>Horário</SchedulerLabel>
+  <None>Nenhum</None>
+  <PracticalExperience>Experiência prática</PracticalExperience>
+  <TheoreticalExperience>Experiência teórica</TheoreticalExperience>
+  <PracticalLabel>Prática</PracticalLabel>
+  <TheoreticalLabel>Teoria</TheoreticalLabel>
+  <PreferredLabel>Prioritário</PreferredLabel>
+  <FilterLabel>Filtro</FilterLabel>
+  <ActivityConsumesTargets>Os objetos são consumidos!</ActivityConsumesTargets>
+  <WorkstationsLabel>Estações de trabalho</WorkstationsLabel>
+  <StudyTargetsLabel>Objetos de estudo</StudyTargetsLabel>
+  <ProficiencyAlreadyKnown>{PAWN_labelShort} já domina a competência "{1}".</ProficiencyAlreadyKnown>
+  <LackingPrerequisites>{PAWN_labelShort} não tem conhecimentos básicos suficientes para estudar o tema "{1}".</LackingPrerequisites>
+  <PrettyStorageStoredItems>Conteúdo</PrettyStorageStoredItems>
+  <TeacherXpText>Experiência base por hora: {0}\nBônus pelo intelecto do professor: {1} por hora\nExperiência total por hora: {2}</TeacherXpText>
+  <TeachXpTooltip>Quantidade de experiência para cada aluno antes de considerar outros fatores. A experiência é dividida entre todas as matérias da aula.</TeachXpTooltip>
+  <TeacherEffectivenessText>Eficiência geral: {0}</TeacherEffectivenessText>
+  <TeacherEffectivenessTooltip>A eficiência do professor depende da consciência e da capacidade de falar.</TeacherEffectivenessTooltip>
+  <EffectivenessTooltip>Eficiência base: {0}\nMatérias sem penalidade: {1}\nPerda por cada matéria extra: {2}\nAlunos sem penalidade: {3}\nPerda por cada aluno extra: {4}</EffectivenessTooltip>
+  <PioneeringDescribedText>O autoaprendizado permite dominar uma competência sem um professor. É um caminho longo que exige esforço diário.\n\nEscolha um tema e atribua ao colono o trabalho "Pesquisa". Todos os dias, ele realizará por conta própria os exercícios disponíveis. Alguns exigem materiais consumíveis. A maioria dos exercícios não requer recursos ou deixa intactos os itens e estruturas estudados. Para isso, são necessárias estações de trabalho adequadas.\n\nCada exercício concede um pouco de experiência prática ou teórica. O número de repetições por dia é limitado. Para desativar um exercício, desmarque a caixa no canto do cartão.\n\nGeralmente é mais rápido obter uma competência rara com a ajuda de um neurotreinador ou de um professor. Também é possível recrutar um especialista para a colônia. Até mesmo a desconstrução de estruturas e a fabricação de itens costumam render mais experiência prática.</PioneeringDescribedText>
+  <NoScheduleLabel>Sem cronograma</NoScheduleLabel>
+  <ScheduleGizmoDesc>Selecione um cronograma para esta sala.</ScheduleGizmoDesc>
+  <CancelClassGizmo>Cancelar aula</CancelClassGizmo>
+  <CancelClassGizmoDesc>Encerrar a aula antecipadamente.</CancelClassGizmoDesc>
+  <LeaveClassGizmo>Sair da aula</LeaveClassGizmo>
+  <LeaveClassGizmoDesc>Deixar a sala de aula e cuidar de outros afazeres.</LeaveClassGizmoDesc>
+  <SettingsBaseXpPerHour>Experiência base por hora de aula</SettingsBaseXpPerHour>
+  <SettingsBaseXpPerHour_desc>Quantidade de experiência que cada aluno recebe por hora de aula.</SettingsBaseXpPerHour_desc>
+  <PatchedTooltip>Esta definição já possui um patch direto ou herdado.</PatchedTooltip>
+  <UnpatchedTooltip>Esta definição não possui patch.</UnpatchedTooltip>
+  <TextbookItemLabel>Livro didático de {0}</TextbookItemLabel>
+  <TextbookItemDescription>Este livro didático contém tudo o que é necessário para dominar os fundamentos da disciplina. Explicações detalhadas, exercícios para estudo individual e respostas ajudam a compreender o tema.\n\nColoque o livro didático em uma prateleira na sala de aula. Os próprios alunos pegarão os materiais adequados para aumentar a eficiência das aulas.</TextbookItemDescription>
+  <ProficiencyNeurotrainerLabel>neurotreinador "{0}"</ProficiencyNeurotrainerLabel>
+  <ProficiencyNeurotrainerUseLabel>Usar neurotreinador "{0}"</ProficiencyNeurotrainerUseLabel>
+  <ProficiencyNeurotrainerDescription>Uma dose única de mecanitas que transmite conhecimento sobre uma disciplina específica.\n\nOs mecanitas são administrados pela órbita ocular. Ao chegarem ao cérebro, reorganizam suas regiões, transformando-se em tecido nervoso conforme necessário.</ProficiencyNeurotrainerDescription>
+  <ProficiencyNeurotrainerUsed>{USER_labelShort} domina o tema "{2}" com o neurotreinador "{1}".</ProficiencyNeurotrainerUsed>
+  <LL17SkillBasedKnowledge>Conceder conhecimentos com base nas habilidades</LL17SkillBasedKnowledge>
+  <LL17PresetOriginal>Somente Life Lessons. Se faltar um modelo, os dois históricos serão ignorados.</LL17PresetOriginal>
+  <LL17PresetExtended>Life Lessons e históricos do HSK sem bônus de habilidades</LL17PresetExtended>
+  <LL17PresetCustom>Personalizar fontes e regras de habilidades</LL17PresetCustom>
+  <LL17Templates>Usar modelos do Life Lessons</LL17Templates>
+  <LL17Scenarios>Usar regras de históricos do HSK</LL17Scenarios>
+  <LL17Founders>Atribuir conhecimentos aos fundadores conforme o cenário</LL17Founders>
+  <LL17ShareResearch>Dar a todos os fundadores os conhecimentos necessários para as pesquisas iniciais</LL17ShareResearch>
+  <LL17Specialties>Especialidade racial (+10% no aprendizado relacionado)</LL17Specialties>
+  <LL17Aptitudes>Aptidão positiva (+10% no aprendizado relacionado, sem acumular com a ideologia)</LL17Aptitudes>
+  <LL17Beliefs>Ideologia (+10% no aprendizado relacionado, sem acumular com a aptidão)</LL17Beliefs>
+  <LL17PolicyMissing>Só quando algum histórico não tiver regra ativa</LL17PolicyMissing>
+  <LL17PolicyAdd>Somar experiência uma vez por patamar alcançado</LL17PolicyAdd>
+  <LL17PolicyUnlock>Desbloquear apenas matérias completas, sem experiência parcial</LL17PolicyUnlock>
+  <LL17PolicyReplace>Usar só os mínimos das habilidades e ignorar os dois históricos</LL17PolicyReplace>
+  <LL17SkillBasedKnowledgeDesc>Cada patamar adiciona matérias da habilidade correspondente. Por padrão, a construção básica é liberada no nível 5 e a avançada no 15. Os modos com experiência parcial concedem 50% de construção avançada no nível 10. Habilidades desativadas não contam.</LL17SkillBasedKnowledgeDesc>
+  <LL17Tier0>Primeiro patamar</LL17Tier0>
+  <LL17Tier1>Segundo patamar</LL17Tier1>
+  <LL17Tier2>Terceiro patamar</LL17Tier2>
+  <LL17Tier3>Quarto patamar</LL17Tier3>
+  <LL17Literacy>A alfabetização exige capacidade intelectual ou, a partir da idade indicada, qualquer habilidade de nível suficiente. A paixão reduz o requisito.</LL17Literacy>
+  <LL17Intellect>Intelectual em qualquer idade</LL17Intellect>
+  <LL17Passion>Habilidade com paixão</LL17Passion>
+  <LL17NoPassion>Qualquer habilidade</LL17NoPassion>
+  <LL17Age>Idade mínima para usar outras habilidades</LL17Age>
+  <LL17Keep>O conhecimento e a experiência são mantidos. Reinicie o jogo ou recarregue a partida após as alterações.</LL17Keep>
+  <LL17Reset>Restaurar padrões</LL17Reset>
+</LanguageData>

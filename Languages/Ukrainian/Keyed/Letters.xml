@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LetterLabelTendingFailed>Невдале лікування — {PATIENT_labelShort}</LetterLabelTendingFailed>
+  <MessageTendingFailed>{TENDER_labelShort} береться за лікування без належної підготовки. Зрештою {TENDER_pronoun} приносить більше шкоди, ніж користі. Пацієнт — {PATIENT_labelShort}. Бракує компетенцій: {2}.</MessageTendingFailed>
+  <UnqualifiedResearch>Немає відповідного дослідника</UnqualifiedResearch>
+  <UnqualifiedResearchDesc>Серед призначених дослідників ніхто не володіє всіма знаннями для обраного проєкту.</UnqualifiedResearchDesc>
+  <UnqualifiedBuild>Немає відповідного будівельника</UnqualifiedBuild>
+  <UnqualifiedBuildDesc>Ніхто в колонії не володіє знаннями, необхідними для будівництва за цими кресленнями.</UnqualifiedBuildDesc>
+  <UnqualifiedDoctors>Немає кваліфікованих лікарів</UnqualifiedDoctors>
+  <UnqualifiedDoctorsDesc>Поселенцям, гостям або в'язням потрібне лікування, але в колонії немає лікаря з необхідними знаннями.\n\nУ вкладці здоров'я поселенця можна ввімкнути «Лікувати всіх». Тоді він візьметься за лікування навіть без підготовки.\n\nЦе може серйозно погіршити стан пацієнта.</UnqualifiedDoctorsDesc>
+</LanguageData>

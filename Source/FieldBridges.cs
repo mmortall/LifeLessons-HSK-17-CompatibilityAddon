@@ -22,7 +22,7 @@ internal static class FieldBridges
             string name = ApiBridges.Metadata.GetString(reference.Name);
             if (owner.FullName == "ResearchTreeSK.Node" && name == "Rect") return AccessTools.Field(typeof(FieldBridges), nameof(NodeRectangle));
             var field = AccessTools.Field(owner, name);
-            if (field is not null && ((owner == typeof(DefGenerator) && name == "StandardItemPathCost") || (owner == typeof(BackstoryDef) && name == "skillGains"))) return field;
+            if (field is not null && ((owner == typeof(DefGenerator) && name == "StandardItemPathCost"))) return field;
             throw;
         }
     }
@@ -42,7 +42,7 @@ internal static class FieldBridges
         { var address = instruction.opcode == OpCodes.Ldflda; instruction.opcode = OpCodes.Call; instruction.operand = AccessTools.Method(typeof(FieldBridges), address ? nameof(RectangleReference) : nameof(Rectangle)); }
     }
     private static ResearchProjectDef CurrentResearch(ResearchManager manager) => manager.GetProject();
-    private static Dictionary<SkillDef, int> SkillGains(BackstoryDef story) => (story.skillGains ?? []).GroupBy(g => g.skill).ToDictionary(g => g.Key, g => g.Sum(v => v.amount));
+    private static List<SkillGain> SkillGains(BackstoryDef story) => story.skillGains ?? [];
     private static ref Rect RectangleReference(object node) => ref NodeRectangle;
     private static Rect Rectangle(object node) => NodeRectangle;
 }

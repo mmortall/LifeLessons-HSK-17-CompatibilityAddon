@@ -1,6 +1,40 @@
 # Knowledge settings
 
-The tested profile supplies 1,482 backstories. Of these, 1,331 have Life Lessons templates and 1,313 of those also list positive skill gains. Skill levels already reflect background bonuses. Adding a partial subject reward on top of existing progress can therefore reward the same experience twice. The default grants only fully qualified subjects from skills. It still uses the final skill level, without subtracting background gains.
+The extended Duncanois test profile has 561 backgrounds without an explicit Life Lessons assignment. The addon uses an individual rule for each. Existing assignments take precedence. Skill levels already reflect background bonuses. Adding a partial subject reward on top of existing progress can therefore reward the same experience twice. The default grants only fully qualified subjects from skills. It still uses the final skill level, without subtracting background gains.
+
+## Founder rules
+
+In Custom mode, starting knowledge applies once, at new game creation. Only the chosen founding party counts. A role goes to one eligible specialist, ranked by relevant skill with ties decided by unassigned status, passion and finally roster order. Different roles may go to the same person. Babies, mutants, discarded candidates and later recruits receive no start award. Life Lessons supplies prerequisites. Disabling a source preserves earned knowledge.
+
+| Scenario | Direct award in the expanded tree | Reason |
+| --- | --- | --- |
+| The Mechanist | Robotics, Programming, AdvancedConstruction, Engineering | Robotics II, droid fabricator and hibernation pad |
+| Android Runner | Robotics, Programming, AdvancedScience, AdvancedMathematics | Starting Droids_E2 project. Rebuilding the supplied android printer still requires Droids_E1 and specialist study. |
+| The Mechanitor | Programming, Electronics, Biology, AdvancedConstruction | Basic mechtech, gestator and subcore encoder |
+| Archotech Cultist | ReadingWriting, BasicMathematics | Deciphering clues and coordinates. The patron supplies an artifact. |
+| The Gravship | Piloting for the navigator, Mechanics for the technician | Operating and maintaining an existing ship |
+| The Anomaly | BasicScience, Computers for one researcher | Research expedition |
+| Sanguophage | AdvancedConstruction for the builder | Deathrest casket |
+| Deserters Conquest | FirstAid, AdvancedFirstAid for the designated medic | Explicit medic role |
+| Legation | Speaking and ReadingWriting for the envoy, Mechanics and Electronics for the technician | Diplomacy and the explicitly described technical secret |
+| NovaScenario | Construction | Build a habitat |
+| LostTribe, MoonFall | BasicFabrication for a crafter, PlantCare for a grower | Tribal subsistence |
+| TheRichExplorer | Computers, BasicMathematics | Glitterworld simulator experience |
+| Crashlanded_Nuclear_Fallout | AdvancedFabrication for a crafter | Starting stone processing project |
+| Crashlanded, Tutorial, Expedition | None | Travel and survival alone imply no profession |
+| NakedBrutality, BloodthirstyTribe | None | Unknown expertise or escape without a designated profession |
+| TwoTails, ChJAndroidResistance, HMC_LostHomunculus, RevengeAsari | None | Species and circumstances alone imply no individual trade |
+| BadTrip | None | Possession of numerous projects gives no evidence that the survivors were professional researchers |
+
+The optional research setting grants the Life Lessons prerequisites of explicit scenario research projects to every eligible founder. It is off by default. It does not recursively award every building, recipe or later colony discovery. Imported or unsupported scenarios receive no named award. Missing optional subjects are skipped. The Workshop tree has different subjects and only approximate equivalents. Both first aid levels use Anatomy there. They do not imply drug manufacturing.
+
+### Learning modifiers
+
+An eligible racial specialty, positive skill aptitude or matching ideology adds 10% to the Life Lessons learning multiplier. Multiple matches still give 10%. The three sources have separate toggles. Existing native job XP factors remain in effect. The modifier is calculated at learning time and does not unlock knowledge or grant XP on conversion. The original, extended backstory and skills-only presets exclude these additions.
+
+- Racial specialties compare a race's explicit yield, quality or work-speed stat with the neutral value, for example Dova plant harvest yield. Global learning speed is already handled by Life Lessons for work rewards.
+- Aptitudes use the effective RimWorld skill aptitude, including applicable genetic modifiers. An aptitude bonus is independent of the current level.
+- Transhumanism supports electronics, robotics and bionics, nature primacy supports plant and ecology topics, ranching supports ecology and human primacy supports artisan work.
 
 ## Sources
 
@@ -57,3 +91,21 @@ The addon restores knowledge within the installed content tree. Switching a save
 ## Earlier validation (alpha.2)
 
 See [recorded runtime evidence](https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon/blob/main/docs/evidence/knowledge-2026-12-14.json). New-colony testing exercises real game pawn generation, unsupported backgrounds, early component access, construction boundaries, literacy boundaries, skill learning, unchanged random choices, empty random options and save/reload. The existing private-content save was tested separately; it is not evidence that the save can be switched to unchanged upstream content.
+
+
+## Book regression cases
+
+Run in a new disposable profile with `-quicktest -savedatafolder=<absolute-path> -llhskqa -llbooks -llstart=Mechanitor`. Inspect the runtime and book JSON before and after reload, the acceptance marker and the game log. Repeat with each external tree installed separately.
+
+1. Compare actual textbook classes against distinct IDs, labels, positive prices and effective learning modifiers.
+2. Check every eligible self-study subject against the resolved ingredient filters. Literacy itself must remain learnable without reading a book.
+3. Exercise matching tag generators 384 times each, record sampled sellers, and compare the same seeded run after reload.
+4. Enumerate debug candidates for loot, ruins, ancient sites, caches, treasures, quests and rewards. Custom generators can bypass this enumeration.
+5. Put a real book on the map. Invoke the classroom selector with a controlled lesson. Test literacy, correct subject, forbidden status, mismatched subject and cancellation.
+6. Refresh one textbook bonus 365 times, check one entry remains, save it and expire it after reload.
+7. Inject broken modifier and activity references, preserve unrelated valid entries and restore active study progress.
+8. Check learning limits, reset, persistence, no duplicate skill credit, and starter mechs without a knowledge component.
+9. Compare settings and title translations across both trees. Inspect language errors separately from HSK baseline.
+10. Validate XML structure, placeholders, distribution allowlist and negative archive tests. Production builds must contain only the addon assembly.
+
+This tests generated stock, not an actual purchase. The classroom probe uses a controlled lesson, not a complete scheduled school day. Repeated registration simulates repeated readings without advancing a colony by a year.

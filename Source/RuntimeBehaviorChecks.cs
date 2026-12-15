@@ -26,12 +26,19 @@ internal static class RuntimeBehaviorChecks
             Require(method.Invoke(null,args)!.ToString() == "AtleastOne","research qualification overload " + args.Length);
         }
         var component = pawn.AllComps.Single(c=>c.GetType() == Type("ProficiencyComp"));
-        var pioneer = Activator.CreateInstance(Type("PioneeringComp"),pawn)!;
-        StateGuards.Write(component,"pioneering",pioneer);
+        var pioneer = AccessTools.Property(component.GetType(),"Pioneering").GetValue(component)!;
         var subject = definitions.First(d=>StateGuards.Read(d,"canBePioneered") is true);
         Call(pioneer,"SetPioneeringProficiency",subject);
         var lists = new[]{"theoreticalLearningActivities","practicalLearningActivities","preferredLearningActivities"};
         var activity = lists.SelectMany(n=>(StateGuards.Read(pioneer,n) as IEnumerable)?.Cast<object>() ?? []).First(a=>(int)StateGuards.Read(StateGuards.Read(a,"def"),"dailyRepetitionsUntilExhausted")! > 0);
+        var populated=lists.Select(n=>StateGuards.Read(pioneer,n)).OfType<IList>().First(l=>l.Count>0);
+        int originalCount=populated.Count;
+        var orphan=Activator.CreateInstance(Type("LearningActivity"))!;
+        populated.Add(orphan);
+        populated.Add(null);
+        StateGuards.Write(pioneer,"currentActivity",orphan);
+        StateGuards.RepairActivities(pioneer);
+        Require(populated.Count==originalCount && StateGuards.Read(pioneer,"currentActivity")==null,"orphaned subject and activity references removed");
         int limit = (int)StateGuards.Read(StateGuards.Read(activity,"def"),"dailyRepetitionsUntilExhausted")!;
         for(int i=0;i<limit;i++) Call(pioneer,"TryExhaustActivity",activity);
         Require((int)Call(pioneer,"ActivityRepetitionsToday",activity)! == limit,"daily activity completion count");
@@ -45,6 +52,7 @@ internal static class RuntimeBehaviorChecks
         activity = lists.SelectMany(n=>(StateGuards.Read(pioneer,n) as IEnumerable)?.Cast<object>() ?? []).First();
         StateGuards.Write(activity,"completedTicks",123);
         StateGuards.Write(pioneer,"currentActivity",activity);
+        CheckReading(component,false);
         var marker = new[]{(string)AccessTools.Property(activity.GetType(),"Id").GetValue(activity)!,pawn.ThingID};
         File.WriteAllLines(Path.Combine(GenFilePaths.SaveDataFolderPath,"llhsk-study-marker.txt"),marker);
         Log.Message("[LL-HSK-QA] Prepared real pawn activity reference and progress for save/reload.");
@@ -54,8 +62,38 @@ internal static class RuntimeBehaviorChecks
         var marker = File.ReadAllLines(Path.Combine(GenFilePaths.SaveDataFolderPath,"llhsk-study-marker.txt"));
         var pawn = PawnsFinder.AllMaps_FreeColonistsSpawned.Single(p=>p.ThingID == marker[1]);
         var component = pawn.AllComps.Single(c=>c.GetType() == Type("ProficiencyComp"));
-        var activity = StateGuards.Read(StateGuards.Read(component,"pioneering"),"currentActivity");
+        CheckReading(component,true);
+        var activity = StateGuards.Read(AccessTools.Property(component.GetType(),"Pioneering").GetValue(component),"currentActivity");
         Require(activity is not null && (string)AccessTools.Property(activity.GetType(),"Id").GetValue(activity)! == marker[0],"current study activity restored after reload");
         Require((int)StateGuards.Read(activity,"completedTicks")! == 123,"study progress restored after reload");
+    }
+
+    private static void CheckReading(object component,bool reload)
+    {
+        var book=ThingDef.Named("LLTextbook_Hydrogeology");
+        var props=book.comps.Single(c=>c.GetType().Name=="CompProperties_ProficiencyLearningModifier");
+        var model=((IEnumerable)StateGuards.Read(props,"modifiers")!).Cast<object>()
+            .First(x=>(StateGuards.Read(x,"proficiency") as Def)?.defName=="Hydrogeology");
+        var subject=(Def)StateGuards.Read(model,"proficiency")!;
+        var source=book.defName;
+        var list=(IList)StateGuards.Read(component,"learningMods")!;
+        bool Matches(object item) => ReferenceEquals(StateGuards.Read(item,"proficiency"),subject) && (string?)StateGuards.Read(item,"sourceId")==source;
+        float Factor() => (float)Call(component,"GetLearningMod",subject)!;
+        if(!reload)
+        {
+            float baseline=Factor();
+            for(int i=0;i<365;i++) Call(component,"RegisterLearningMod",subject,source,60000,1.75f,1f,1f);
+            Require(list.Cast<object>().Count(Matches)==1 && Math.Abs(Factor()-baseline*1.75f)<.001f,"365 readings refresh one textbook bonus");
+            list.Add(Activator.CreateInstance(Type("LearningModifier")));
+            list.Add(null);
+            Require(KnowledgeCompatibility.RepairStudyState(component)==2 && list.Cast<object>().Count(Matches)==1,"stale learning modifiers removed without losing a valid one");
+            return;
+        }
+        var active=list.Cast<object>().Single(Matches);
+        float boosted=Factor();
+        Require(boosted>=1.75f,"book bonus survives reload");
+        StateGuards.Write(active,"tickAdded",Find.TickManager.TicksGame-60000);
+        Call(component,"UpdateLearningMods");
+        Require(Math.Abs(boosted-1.75f*Factor())<.001f,"expired textbook bonus invalidates cache");
     }
 }

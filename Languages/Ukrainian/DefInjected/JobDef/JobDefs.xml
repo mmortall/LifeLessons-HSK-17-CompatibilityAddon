@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachClass.reportString>веде урок.</TeachClass.reportString>
+  <AttendClass.reportString>навчається на занятті.</AttendClass.reportString>
+  <LLBrainStorming.reportString>обмірковує тему «{proficiency}» (TargetA).</LLBrainStorming.reportString>
+  <LLReadBookAt.reportString>читає підручник «{proficiency}» (TargetA).</LLReadBookAt.reportString>
+  <LLLanguageStudy.reportString>вивчає мову (TargetA).</LLLanguageStudy.reportString>
+  <LLDocumenting.reportString>записує результати за темою «{proficiencyAdjective}» (TargetA).</LLDocumenting.reportString>
+  <LLDrafting.reportString>готує креслення за темою «{proficiencyAdjective}» (TargetA).</LLDrafting.reportString>
+  <LLAnalyzeConstellation.reportString>спостерігає за зорями та сузір'ями (TargetA).</LLAnalyzeConstellation.reportString>
+  <LLMathDocumenting.reportString>вправляється в лічбі та вимірюваннях (TargetA).</LLMathDocumenting.reportString>
+  <LLRigorization.reportString>уточнює теореми за темою «{proficiencyAdjective}» (TargetA).</LLRigorization.reportString>
+  <LLExperimenting.reportString>перевіряє теорії за темою «{proficiencyAdjective}» (TargetA).</LLExperimenting.reportString>
+  <LLChemicalExperimenting.reportString>проводить хімічні досліди (TargetA).</LLChemicalExperimenting.reportString>
+  <LLTinkering.reportString>вивчає компоненти за темою «{proficiencyAdjective}» (TargetA).</LLTinkering.reportString>
+  <LLAnalyzeBuilding.reportString>вивчає об'єкт TargetA за темою «{proficiencyAdjective}».</LLAnalyzeBuilding.reportString>
+  <LLAnalyzeGadget.reportString>вивчає предмет за темою «{proficiencyAdjective}».</LLAnalyzeGadget.reportString>
+  <LLReverseEngineer.reportString>розбирає предмет за темою «{proficiencyAdjective}».</LLReverseEngineer.reportString>
+  <LLCritterAutopsy.reportString>проводить розтин (TargetB, TargetA).</LLCritterAutopsy.reportString>
+  <LLHumanoidAutopsy.reportString>проводить розтин (TargetB, TargetA).</LLHumanoidAutopsy.reportString>
+  <LLAnalyzePlant.reportString>досліджує органічну речовину (TargetB, TargetA).</LLAnalyzePlant.reportString>
+  <LLAnalyzeGeothermalVent.reportString>вивчає геотермальні властивості об'єкта TargetA.</LLAnalyzeGeothermalVent.reportString>
+</LanguageData>

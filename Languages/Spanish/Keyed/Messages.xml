@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MissingProficiency>Faltan competencias: {0} </MissingProficiency>
+  <MissingProficiencyVerbose>Faltan competencias para el trabajo «{0}»: {1} </MissingProficiencyVerbose>
+  <RequiredProficiencies>Competencias necesarias: {0} </RequiredProficiencies>
+  <RewardedProficiencies>Competencias que se desarrollan: {0} </RewardedProficiencies>
+  <NoColonistWithRequirements>La orden «{0}» requiere las siguientes competencias: {1}. Nadie en la colonia las posee todas. La orden quedará sin completar.</NoColonistWithRequirements>
+  <UnassignedColonistWithRequirements>La orden «{0}» requiere las siguientes competencias: {1}. Hay un especialista adecuado, pero no tiene asignado este trabajo.</UnassignedColonistWithRequirements>
+  <NoColonistWithRequirementsResearch>La investigación requiere las siguientes competencias: {0}. Nadie en la colonia posee el conjunto completo de conocimientos para este proyecto.</NoColonistWithRequirementsResearch>
+  <UnassignedColonistWithRequirementsResearch>La investigación requiere las siguientes competencias: {0}. Hay un especialista en la colonia, pero no tiene asignada la investigación.\nAsígnalo como investigador. Dirigirá el proyecto y los demás podrán ayudarlo.</UnassignedColonistWithRequirementsResearch>
+  <NoColonistWithRequirementsResearchTask>La tarea requiere las siguientes competencias: {0}. Nadie en la colonia las posee todas. La tarea quedará sin completar.</NoColonistWithRequirementsResearchTask>
+  <UnassignedColonistWithRequirementsResearchTask>La tarea requiere las siguientes competencias: {0}. Hay un especialista adecuado, pero no tiene asignada la investigación.</UnassignedColonistWithRequirementsResearchTask>
+  <SelectLessonPlanError>Primero crea o selecciona un plan de clase.</SelectLessonPlanError>
+  <UnqualifiedTeacher>{0} aún no puede enseñar la materia «{1}». Primero debe dominarla.</UnqualifiedTeacher>
+  <TeacherMissingAlert>{0} no puede impartir la clase del plan «{1}». Clase cancelada.</TeacherMissingAlert>
+  <StudentsMissingAlert>Ningún alumno asistió a la clase del plan «{0}». Clase cancelada.</StudentsMissingAlert>
+  <NoTeacherAlert>No se ha asignado ningún profesor al plan «{0}». Clase cancelada.</NoTeacherAlert>
+  <NoStudentsAlert>No se han asignado alumnos al plan «{0}». Clase cancelada.</NoStudentsAlert>
+  <NoLessonsAssignedAlert>El plan «{0}» no tiene materias.</NoLessonsAssignedAlert>
+  <LessonPlanMasteredAlert>{0} ya conoce todo el material del curso «{1}». Las siguientes clases de este plan no otorgarán experiencia.</LessonPlanMasteredAlert>
+  <SeatlessStudentAlert>{0} falta a clase: no hay sitio libre.</SeatlessStudentAlert>
+  <UnvailableGeneric>{0} no puede asistir a la clase.</UnvailableGeneric>
+  <UnavailableCriticalJob>{0} falta a clase por un trabajo urgente: tratamiento o extinción de incendios.</UnavailableCriticalJob>
+  <UnavailableCannotReach>{0} falta a clase: no hay camino al aula.</UnavailableCannotReach>
+  <UnavailableSick>{0} falta a clase porque necesita descansar.</UnavailableSick>
+  <StudentLacksPrereqs>{0} aún no puede estudiar una o varias materias de este plan. Le faltan conocimientos básicos.</StudentLacksPrereqs>
+  <MissingQualifiedPilot>No hay pilotos con la competencia «Pilotaje».</MissingQualifiedPilot>
+</LanguageData>

@@ -14,7 +14,7 @@ internal static class ResearchGuards
     internal static void Install(Harmony harmony)
     {
         var util = ApiBridges.Dependency.Assembly.GetType("LifeLessons.Util")!;
-        qualified = util.GetMethods(AccessTools.all).Single(m=>m.Name == "IsQualified" && m.GetParameters().Length == 2 && m.GetParameters()[1].ParameterType.IsGenericType);
+        qualified = util.GetMethods(AccessTools.all).Single(m=>m.Name == "Qualification" && m.GetParameters().Length == 6);
         var methods = util.GetMethods(AccessTools.all).Where(m=>m.Name == "AnyColonistWithProficiencies").ToArray();
         resultType = methods[0].ReturnType;
         if(!resultType.IsEnum || Enum.GetUnderlyingType(resultType) != typeof(int)) throw new InvalidOperationException("Unsupported qualification result type");
@@ -29,7 +29,8 @@ internal static class ResearchGuards
         bool available = false;
         foreach(var pawn in maps.SelectMany(m=>m.mapPawns.FreeColonists))
         {
-            if (!(bool)qualified.Invoke(null,[pawn,requirements])!) continue;
+            var result=qualified.Invoke(null,[pawn,requirements,true,false,work,null])!;
+            if (!(bool)AccessTools.Method(result.GetType(),"Allowed").Invoke(result,[true])!) continue;
             if(work is null) return Result("AtleastOne");
             available = true;
             if(pawn.workSettings?.WorkIsActive(work) == true) return Result("Assigned");

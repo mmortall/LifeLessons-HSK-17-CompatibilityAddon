@@ -5,10 +5,10 @@
   <packageId>mmortall.lifelessons.hsk17</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <url>https://github.com/mmortall/LifeLessons-HSK-17-CompatibilityAddon</url>
-  <description>Separate compatibility patches for Life Lessons 1.2.6 on HSK 1.7. Choose original, extended or custom background rules in Mod settings. Default skill unlocks give no partial XP. Requires a separately installed original mod. Does not include Life Lessons code, binaries or assets.</description>
+  <description>Separate compatibility patches for Life Lessons 2.1.2.0 on HSK 1.7. Choose original, extended or custom background rules in Mod settings. Default skill unlocks give no partial XP. Requires a separately installed original mod. Does not include Life Lessons code, binaries or assets.</description>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
-    <li><packageId>ghostdata.lifelessons</packageId><displayName>Life Lessons 1.2.6</displayName><downloadUrl>https://gitlab.com/Ghost.Data/life-lessons/-/releases/v1.2.6</downloadUrl></li>
+    <li><packageId>ghostdata.lifelessons</packageId><displayName>Life Lessons 2.1.2.0</displayName><downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2920678419</downloadUrl></li>
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li><li>skyarkhangel.HSK</li><li>qwerty19106.researchtreesk</li></loadAfter>
   <loadBefore><li>ghostdata.lifelessons</li></loadBefore>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Speaking.label>口语</Speaking.label>
+  <ReadingWriting.label>读写</ReadingWriting.label>
+  <Computers.label>计算机使用</Computers.label>
+  <Piloting.label>驾驶</Piloting.label>
+  <AdvancedPiloting.label>航天驾驶</AdvancedPiloting.label>
+  <Mineralogy.label>矿物学</Mineralogy.label>
+  <Hydrogeology.label>水文地质学</Hydrogeology.label>
+  <Tailoring.label>裁缝</Tailoring.label>
+  <Machining.label>机械加工</Machining.label>
+  <Electronics.label>电子学</Electronics.label>
+  <ExoticPhysics.label>奇异物理学</ExoticPhysics.label>
+  <ParticlePhysics.label>粒子物理学</ParticlePhysics.label>
+  <QuantumPhysics.label>量子物理学</QuantumPhysics.label>
+  <Programming.label>编程</Programming.label>
+  <EVATraining.label>舱外活动</EVATraining.label>
+  <Speaking.description>理解言语并与人交流的能力。缺乏这项能力，殖民者很难与他人沟通。</Speaking.description>
+  <ReadingWriting.description>阅读与记录信息的能力。处理各类文本时必不可少。</ReadingWriting.description>
+  <Computers.description>使用计算机完成日常任务的能力。</Computers.description>
+  <Piloting.description>在大气层内驾驶飞行器。</Piloting.description>
+  <AdvancedPiloting.description>在轨道及失重环境下操控太空飞船。</AdvancedPiloting.description>
+  <Mineralogy.description>研究矿物的成分、晶体结构与物理性质。</Mineralogy.description>
+  <Hydrogeology.description>研究地下水的分布与运动。</Hydrogeology.description>
+  <Tailoring.description>用布料与皮革缝制衣物。</Tailoring.description>
+  <Machining.description>使用工业机床制造精密零件。</Machining.description>
+  <Electronics.description>掌握电学现象、电路与电子元器件的相关知识。</Electronics.description>
+  <ExoticPhysics.description>将复杂的物理学原理应用于非常规技术。</ExoticPhysics.description>
+  <ParticlePhysics.description>研究基本粒子及其相互作用。</ParticlePhysics.description>
+  <QuantumPhysics.description>理解在量子层面起作用的规律。</QuantumPhysics.description>
+  <Programming.description>开发算法与复杂程序。</Programming.description>
+  <EVATraining.description>在外太空与失重环境下作业的能力。</EVATraining.description>
+</LanguageData>

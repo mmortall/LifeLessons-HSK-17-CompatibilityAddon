@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ProficiencyCategory_FundamentalCapability.label>Базові вміння</ProficiencyCategory_FundamentalCapability.label>
+  <ProficiencyCategory_AdvancedCapability.label>Спеціальні вміння</ProficiencyCategory_AdvancedCapability.label>
+  <ProficiencyCategory_Fabrication.label>Основи ремесла</ProficiencyCategory_Fabrication.label>
+  <ProficiencyCategory_Engineering.label>Інженерна справа</ProficiencyCategory_Engineering.label>
+  <ProficiencyCategory_Construction.label>Будівництво</ProficiencyCategory_Construction.label>
+  <ProficiencyCategory_Biology.label>Біологія</ProficiencyCategory_Biology.label>
+  <ProficiencyCategory_FundamentalCapability.description>Повсякденні вміння, наприклад мовлення та ходьба.</ProficiencyCategory_FundamentalCapability.description>
+  <ProficiencyCategory_AdvancedCapability.description>Складні або рідкісні практичні вміння.</ProficiencyCategory_AdvancedCapability.description>
+  <ProficiencyCategory_Fabrication.description>Виготовлення предметів та одягу за допомогою простих інструментів.</ProficiencyCategory_Fabrication.description>
+  <ProficiencyCategory_Engineering.description>Створення складних пристроїв, інструментів і роботів.</ProficiencyCategory_Engineering.description>
+  <ProficiencyCategory_Construction.description>Зведення споруд і створення транспортних засобів.</ProficiencyCategory_Construction.description>
+  <ProficiencyCategory_Biology.description>Науки про живі організми.</ProficiencyCategory_Biology.description>
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLReadTextbookBase.label>Lectura de libro de texto</LLReadTextbookBase.label>
+  <LLBrainstorm.label>Búsqueda de ideas</LLBrainstorm.label>
+  <LLAnalyzeWriting.label>Estudio del lenguaje</LLAnalyzeWriting.label>
+  <LLDocument.label>Toma de notas</LLDocument.label>
+  <LLDraft.label>Preparación de planos</LLDraft.label>
+  <LLCountsAndMeasures.label>Cálculo y mediciones</LLCountsAndMeasures.label>
+  <LLRigorization.label>Refinamiento de la teoría</LLRigorization.label>
+  <LLDissectCritterCorpse.label>Disección animal</LLDissectCritterCorpse.label>
+  <LLDissectHumanCorpse.label>Estudio de la anatomía humana</LLDissectHumanCorpse.label>
+  <LLBionicsExamineCorpse.label>Estudio del sistema nervioso</LLBionicsExamineCorpse.label>
+  <LLAnalyzePlantBiomatter.label>Análisis biológico de materias primas</LLAnalyzePlantBiomatter.label>
+  <LLAnalyzePlantBiomatterChemistry.label>Análisis químico de materias primas</LLAnalyzePlantBiomatterChemistry.label>
+  <LLTinkerWithComponents.label>Experimentos con electrónica</LLTinkerWithComponents.label>
+  <LLTinkerWithAdvancedComponents.label>Estudio de la estructura de ensamblajes</LLTinkerWithAdvancedComponents.label>
+  <LLTinkerWithMechanisms.label>Experimentos con mecanismos</LLTinkerWithMechanisms.label>
+  <LLAnalyzeConstruction.label>Estudio de estructuras</LLAnalyzeConstruction.label>
+  <LLAnalyzeGadget.label>Estudio de objetos</LLAnalyzeGadget.label>
+  <LLReverseEngineerGadget.label>Análisis de objetos</LLReverseEngineerGadget.label>
+  <LLAnalyzeDrugs.label>Análisis de fármacos</LLAnalyzeDrugs.label>
+  <LLTestExperimentationProcess.label>Verificación de metodología experimental</LLTestExperimentationProcess.label>
+  <LLChemistryExperimentation.label>Experimentos químicos</LLChemistryExperimentation.label>
+  <LLAnalyzeConstellations.label>Elaboración de cartas estelares</LLAnalyzeConstellations.label>
+  <LLAnalyzeGeyser.label>Estudio de géiseres</LLAnalyzeGeyser.label>
+  <LLAnalyzeFormation.label>Estudio de rocas y minerales</LLAnalyzeFormation.label>
+  <LLAnalyzeBionics.label>Estudio de prótesis</LLAnalyzeBionics.label>
+  <LLReverseEngineerBionics.label>Desmontaje de prótesis</LLReverseEngineerBionics.label>
+  <LLReadTextbookBase.description>Leer un libro de texto y aprovechar conocimientos comprobados. Esto acelera considerablemente todo tipo de aprendizaje hasta el final del día.</LLReadTextbookBase.description>
+  <LLBrainstorm.description>Reflexionar sobre un problema, encontrar nuevas ideas y profundizar en la comprensión del tema.</LLBrainstorm.description>
+  <LLAnalyzeWriting.description>Estudiar muestras de lenguaje escrito y practicar la escritura.</LLAnalyzeWriting.description>
+  <LLDocument.description>Registrar los resultados de las investigaciones y ordenar las notas y la documentación.</LLDocument.description>
+  <LLDraft.description>Elaborar el plano de un mecanismo, una red eléctrica u otro sistema complejo.</LLDraft.description>
+  <LLCountsAndMeasures.description>Comprender los principios del conteo y la medición, y desarrollar un sistema de notación.</LLCountsAndMeasures.description>
+  <LLRigorization.description>Precisar los enunciados de los teoremas e introducir una notación rigurosa para los conceptos del tema «{proficiencyAdjective}».</LLRigorization.description>
+  <LLDissectCritterCorpse.description>Estudiar la estructura y los procesos vitales de animales e insectos mediante la disección.</LLDissectCritterCorpse.description>
+  <LLDissectHumanCorpse.description>Estudiar la anatomía y los procesos vitales mediante la disección de cuerpos humanos y de otros seres humanoides.</LLDissectHumanCorpse.description>
+  <LLBionicsExamineCorpse.description>Durante la disección, estudiar las posibilidades de conectar partes artificiales del cuerpo al sistema nervioso.</LLBionicsExamineCorpse.description>
+  <LLAnalyzePlantBiomatter.description>Examinar y describir las propiedades biológicas de las materias primas vegetales.</LLAnalyzePlantBiomatter.description>
+  <LLAnalyzePlantBiomatterChemistry.description>Examinar y describir las propiedades químicas de las materias primas vegetales.</LLAnalyzePlantBiomatterChemistry.description>
+  <LLTinkerWithComponents.description>Realizar experimentos con componentes y circuitos electrónicos.</LLTinkerWithComponents.description>
+  <LLTinkerWithAdvancedComponents.description>Estudiar la estructura de ensamblajes y circuitos electrónicos.</LLTinkerWithAdvancedComponents.description>
+  <LLTinkerWithMechanisms.description>Realizar experimentos con piezas y ensamblajes mecánicos.</LLTinkerWithMechanisms.description>
+  <LLAnalyzeConstruction.description>Examinar y describir las propiedades de una estructura sin dañarla.</LLAnalyzeConstruction.description>
+  <LLAnalyzeGadget.description>Estudiar la estructura interna de un objeto y registrar los resultados conservando el propio objeto.</LLAnalyzeGadget.description>
+  <LLReverseEngineerGadget.description>Determinar y describir las propiedades de un objeto sin dañarlo.</LLReverseEngineerGadget.description>
+  <LLAnalyzeDrugs.description>Determinar la composición química de diversos fármacos.</LLAnalyzeDrugs.description>
+  <LLTestExperimentationProcess.description>Verificar el procedimiento propuesto y encontrar errores en la metodología.</LLTestExperimentationProcess.description>
+  <LLChemistryExperimentation.description>Realizar experimentos con diversas sustancias y reacciones químicas.</LLChemistryExperimentation.description>
+  <LLAnalyzeConstellations.description>Observar las constelaciones y los planetas, y registrar su posición.</LLAnalyzeConstellations.description>
+  <LLAnalyzeGeyser.description>Observar un géiser para comprender los procesos geotérmicos subterráneos.</LLAnalyzeGeyser.description>
+  <LLAnalyzeFormation.description>Examinar rocas y afloramientos de minerales para reconstruir la historia de su formación.</LLAnalyzeFormation.description>
+  <LLAnalyzeBionics.description>Estudiar el funcionamiento de una prótesis biónica y su conexión con el sistema nervioso sin dañarla.</LLAnalyzeBionics.description>
+  <LLReverseEngineerBionics.description>Desmontar por completo una prótesis biónica para estudiar su estructura interna y su principio de funcionamiento.</LLReverseEngineerBionics.description>
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ChatWithSpeechlessFailed.label>交谈失败</ChatWithSpeechlessFailed.label>
+  <ChatFromSpeechlessFailed.label>交谈失败</ChatFromSpeechlessFailed.label>
+  <ChatWithSpeechlessSuccess.label>交谈</ChatWithSpeechlessSuccess.label>
+  <ChatFromSpeechlessSuccess.label>交谈</ChatFromSpeechlessSuccess.label>
+  <UnintelligibleChat.label>尝试交谈</UnintelligibleChat.label>
+  <InsultFromSpeechless.label>侮辱</InsultFromSpeechless.label>
+  <ChatWithSpeechlessFailed.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]试图开口说话，但[RECIPIENT_nameDef]一个字也听不懂。</li>
+    <li>r_logentry-&gt;[RECIPIENT_labelShort]含糊不清地嘟囔着什么，[INITIATOR_nameDef]一个字也听不出来。</li>
+  </ChatWithSpeechlessFailed.logRulesInitiator.rulesStrings>
+  <ChatFromSpeechlessFailed.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]试图用手势解释什么，但[RECIPIENT_nameDef]完全没看懂。</li>
+  </ChatFromSpeechlessFailed.logRulesInitiator.rulesStrings>
+  <ChatWithSpeechlessSuccess.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]说了几个词，[RECIPIENT_nameDef]正学着跟读。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]虽然很难听懂彼此的话，但两人都聊得很愉快。</li>
+  </ChatWithSpeechlessSuccess.logRulesInitiator.rulesStrings>
+  <ChatFromSpeechlessSuccess.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]正学着重复[RECIPIENT_nameDef]说出的词语。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]简单交谈了几句，虽然有些笨拙，但气氛很愉快。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]拼命比划着手势解释着什么，[RECIPIENT_nameDef]认真注视着这些手势。</li>
+  </ChatFromSpeechlessSuccess.logRulesInitiator.rulesStrings>
+  <UnintelligibleChat.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]用手势表达意思，[RECIPIENT_nameDef]似乎全都看懂了。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]尽管很难听懂彼此的话，仍努力维持着交谈。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef]夹杂着词语和手势讨论着什么。</li>
+  </UnintelligibleChat.logRulesInitiator.rulesStrings>
+  <InsultFromSpeechless.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]比了个粗俗的手势，[RECIPIENT_nameDef]注意到了。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]含糊不清地大喊了一声，[RECIPIENT_nameDef]显然把这当成了侮辱。</li>
+  </InsultFromSpeechless.logRulesInitiator.rulesStrings>
+</LanguageData>

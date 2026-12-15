@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLResearchRequirements.label>연구 요구 조건</LLResearchRequirements.label>
+  <LLLeadResearcher.label>수석 연구원</LLLeadResearcher.label>
+  <LLMedicalRequirements.label>의사 교육</LLMedicalRequirements.label>
+  <LLRecipeRequirements.label>작업 계획서 요구 조건</LLRecipeRequirements.label>
+  <LLBuildingRequirements.label>건설 요구 조건</LLBuildingRequirements.label>
+  <LLCommsRequirement.label>통신 콘솔 사용</LLCommsRequirement.label>
+  <LLSpeaking.label>말하기 학습</LLSpeaking.label>
+  <LLRareProficiency.label>희귀 지식</LLRareProficiency.label>
+  <LLLessonPlanToolIntro1.label>수업 시간표</LLLessonPlanToolIntro1.label>
+  <LLLessonPlanToolIntro2.label>수업 계획 작성법</LLLessonPlanToolIntro2.label>
+  <LLResearchRequirements.helpText>일부 연구 과제에는 전문 지식이 필요합니다. 예를 들어 지열 발전에는 지질학과 전자공학이 필요할 수 있습니다. 연구 과제를 선택하면 요구 조건을 확인할 수 있습니다. 최소 한 명의 연구원에게 다양한 과학 및 기술 분야를 미리 교육해 두세요.</LLResearchRequirements.helpText>
+  <LLLeadResearcher.helpText>필요한 모든 역량을 갖춘 정착민이 최소 한 명 이상 연구에 배정되어 있고 더 중요한 일을 하고 있지 않다면, 다른 연구원들은 전문 교육 없이도 그 연구원을 도울 수 있습니다.</LLLeadResearcher.helpText>
+  <LLMedicalRequirements.helpText>일부 부상과 질병을 치료하려면 전문 교육이 필요합니다. 다른 방법이 없다면 의사의 건강 탭에서 '모두 치료'를 켜세요. 전문 교육 없이는 환자에게 해를 입힐 수 있으며, 상처 감염 위험도 훨씬 높아집니다.</LLMedicalRequirements.helpText>
+  <LLRecipeRequirements.helpText>제작법을 선택하면 필요한 역량을 확인할 수 있습니다. 일부 작업 계획서는 필요한 지식 없이도 수행할 수 있지만, 작업 속도가 느려지거나 품질이 제한됩니다.</LLRecipeRequirements.helpText>
+  <LLBuildingRequirements.helpText>건물을 선택하면 정보 창에서 요구 조건을 확인할 수 있습니다. 전문 교육 없이도 건설할 수 있는 경우가 있지만, 작업 속도가 느려지거나 품질이 제한됩니다.</LLBuildingRequirements.helpText>
+  <LLCommsRequirement.helpText>통신 콘솔을 사용하려면 말을 할 줄 알고 컴퓨터를 다룰 수 있어야 합니다. 두 역량이 모두 필요합니다.</LLCommsRequirement.helpText>
+  <LLSpeaking.helpText>일부 정착민은 말을 하지 못하지만, 그래도 의사소통을 시도합니다. 시간이 지나면서 주변 사람들과 대화를 나누다 보면 말하기를 익힐 수 있습니다.</LLSpeaking.helpText>
+  <LLRareProficiency.helpText>이 인물에게는 정착지에 유용하고 희귀한 지식이 있습니다. 정착지에 영입할 만한지 고려해 보세요.</LLRareProficiency.helpText>
+  <LLLessonPlanToolIntro1.helpText>먼저 교육 탭에서 시간표를 만드세요. 그런 다음 수업 장소를 선택하고 강조 표시된 시간표 버튼을 클릭하세요.</LLLessonPlanToolIntro1.helpText>
+  <LLLessonPlanToolIntro2.helpText>강조 표시된 버튼을 클릭하면 언제든지 수업 계획 사용법에 관한 간단한 튜토리얼을 진행할 수 있습니다.</LLLessonPlanToolIntro2.helpText>
+</LanguageData>

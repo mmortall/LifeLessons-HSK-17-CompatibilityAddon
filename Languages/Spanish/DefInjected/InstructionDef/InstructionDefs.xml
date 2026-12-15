@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLTCreateLessonPlan.text>Aquí puedes crear planes de clase y horarios. En cada plan se indican las materias, los alumnos y el profesor. Haz clic en «+» en el panel izquierdo para crear un plan.</LLTCreateLessonPlan.text>
+  <LLTAssignProfToPlan.text>Haz clic en una competencia a la izquierda para añadirla al plan. Al pasar el cursor sobre ella, verás quién domina ya la materia y quién tiene suficientes conocimientos básicos para aprenderla.</LLTAssignProfToPlan.text>
+  <LLTProfEffectivenessReview.text>La experiencia de la clase se reparte entre todas las materias. Cuantas más haya, menos experiencia corresponderá a cada una. Pasa el cursor sobre el porcentaje de eficiencia para ver los detalles.</LLTProfEffectivenessReview.text>
+  <LLTAddStudent.text>Los alumnos obtienen experiencia en cada materia de la clase. Arrastra a un colono al panel de alumnos.</LLTAddStudent.text>
+  <LLTAddTeacher.text>El profesor debe conocer la materia que imparte. Cuanto mayor sea su inteligencia, más experiencia obtendrán los alumnos por hora. Arrastra a un colono al panel del profesor.</LLTAddTeacher.text>
+  <LLTCreateSchedule.text>Ahora indica cuándo deben reunirse los colonos para la clase. Haz clic en «+» en el panel central para crear un horario.</LLTCreateSchedule.text>
+  <LLTAssignHour.text>El horario se configura para una estación de 15 días. Las horas contiguas con un mismo plan forman una clase continua. Asigna 2–3 horas para que los alumnos tengan tiempo de llegar al aula. Deja descansos de 1–2 horas. Selecciona un plan en el centro y haz clic en la hora deseada.</LLTAssignHour.text>
+  <LLTBulkAssign.text>Haz clic en el nombre del día a la izquierda o en la hora arriba para rellenar toda la fila o columna a la vez.</LLTBulkAssign.text>
+  <LLTEnd.text>Selecciona en el mapa un escritorio de profesor o un lugar de clase y asígnale un horario. La formación lleva tiempo. A veces es más fácil encontrar a un especialista ya preparado. Cierra la ventana para finalizar el tutorial.</LLTEnd.text>
+  <LLTCreateLessonPlan.rejectInputMessage>Primero crea un plan de clase.</LLTCreateLessonPlan.rejectInputMessage>
+  <LLTAssignProfToPlan.rejectInputMessage>Haz clic en una competencia para añadirla al plan.</LLTAssignProfToPlan.rejectInputMessage>
+  <LLTProfEffectivenessReview.rejectInputMessage>Pasa el cursor sobre el porcentaje de eficiencia.</LLTProfEffectivenessReview.rejectInputMessage>
+  <LLTAddStudent.rejectInputMessage>Añade un alumno al plan de clase.</LLTAddStudent.rejectInputMessage>
+  <LLTAddTeacher.rejectInputMessage>Asigna un profesor.</LLTAddTeacher.rejectInputMessage>
+  <LLTCreateSchedule.rejectInputMessage>Crea un horario.</LLTCreateSchedule.rejectInputMessage>
+  <LLTAssignHour.rejectInputMessage>Selecciona un plan y asígnalo a la hora deseada.</LLTAssignHour.rejectInputMessage>
+  <LLTBulkAssign.rejectInputMessage>Haz clic en el encabezado de una fila o columna del horario.</LLTBulkAssign.rejectInputMessage>
+  <LLTEnd.rejectInputMessage>Pulsa Esc para salir.</LLTEnd.rejectInputMessage>
+</LanguageData>

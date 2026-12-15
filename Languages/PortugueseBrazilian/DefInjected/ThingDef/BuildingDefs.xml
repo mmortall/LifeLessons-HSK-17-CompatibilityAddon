@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachersDesk.label>mesa do professor</TeachersDesk.label>
+  <TeachingSpot.label>local de aula</TeachingSpot.label>
+  <LLChemistryStation.label>mesa de química</LLChemistryStation.label>
+  <LLTinkeringStation.label>mesa de experimentos técnicos</LLTinkeringStation.label>
+  <LLAutopsyTable.label>mesa de dissecação</LLAutopsyTable.label>
+  <LLBookCase.label>estante de livros</LLBookCase.label>
+  <TeachersDesk.description>Uma mesa grande para materiais didáticos. Aqui um professor pode dar aulas.</TeachersDesk.description>
+  <TeachingSpot.description>Um local onde os alunos podem se reunir para assistir a uma aula sem uma sala própria.</TeachingSpot.description>
+  <LLChemistryStation.description>Um pequeno laboratório com manuais de referência, tabelas, tubos de ensaio e vidraria química.</LLChemistryStation.description>
+  <LLTinkeringStation.description>Uma bancada para experimentos com mecanismos e eletrônica.</LLTinkeringStation.description>
+  <LLAutopsyTable.description>Uma mesa de metal para exame e dissecação de corpos.</LLAutopsyTable.description>
+  <LLBookCase.description>Uma estante simples para guardar livros didáticos.</LLBookCase.description>
+</LanguageData>

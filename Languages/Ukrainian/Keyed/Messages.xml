@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MissingProficiency>Бракує компетенцій: {0} </MissingProficiency>
+  <MissingProficiencyVerbose>Для роботи «{0}» бракує компетенцій: {1} </MissingProficiencyVerbose>
+  <RequiredProficiencies>Потрібні компетенції: {0} </RequiredProficiencies>
+  <RewardedProficiencies>Компетенції, що розвиваються: {0} </RewardedProficiencies>
+  <NoColonistWithRequirements>Замовлення «{0}» потребує таких компетенцій: {1}. Ніхто в колонії не володіє ними всіма. Замовлення залишиться невиконаним.</NoColonistWithRequirements>
+  <UnassignedColonistWithRequirements>Замовлення «{0}» потребує таких компетенцій: {1}. Відповідний фахівець є, але йому не призначено цю роботу.</UnassignedColonistWithRequirements>
+  <NoColonistWithRequirementsResearch>Для дослідження потрібні такі компетенції: {0}. Ніхто в колонії не має повного набору знань для цього проєкту.</NoColonistWithRequirementsResearch>
+  <UnassignedColonistWithRequirementsResearch>Для дослідження потрібні такі компетенції: {0}. У колонії є фахівець, але йому не призначено дослідження.\nПризначте його дослідником. Він очолить проєкт, і решта зможе йому допомагати.</UnassignedColonistWithRequirementsResearch>
+  <NoColonistWithRequirementsResearchTask>Для завдання потрібні такі компетенції: {0}. Ніхто в колонії не володіє ними всіма. Завдання залишиться невиконаним.</NoColonistWithRequirementsResearchTask>
+  <UnassignedColonistWithRequirementsResearchTask>Для завдання потрібні такі компетенції: {0}. Відповідний фахівець є, але йому не призначено дослідження.</UnassignedColonistWithRequirementsResearchTask>
+  <SelectLessonPlanError>Спочатку створіть або виберіть план заняття.</SelectLessonPlanError>
+  <UnqualifiedTeacher>{0} поки що не може викладати предмет «{1}». Спочатку потрібно його опанувати.</UnqualifiedTeacher>
+  <TeacherMissingAlert>{0} не може провести заняття за планом «{1}». Урок скасовано.</TeacherMissingAlert>
+  <StudentsMissingAlert>Жоден учень не прийшов на заняття за планом «{0}». Урок скасовано.</StudentsMissingAlert>
+  <NoTeacherAlert>Для плану «{0}» не призначено вчителя. Урок скасовано.</NoTeacherAlert>
+  <NoStudentsAlert>Для плану «{0}» не призначено учнів. Урок скасовано.</NoStudentsAlert>
+  <NoLessonsAssignedAlert>У плані «{0}» немає предметів.</NoLessonsAssignedAlert>
+  <LessonPlanMasteredAlert>{0} уже знає весь матеріал курсу «{1}». Подальші заняття за цим планом не дадуть досвіду.</LessonPlanMasteredAlert>
+  <SeatlessStudentAlert>{0} пропускає урок — немає вільного місця.</SeatlessStudentAlert>
+  <UnvailableGeneric>{0} не може прийти на заняття.</UnvailableGeneric>
+  <UnavailableCriticalJob>{0} пропускає урок через термінову роботу — лікування або гасіння пожежі.</UnavailableCriticalJob>
+  <UnavailableCannotReach>{0} пропускає урок — немає шляху до класу.</UnavailableCannotReach>
+  <UnavailableSick>{0} пропускає урок через потребу відпочити.</UnavailableSick>
+  <StudentLacksPrereqs>{0} поки що не може вивчати один або кілька предметів цього плану. Бракує базових знань.</StudentLacksPrereqs>
+  <MissingQualifiedPilot>Немає пілотів із компетенцією «Пілотування».</MissingQualifiedPilot>
+</LanguageData>

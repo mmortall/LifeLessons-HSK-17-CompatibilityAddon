@@ -18,6 +18,6 @@ The separately compiled LifeLessonsHskAddon.dll and its allowlisted mod ZIP cont
 
 ## Remaining acceptance gates
 
-Compilation is insufficient. Isolated startup, zero unresolved compatibility methods, three pawn components, Russian proficiency labels, schedule registration, study counters/cancellation, research qualification overloads and save/reload passed on 14 December 2026. See docs/evidence/runtime-2026-12-14.json in the source export.
+See README.md for the current two-tree test results. The following evidence covers the older 1.2.6 setup. Isolated startup, zero unresolved compatibility methods, three pawn components, Russian proficiency labels, schedule registration, study counters/cancellation, research qualification overloads and save/reload passed on 14 December 2026. See docs/evidence/runtime-2026-12-14.json in the source export.
 
-Full classroom teaching and active schedule editing, actual recipe jobs/XP/quality, rendered UI, optional replacement content and save migration between different knowledge trees remain unverified. Keep the main installation unchanged until those gates pass. CI packaging does not establish full gameplay compatibility.
+Full classroom teaching and active schedule editing, actual recipe jobs/XP/quality, rendered UI, other optional integrations and save migration between different knowledge trees remain unverified. Keep the main installation unchanged until those gates pass. CI packaging does not establish full gameplay compatibility.

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ProficiencyCategory_FundamentalCapability.label>基础技能</ProficiencyCategory_FundamentalCapability.label>
+  <ProficiencyCategory_AdvancedCapability.label>特殊技能</ProficiencyCategory_AdvancedCapability.label>
+  <ProficiencyCategory_Fabrication.label>基础工艺</ProficiencyCategory_Fabrication.label>
+  <ProficiencyCategory_Engineering.label>工程技术</ProficiencyCategory_Engineering.label>
+  <ProficiencyCategory_Construction.label>建造</ProficiencyCategory_Construction.label>
+  <ProficiencyCategory_Biology.label>生物学</ProficiencyCategory_Biology.label>
+  <ProficiencyCategory_FundamentalCapability.description>日常技能，例如说话与行走。</ProficiencyCategory_FundamentalCapability.description>
+  <ProficiencyCategory_AdvancedCapability.description>复杂或罕见的实用技能。</ProficiencyCategory_AdvancedCapability.description>
+  <ProficiencyCategory_Fabrication.description>使用简单工具制作物品与衣物。</ProficiencyCategory_Fabrication.description>
+  <ProficiencyCategory_Engineering.description>制造复杂装置、工具与机器人。</ProficiencyCategory_Engineering.description>
+  <ProficiencyCategory_Construction.description>建造建筑物与制造载具。</ProficiencyCategory_Construction.description>
+  <ProficiencyCategory_Biology.description>研究生物体的科学。</ProficiencyCategory_Biology.description>
+</LanguageData>

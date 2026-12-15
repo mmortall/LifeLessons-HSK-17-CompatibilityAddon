@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLTCreateLessonPlan.text>在这里可以制定教学计划和课程表。教学计划用于指定科目、学生和教师。点击左侧面板上的“+”即可创建教学计划。</LLTCreateLessonPlan.text>
+  <LLTAssignProfToPlan.text>点击左侧的专长，将其加入教学计划。将鼠标悬停在上面，即可查看谁已掌握该科目，以及谁具备学习所需的基础知识。</LLTAssignProfToPlan.text>
+  <LLTProfEffectivenessReview.text>每节课的经验值会在所有科目之间平摊。科目越多，每个科目分到的经验值就越少。将鼠标指针悬停在效率百分比上即可查看详情。</LLTProfEffectivenessReview.text>
+  <LLTAddStudent.text>学生会获得课程中各个科目的经验值。请将一名殖民者拖入学生面板。</LLTAddStudent.text>
+  <LLTAddTeacher.text>教师必须掌握所教授的科目。其智识越高，学生每小时获得的经验值就越多。请将一名殖民者拖入教师面板。</LLTAddTeacher.text>
+  <LLTCreateSchedule.text>现在请指定殖民者何时集合上课。点击中央面板上的“+”即可创建课程表。</LLTCreateSchedule.text>
+  <LLTAssignHour.text>课程表按每季 15 天编排。相邻小时若设为同一教学计划，将连成一堂连续的课程。每次请留出 2–3 小时，以便学生来得及赶到教室；课间请留出 1–2 小时休息。在中央选择教学计划，然后点击对应的小时。</LLTAssignHour.text>
+  <LLTBulkAssign.text>点击左侧的日期名称或上方的小时，即可一次填满整行或整列。</LLTBulkAssign.text>
+  <LLTEnd.text>在地图上选择教师讲桌或教学点，并为其指定课程表。教学培养需要时间，有时直接寻找现成的专业人才反而更省事。关闭窗口即可结束本教程。</LLTEnd.text>
+  <LLTCreateLessonPlan.rejectInputMessage>请先创建教学计划。</LLTCreateLessonPlan.rejectInputMessage>
+  <LLTAssignProfToPlan.rejectInputMessage>点击专长，将其加入教学计划。</LLTAssignProfToPlan.rejectInputMessage>
+  <LLTProfEffectivenessReview.rejectInputMessage>将鼠标指针悬停在效率百分比上。</LLTProfEffectivenessReview.rejectInputMessage>
+  <LLTAddStudent.rejectInputMessage>将学生加入教学计划。</LLTAddStudent.rejectInputMessage>
+  <LLTAddTeacher.rejectInputMessage>指定一名教师。</LLTAddTeacher.rejectInputMessage>
+  <LLTCreateSchedule.rejectInputMessage>创建课程表。</LLTCreateSchedule.rejectInputMessage>
+  <LLTAssignHour.rejectInputMessage>选择教学计划并将其分配到对应的小时。</LLTAssignHour.rejectInputMessage>
+  <LLTBulkAssign.rejectInputMessage>点击课程表的行标题或列标题。</LLTBulkAssign.rejectInputMessage>
+  <LLTEnd.rejectInputMessage>按 Esc 退出。</LLTEnd.rejectInputMessage>
+</LanguageData>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLLearningTabLessons>课程计划</LLLearningTabLessons>
+  <LLLearningTabPioneering>自学</LLLearningTabPioneering>
+  <LLLearningTabMentoring>导师指导</LLLearningTabMentoring>
+  <RequiredSoftLabel>非强制要求</RequiredSoftLabel>
+  <RequiredSoftDesc>即使缺乏所需知识，殖民者仍可建造此建筑或执行此清单，但工作速度或成品质量可能会降低。</RequiredSoftDesc>
+  <UnqualifiedWorkspeedPenaltyLabel>未受训速度乘数</UnqualifiedWorkspeedPenaltyLabel>
+  <UnqualifiedWorkspeedPenaltyDesc>若殖民者缺少至少一项专长，工作速度将乘以此数值。</UnqualifiedWorkspeedPenaltyDesc>
+  <UnqualifiedQualityCapLabel>未受训质量上限</UnqualifiedQualityCapLabel>
+  <UnqualifiedQualityCapDesc>若殖民者缺少至少一项专长，成品或建筑的质量不会超过此等级。</UnqualifiedQualityCapDesc>
+  <RewardedProficienciesLabel>可习得专长</RewardedProficienciesLabel>
+  <RewardedProficienciesDesc>在建造或执行清单时，这些专长会得到提升。</RewardedProficienciesDesc>
+  <DeconstructProficienciesAwardedLabel>拆除经验</DeconstructProficienciesAwardedLabel>
+  <DeconstructProficienciesAwardedDesc>在拆除建筑时，这些专长会得到提升。</DeconstructProficienciesAwardedDesc>
+  <RequiredProficienciesLabel>必备专长</RequiredProficienciesLabel>
+  <RequiredProficienciesDesc>缺少这些知识则无法执行此清单。</RequiredProficienciesDesc>
+  <LetterGainedProficiencyLabel>已掌握：{0}</LetterGainedProficiencyLabel>
+  <LetterGainedProficiency>{PAWN_labelShort}现已掌握专长“{1}”。</LetterGainedProficiency>
+  <EarnedByCrafting>制作经验：</EarnedByCrafting>
+  <EarnedByDeconstructing>拆除经验：</EarnedByDeconstructing>
+  <EarnedByBuilding>建造经验：</EarnedByBuilding>
+  <RequiredToCraft>以下制作需要：</RequiredToCraft>
+  <RequiredToBuild>以下建造需要：</RequiredToBuild>
+  <RequiredToResearch>以下研究需要：</RequiredToResearch>
+  <EarnedByTeachingLabel>可以传授。</EarnedByTeachingLabel>
+  <EarnedByTeachingDesc>已掌握此专长的人可以将其传授给他人。</EarnedByTeachingDesc>
+  <AllowUntrainedTendingLabel>治疗所有人</AllowUntrainedTendingLabel>
+  <AllowUntrainedTendingDesc>殖民者即使未受过所需训练也会进行治疗。这可能会伤害病患。</AllowUntrainedTendingDesc>
+  <NoTeacher>没有教师。</NoTeacher>
+  <TeacherLabel>教师</TeacherLabel>
+  <StudentLabel>学生</StudentLabel>
+  <LessonPlanProficienciesLabel>授课科目</LessonPlanProficienciesLabel>
+  <EffectivenessLabel>效率</EffectivenessLabel>
+  <learnedLabel>已掌握</learnedLabel>
+  <learnableLabel>可学习</learnableLabel>
+  <SchedulerLabel>时间表</SchedulerLabel>
+  <None>无</None>
+  <PracticalExperience>实践经验</PracticalExperience>
+  <TheoreticalExperience>理论经验</TheoreticalExperience>
+  <PracticalLabel>实践</PracticalLabel>
+  <TheoreticalLabel>理论</TheoreticalLabel>
+  <PreferredLabel>优先</PreferredLabel>
+  <FilterLabel>筛选</FilterLabel>
+  <ActivityConsumesTargets>会消耗研习对象！</ActivityConsumesTargets>
+  <WorkstationsLabel>工作台</WorkstationsLabel>
+  <StudyTargetsLabel>研习对象</StudyTargetsLabel>
+  <ProficiencyAlreadyKnown>{PAWN_labelShort}已经掌握专长“{1}”。</ProficiencyAlreadyKnown>
+  <LackingPrerequisites>{PAWN_labelShort}的基础知识不足，无法学习科目“{1}”。</LackingPrerequisites>
+  <PrettyStorageStoredItems>内容物</PrettyStorageStoredItems>
+  <TeacherXpText>每小时基础经验：{0}\n教师智识加成：{1} 点/小时\n每小时总经验：{2}</TeacherXpText>
+  <TeachXpTooltip>计入其他因素前每名学生获得的经验值。该经验值由所有授课科目分摊。</TeachXpTooltip>
+  <TeacherEffectivenessText>总效率：{0}</TeacherEffectivenessText>
+  <TeacherEffectivenessTooltip>教师效率取决于其意识与语言能力。</TeacherEffectivenessTooltip>
+  <EffectivenessTooltip>基础效率：{0}\n无惩罚科目上限：{1}\n每超出一门科目的损失：{2}\n无惩罚学生上限：{3}\n每超出一名学生的损失：{4}</EffectivenessTooltip>
+  <PioneeringDescribedText>自学可以在没有教师的情况下掌握专长。这是一条漫长的道路，需要日复一日的努力。\n\n选择一门科目，并为殖民者指派“研究”工作。该殖民者每天都会自主完成可用的练习。部分练习需要消耗材料。大多数练习无需消耗资源，或会保持所研习的物品与建筑完好无损。进行练习需要合适的工作台。\n\n每次练习都会提供少量实践经验或理论经验。每日可重复的次数有限。若要禁用某项练习，请取消勾选其卡片角落的复选框。\n\n想要习得罕见专长，借助神经训练器或教师授课通常会更快。也可以招募相关专家加入殖民地。即便是拆除建筑与制作物品，往往也能提供更多的实践经验。</PioneeringDescribedText>
+  <NoScheduleLabel>无日程表</NoScheduleLabel>
+  <ScheduleGizmoDesc>请为该房间选择日程表。</ScheduleGizmoDesc>
+  <CancelClassGizmo>取消课程</CancelClassGizmo>
+  <CancelClassGizmoDesc>提前结束本堂课。</CancelClassGizmoDesc>
+  <LeaveClassGizmo>离开课堂</LeaveClassGizmo>
+  <LeaveClassGizmoDesc>离开教室去做其他事情。</LeaveClassGizmoDesc>
+  <SettingsBaseXpPerHour>每小时课程基础经验</SettingsBaseXpPerHour>
+  <SettingsBaseXpPerHour_desc>每名学生每上课一小时获得的经验值。</SettingsBaseXpPerHour_desc>
+  <PatchedTooltip>此定义已有直接或继承的补丁。</PatchedTooltip>
+  <UnpatchedTooltip>此定义没有补丁。</UnpatchedTooltip>
+  <TextbookItemLabel>《{0}》教科书</TextbookItemLabel>
+  <TextbookItemDescription>这本教材涵盖了掌握该科目基础所需的全部内容。详尽的讲解、自测练习与参考答案有助于透彻理解相关内容。\n\n将教材放到教室的书架上，学生便会自行取用相应资料，以提高上课效率。</TextbookItemDescription>
+  <ProficiencyNeurotrainerLabel>神经训练器（{0}）</ProficiencyNeurotrainerLabel>
+  <ProficiencyNeurotrainerUseLabel>使用神经训练器（{0}）</ProficiencyNeurotrainerUseLabel>
+  <ProficiencyNeurotrainerDescription>单次使用的纳米机械药剂，可传授特定科目的知识。\n\n纳米机械经由眼窝注入，进入大脑后会重塑相应脑区，并在必要时直接转化为神经组织。</ProficiencyNeurotrainerDescription>
+  <ProficiencyNeurotrainerUsed>{USER_labelShort}使用神经训练器（{1}）掌握了“{2}”课题。</ProficiencyNeurotrainerUsed>
+  <LL17SkillBasedKnowledge>根据技能授予知识</LL17SkillBasedKnowledge>
+  <LL17PresetOriginal>仅使用 Life Lessons。缺少任一模板时，两段背景均不授予知识。</LL17PresetOriginal>
+  <LL17PresetExtended>使用 Life Lessons 和 HSK 背景规则，不按技能授予知识</LL17PresetExtended>
+  <LL17PresetCustom>自定义知识来源与技能规则</LL17PresetCustom>
+  <LL17Templates>使用 Life Lessons 现有模板</LL17Templates>
+  <LL17Scenarios>使用 HSK 背景规则</LL17Scenarios>
+  <LL17Founders>根据开局剧本为初始成员分配知识</LL17Founders>
+  <LL17ShareResearch>向所有初始成员授予开局研究所需的知识</LL17ShareResearch>
+  <LL17Specialties>种族专长使相关学习速度提高 10%</LL17Specialties>
+  <LL17Aptitudes>正向技能天赋使相关学习速度提高 10%，不与信仰加成叠加</LL17Aptitudes>
+  <LL17Beliefs>信仰使相关学习速度提高 10%，不与天赋加成叠加</LL17Beliefs>
+  <LL17PolicyMissing>仅在某段背景没有启用的规则时使用技能</LL17PolicyMissing>
+  <LL17PolicyAdd>每达到一个技能门槛，额外增加一次经验</LL17PolicyAdd>
+  <LL17PolicyUnlock>仅解锁完整科目，不授予部分经验</LL17PolicyUnlock>
+  <LL17PolicyReplace>仅按技能授予最低知识，忽略两段背景</LL17PolicyReplace>
+  <LL17SkillBasedKnowledgeDesc>每个阶段都会增加相应技能的科目。默认情况下，建造达到 5 级解锁基础建造，15 级解锁高级建造。允许部分经验的模式下，10 级时可获得高级建造 50% 的进度。无法使用的技能不计入。</LL17SkillBasedKnowledgeDesc>
+  <LL17Tier0>第一阶段</LL17Tier0>
+  <LL17Tier1>第二阶段</LL17Tier1>
+  <LL17Tier2>第三阶段</LL17Tier2>
+  <LL17Tier3>第四阶段</LL17Tier3>
+  <LL17Literacy>识字需要智识达标。达到下列年龄后，其他技能达标也可以识字。热情只会降低技能门槛。</LL17Literacy>
+  <LL17Intellect>不限年龄的智识要求</LL17Intellect>
+  <LL17Passion>有热情的技能</LL17Passion>
+  <LL17NoPassion>任意技能</LL17NoPassion>
+  <LL17Age>其他技能生效的最低年龄</LL17Age>
+  <LL17Keep>已有知识和经验会保留。更改设置后请重启游戏或重新读档。</LL17Keep>
+  <LL17Reset>恢复默认设置</LL17Reset>
+</LanguageData>

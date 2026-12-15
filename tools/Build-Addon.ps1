@@ -7,6 +7,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $repo = Split-Path $PSScriptRoot
+& (Join-Path $PSScriptRoot 'Test-Languages.ps1')
 $out = [IO.Path]::GetFullPath($OutputDirectory)
 $build = [IO.Path]::GetFullPath($BuildRoot)
 if ($out -eq $build -or $out.StartsWith($build + [IO.Path]::DirectorySeparatorChar)) { throw 'OutputDirectory must be outside disposable BuildRoot.' }

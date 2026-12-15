@@ -13,6 +13,8 @@ public sealed class KnowledgeSettings : ModSettings
     internal bool Original = true, Hsk = true, SkillBasedKnowledge = true;
     internal int[] Levels = [5,10,15,20];
     internal int Intellectual = 5, Passion = 6, Ordinary = 10, Age = 18;
+    internal bool Specialties=true, ShareResearch, Starts=true, Talents=true, Beliefs=true;
+    internal bool Context => Preset==KnowledgePreset.Custom && !IgnoreStories;
     internal bool Skills => Preset == KnowledgePreset.Custom && SkillBasedKnowledge;
     internal bool IgnoreStories => Skills && Policy == SkillPolicy.Replace;
     internal bool Templates => !IgnoreStories && (Preset != KnowledgePreset.Custom || Original);
@@ -28,6 +30,11 @@ public sealed class KnowledgeSettings : ModSettings
         Scribe_Values.Look(ref Original,"originalTemplates",true);
         Scribe_Values.Look(ref Hsk,"hskScenarios",true);
         Scribe_Values.Look(ref SkillBasedKnowledge,"skillBasedKnowledge",true);
+        Scribe_Values.Look(ref Specialties,"raceSpecialties",true);
+        Scribe_Values.Look(ref ShareResearch,"shareStartingResearch",false);
+        Scribe_Values.Look(ref Starts,"scenarioFounders",true);
+        Scribe_Values.Look(ref Talents,"learningAptitudes",true);
+        Scribe_Values.Look(ref Beliefs,"learningMemes",true);
         Scribe_Values.Look(ref Intellectual,"intellectual",5);
         Scribe_Values.Look(ref Passion,"passion",6);
         Scribe_Values.Look(ref Ordinary,"ordinary",10);
@@ -59,6 +66,14 @@ public sealed class KnowledgeSettings : ModSettings
             list.CheckboxLabeled(T("Templates"),ref Original);
             list.CheckboxLabeled(T("Scenarios"),ref Hsk);
             list.CheckboxLabeled(T("SkillBasedKnowledge"),ref SkillBasedKnowledge);
+            if(Context)
+            {
+                list.CheckboxLabeled(T("Founders"),ref Starts);
+                list.CheckboxLabeled(T("ShareResearch"),ref ShareResearch);
+                list.CheckboxLabeled(T("Specialties"),ref Specialties);
+                list.CheckboxLabeled(T("Aptitudes"),ref Talents);
+                list.CheckboxLabeled(T("Beliefs"),ref Beliefs);
+            }
             if(Skills)
             {
                 foreach(var option in Enum.GetValues<SkillPolicy>())
@@ -79,7 +94,8 @@ public sealed class KnowledgeSettings : ModSettings
         {
             Preset=KnowledgePreset.Custom;
             Policy=SkillPolicy.Unlock;
-            Original=Hsk=SkillBasedKnowledge=true;
+            ShareResearch=false;
+            Specialties=Original=Hsk=SkillBasedKnowledge=Starts=Talents=Beliefs=true;
             Levels=[5,10,15,20];
             Intellectual=5; Passion=6; Ordinary=10; Age=18;
         }

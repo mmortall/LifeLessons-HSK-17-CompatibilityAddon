@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MissingProficiency>부족한 역량: {0} </MissingProficiency>
+  <MissingProficiencyVerbose>'{0}' 작업에 필요한 역량 부족: {1} </MissingProficiencyVerbose>
+  <RequiredProficiencies>필요한 역량: {0} </RequiredProficiencies>
+  <RewardedProficiencies>향상되는 역량: {0} </RewardedProficiencies>
+  <NoColonistWithRequirements>'{0}' 계획서에는 다음 역량이 필요합니다: {1}. 정착지에 이를 모두 갖춘 사람이 없습니다. 계획서가 수행되지 않은 채로 남습니다.</NoColonistWithRequirements>
+  <UnassignedColonistWithRequirements>'{0}' 계획서에는 다음 역량이 필요합니다: {1}. 적합한 전문가가 있지만 해당 작업에 배정되지 않았습니다.</UnassignedColonistWithRequirements>
+  <NoColonistWithRequirementsResearch>연구에 다음 역량이 필요합니다: {0}. 정착지에 이 프로젝트에 필요한 지식을 모두 갖춘 사람이 없습니다.</NoColonistWithRequirementsResearch>
+  <UnassignedColonistWithRequirementsResearch>연구에 다음 역량이 필요합니다: {0}. 정착지에 전문가가 있지만 연구 작업에 배정되지 않았습니다.\n그 정착민을 연구원으로 배정하세요. 프로젝트를 주도하면 다른 정착민들도 도울 수 있습니다.</UnassignedColonistWithRequirementsResearch>
+  <NoColonistWithRequirementsResearchTask>과업에 다음 역량이 필요합니다: {0}. 정착지에 이를 모두 갖춘 사람이 없습니다. 과업이 수행되지 않은 채로 남습니다.</NoColonistWithRequirementsResearchTask>
+  <UnassignedColonistWithRequirementsResearchTask>과업에 다음 역량이 필요합니다: {0}. 적합한 전문가가 있지만 연구 작업에 배정되지 않았습니다.</UnassignedColonistWithRequirementsResearchTask>
+  <SelectLessonPlanError>먼저 수업 계획을 생성하거나 선택하세요.</SelectLessonPlanError>
+  <UnqualifiedTeacher>{0}은(는) 아직 '{1}' 과목을 가르칠 수 없습니다. 먼저 해당 과목을 익혀야 합니다.</UnqualifiedTeacher>
+  <TeacherMissingAlert>{0}이(가) '{1}' 수업 계획의 수업을 진행할 수 없습니다. 수업이 취소되었습니다.</TeacherMissingAlert>
+  <StudentsMissingAlert>'{0}' 수업 계획의 수업에 출석한 학생이 아무도 없습니다. 수업이 취소되었습니다.</StudentsMissingAlert>
+  <NoTeacherAlert>'{0}' 수업 계획에 교사가 배정되지 않았습니다. 수업이 취소되었습니다.</NoTeacherAlert>
+  <NoStudentsAlert>'{0}' 수업 계획에 학생이 배정되지 않았습니다. 수업이 취소되었습니다.</NoStudentsAlert>
+  <NoLessonsAssignedAlert>'{0}' 수업 계획에 과목이 없습니다.</NoLessonsAssignedAlert>
+  <LessonPlanMasteredAlert>{0}은(는) 이미 '{1}' 과정의 모든 내용을 알고 있습니다. 이 수업 계획으로 더 수업을 들어도 경험치를 얻지 못합니다.</LessonPlanMasteredAlert>
+  <SeatlessStudentAlert>{0}이(가) 빈자리가 없어 수업에 불참합니다.</SeatlessStudentAlert>
+  <UnvailableGeneric>{0}이(가) 수업에 참석할 수 없습니다.</UnvailableGeneric>
+  <UnavailableCriticalJob>{0}이(가) 치료나 화재 진압 같은 긴급한 작업 때문에 수업에 불참합니다.</UnavailableCriticalJob>
+  <UnavailableCannotReach>{0}이(가) 교실로 가는 경로가 없어 수업에 불참합니다.</UnavailableCannotReach>
+  <UnavailableSick>{0}이(가) 휴식이 필요해 수업에 불참합니다.</UnavailableSick>
+  <StudentLacksPrereqs>{0}은(는) 이 수업 계획의 과목 중 하나 이상을 아직 배울 수 없습니다. 기초 지식이 부족합니다.</StudentLacksPrereqs>
+  <MissingQualifiedPilot>'조종' 역량을 갖춘 조종사가 없습니다.</MissingQualifiedPilot>
+</LanguageData>

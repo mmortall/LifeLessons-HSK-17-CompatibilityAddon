@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LetterLabelTendingFailed>Tratamiento fallido: {PATIENT_labelShort}</LetterLabelTendingFailed>
+  <MessageTendingFailed>{TENDER_labelShort} se encarga del tratamiento sin la preparación necesaria. Al final, {TENDER_pronoun} hace más daño que bien. Paciente: {PATIENT_labelShort}. Competencias faltantes: {2}.</MessageTendingFailed>
+  <UnqualifiedResearch>Sin investigador adecuado</UnqualifiedResearch>
+  <UnqualifiedResearchDesc>Ninguno de los investigadores asignados posee todos los conocimientos necesarios para el proyecto seleccionado.</UnqualifiedResearchDesc>
+  <UnqualifiedBuild>Sin constructor adecuado</UnqualifiedBuild>
+  <UnqualifiedBuildDesc>Nadie en la colonia posee los conocimientos necesarios para construir según estos planos.</UnqualifiedBuildDesc>
+  <UnqualifiedDoctors>Sin médicos cualificados</UnqualifiedDoctors>
+  <UnqualifiedDoctorsDesc>Hay colonos, invitados o prisioneros que necesitan tratamiento, pero en la colonia no hay ningún médico con los conocimientos necesarios.\n\nEn la pestaña de salud de un colono puedes activar «Tratar a todos». Entonces se encargará del tratamiento incluso sin preparación.\n\nEsto puede empeorar gravemente el estado del paciente.</UnqualifiedDoctorsDesc>
+</LanguageData>

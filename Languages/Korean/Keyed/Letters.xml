@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LetterLabelTendingFailed>치료 실패 — {PATIENT_labelShort}</LetterLabelTendingFailed>
+  <MessageTendingFailed>{TENDER_labelShort}이(가) 필요한 훈련도 없이 치료에 나섰습니다. 결국 {TENDER_pronoun}의 처치는 득보다 실이 더 컸습니다. 환자: {PATIENT_labelShort}. 부족한 역량: {2}.</MessageTendingFailed>
+  <UnqualifiedResearch>적합한 연구원 없음</UnqualifiedResearch>
+  <UnqualifiedResearchDesc>배정된 연구원 중 선택한 연구 프로젝트에 필요한 지식을 모두 갖춘 사람이 없습니다.</UnqualifiedResearchDesc>
+  <UnqualifiedBuild>적합한 건설자 없음</UnqualifiedBuild>
+  <UnqualifiedBuildDesc>정착지에 이 청사진을 건설하는 데 필요한 지식을 갖춘 사람이 없습니다.</UnqualifiedBuildDesc>
+  <UnqualifiedDoctors>자격을 갖춘 의사 없음</UnqualifiedDoctors>
+  <UnqualifiedDoctorsDesc>정착민, 손님 또는 수감자에게 치료가 필요하지만, 정착지에 필요한 지식을 갖춘 의사가 없습니다.\n\n정착민의 건강 탭에서 '모두 치료'를 켤 수 있습니다. 그러면 훈련을 받지 않은 상태에서도 치료에 나섭니다.\n\n이는 환자의 상태를 심각하게 악화시킬 수 있습니다.</UnqualifiedDoctorsDesc>
+</LanguageData>

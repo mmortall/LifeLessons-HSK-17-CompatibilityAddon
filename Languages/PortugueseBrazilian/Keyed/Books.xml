@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL17SubjectBasicConstruction>Construção básica</LL17SubjectBasicConstruction>
+  <LL17SubjectMachineOperator>Operação de máquinas</LL17SubjectMachineOperator>
+  <LL17SubjectMechanicalAssembly>Montagem mecânica</LL17SubjectMechanicalAssembly>
+  <LL17SubjectElectricalAssembly>Montagem elétrica</LL17SubjectElectricalAssembly>
+  <LL17SubjectPlumbing>Instalações hidráulicas</LL17SubjectPlumbing>
+  <LL17SubjectPressurizedSystems>Sistemas pressurizados</LL17SubjectPressurizedSystems>
+  <LL17SubjectFineMechanicsAssembly>Mecânica de precisão</LL17SubjectFineMechanicsAssembly>
+  <LL17SubjectMicroelectronicsAssembly>Montagem microeletrônica</LL17SubjectMicroelectronicsAssembly>
+  <LL17SubjectEngines>Motores</LL17SubjectEngines>
+  <LL17SubjectAirframeEngineering>Projeto de estruturas aeronáuticas</LL17SubjectAirframeEngineering>
+  <LL17SubjectSpaceHulls>Cascos de naves espaciais</LL17SubjectSpaceHulls>
+  <LL17SubjectRoboticsAssembly>Montagem de robôs</LL17SubjectRoboticsAssembly>
+  <LL17SubjectBionicsAssembly>Montagem de dispositivos biônicos</LL17SubjectBionicsAssembly>
+  <LL17SubjectNeuralInterfacing>Interfaces neurais</LL17SubjectNeuralInterfacing>
+  <LL17SubjectOptronics>Optoeletrônica</LL17SubjectOptronics>
+  <LL17SubjectHighEnergyApplications>Aplicações de alta energia</LL17SubjectHighEnergyApplications>
+  <LL17SubjectGlassblowing>Sopro de vidro</LL17SubjectGlassblowing>
+  <LL17SubjectFoundationsAstronomy>Astronomia básica</LL17SubjectFoundationsAstronomy>
+  <LL17SubjectAstrophysics>Astrofísica</LL17SubjectAstrophysics>
+  <LL17SubjectAstrobiology>Astrobiologia</LL17SubjectAstrobiology>
+  <LL17SubjectAstrometry>Astrometria</LL17SubjectAstrometry>
+  <LL17SubjectFoundationsBiology>Biologia básica</LL17SubjectFoundationsBiology>
+  <LL17SubjectAnatomy>Anatomia</LL17SubjectAnatomy>
+  <LL17SubjectMolecularBiology>Biologia molecular</LL17SubjectMolecularBiology>
+  <LL17SubjectMycology>Micologia</LL17SubjectMycology>
+  <LL17SubjectPhytology>Botânica</LL17SubjectPhytology>
+  <LL17SubjectEntomology>Entomologia</LL17SubjectEntomology>
+  <LL17SubjectMicroBiology>Microbiologia</LL17SubjectMicroBiology>
+  <LL17SubjectPharmacology>Farmacologia</LL17SubjectPharmacology>
+  <LL17SubjectGenetics>Genética</LL17SubjectGenetics>
+  <LL17SubjectBioengineering>Bioengenharia</LL17SubjectBioengineering>
+  <LL17SubjectBiotechnology>Biotecnologia</LL17SubjectBiotechnology>
+  <LL17SubjectMicrobionics>Microbiônica</LL17SubjectMicrobionics>
+  <LL17SubjectNeurology>Neurologia</LL17SubjectNeurology>
+  <LL17SubjectPsionics>Psiônica</LL17SubjectPsionics>
+  <LL17SubjectPsychology>Psicologia</LL17SubjectPsychology>
+  <LL17SubjectCarving>Entalhe</LL17SubjectCarving>
+  <LL17SubjectPrinciplesWoodworking>Fundamentos da marcenaria</LL17SubjectPrinciplesWoodworking>
+  <LL17SubjectCarpentry>Carpintaria</LL17SubjectCarpentry>
+  <LL17SubjectFoundationChemistry>Química básica</LL17SubjectFoundationChemistry>
+  <LL17SubjectPhysicalChemistry>Físico-química</LL17SubjectPhysicalChemistry>
+  <LL17SubjectOrganicChemistry>Química orgânica</LL17SubjectOrganicChemistry>
+  <LL17SubjectInorganicChemistry>Química inorgânica</LL17SubjectInorganicChemistry>
+  <LL17SubjectBiochemistry>Bioquímica</LL17SubjectBiochemistry>
+  <LL17SubjectChemicalSynthesis>Síntese química</LL17SubjectChemicalSynthesis>
+  <LL17SubjectMedicineCompounding>Manipulação de medicamentos</LL17SubjectMedicineCompounding>
+  <LL17SubjectMechanicalEngineering>Engenharia mecânica</LL17SubjectMechanicalEngineering>
+  <LL17SubjectElectricalEngineering>Engenharia elétrica</LL17SubjectElectricalEngineering>
+  <LL17SubjectAerospaceEngineering>Engenharia aeroespacial</LL17SubjectAerospaceEngineering>
+  <LL17SubjectIntegratedSystems>Sistemas integrados</LL17SubjectIntegratedSystems>
+  <LL17SubjectNanomechanicalEngineering>Nanomecânica</LL17SubjectNanomechanicalEngineering>
+  <LL17SubjectFoundationsGeology>Geologia básica</LL17SubjectFoundationsGeology>
+  <LL17SubjectPetrology>Petrologia</LL17SubjectPetrology>
+  <LL17SubjectGeophysics>Geofísica</LL17SubjectGeophysics>
+  <LL17SubjectPrinciplesStoneworking>Fundamentos do trabalho em pedra</LL17SubjectPrinciplesStoneworking>
+  <LL17SubjectMasonry>Alvenaria</LL17SubjectMasonry>
+  <LL17SubjectSimpleMathematics>Matemática básica</LL17SubjectSimpleMathematics>
+  <LL17SubjectAlgebra>Álgebra</LL17SubjectAlgebra>
+  <LL17SubjectGeometry>Geometria</LL17SubjectGeometry>
+  <LL17SubjectCalculus>Cálculo</LL17SubjectCalculus>
+  <LL17SubjectDiscreteMathematics>Matemática discreta</LL17SubjectDiscreteMathematics>
+  <LL17SubjectDifferentialEquations>Equações diferenciais</LL17SubjectDifferentialEquations>
+  <LL17SubjectExoticMath>Matemática exótica</LL17SubjectExoticMath>
+  <LL17SubjectArchotechMath>Matemática arquitecnológica</LL17SubjectArchotechMath>
+  <LL17SubjectPrinciplesMetalworking>Metalurgia básica</LL17SubjectPrinciplesMetalworking>
+  <LL17SubjectMetalWorking>Metalurgia</LL17SubjectMetalWorking>
+  <LL17SubjectWelding>Soldagem</LL17SubjectWelding>
+  <LL17SubjectExoticsWelding>Soldagem de materiais exóticos</LL17SubjectExoticsWelding>
+  <LL17SubjectBlacksmithing>Ferraria</LL17SubjectBlacksmithing>
+  <LL17SubjectExoticsSmithing>Forja de materiais exóticos</LL17SubjectExoticsSmithing>
+  <LL17SubjectPrimitiveGunsmithing>Armeiraria rudimentar</LL17SubjectPrimitiveGunsmithing>
+  <LL17SubjectBladesmithing>Forja de lâminas</LL17SubjectBladesmithing>
+  <LL17SubjectArmorsmithing>Fabricação de armaduras</LL17SubjectArmorsmithing>
+  <LL17SubjectGunsmithing>Armeiraria</LL17SubjectGunsmithing>
+  <LL17SubjectFoundationPhysics>Física básica</LL17SubjectFoundationPhysics>
+  <LL17SubjectMaterialsPhysics>Física dos materiais</LL17SubjectMaterialsPhysics>
+  <LL17SubjectPhysicsMechanics>Mecânica</LL17SubjectPhysicsMechanics>
+  <LL17SubjectSimplePhotonics>Fotônica básica</LL17SubjectSimplePhotonics>
+  <LL17SubjectAdvancedPhotonics>Fotônica avançada</LL17SubjectAdvancedPhotonics>
+  <LL17SubjectNuclearPhysics>Física nuclear</LL17SubjectNuclearPhysics>
+  <LL17SubjectFluiddynamics>Dinâmica dos fluidos</LL17SubjectFluiddynamics>
+  <LL17SubjectThermodynamics>Termodinâmica</LL17SubjectThermodynamics>
+  <LL17SubjectElectrodynamics>Eletrodinâmica</LL17SubjectElectrodynamics>
+  <LL17SubjectVehicleOperation>Condução de veículos</LL17SubjectVehicleOperation>
+  <LL17SubjectArtificialIntelligence>Inteligência artificial</LL17SubjectArtificialIntelligence>
+  <LL17SubjectAdaptiveIntelligence>Inteligência adaptativa</LL17SubjectAdaptiveIntelligence>
+  <LL17SubjectThreadcraft>Trabalho com fios</LL17SubjectThreadcraft>
+  <LL17SubjectPolymerTailoring>Costura com polímeros</LL17SubjectPolymerTailoring>
+  <LL17SubjectCobbling>Sapataria</LL17SubjectCobbling>
+  <LL17SubjectLeatherTanning>Curtimento de peles</LL17SubjectLeatherTanning>
+  <LL17SubjectLeatherworking>Trabalho em couro</LL17SubjectLeatherworking>
+  <LL17VolumeMathematics>Matemática</LL17VolumeMathematics>
+  <LL17VolumeGeneralScience>Ciências naturais</LL17VolumeGeneralScience>
+  <LL17VolumeComputerScience>Informática</LL17VolumeComputerScience>
+  <LL17VolumeAstronomy>Astronomia</LL17VolumeAstronomy>
+  <LL17VolumePiloting>Pilotagem</LL17VolumePiloting>
+  <LL17VolumeBiology>Biologia</LL17VolumeBiology>
+  <LL17VolumeAgriculture>Agricultura</LL17VolumeAgriculture>
+  <LL17VolumeMedicine>Fundamentos da medicina</LL17VolumeMedicine>
+  <LL17VolumeSurgery>Cirurgia</LL17VolumeSurgery>
+  <LL17VolumeChemistry>Química</LL17VolumeChemistry>
+  <LL17VolumeAdvancedChemistry>Química avançada</LL17VolumeAdvancedChemistry>
+  <LL17VolumeGeology>Geologia</LL17VolumeGeology>
+  <LL17VolumePhysics>Física</LL17VolumePhysics>
+  <LL17VolumeExoticPhysics>Física exótica</LL17VolumeExoticPhysics>
+  <LL17VolumeFabrication>Fabricação</LL17VolumeFabrication>
+  <LL17VolumeTailoring>Alfaiataria</LL17VolumeTailoring>
+  <LL17VolumeMetalworking>Metalurgia</LL17VolumeMetalworking>
+  <LL17VolumeConstruction>Construção e mecânica</LL17VolumeConstruction>
+  <LL17VolumeElectricalEngineering>Engenharia elétrica</LL17VolumeElectricalEngineering>
+  <LL17VolumeRobotics>Robótica</LL17VolumeRobotics>
+  <LL17VolumeBionics>Biônica</LL17VolumeBionics>
+  <LL17VolumeAdvancedAssembly>Montagem avançada</LL17VolumeAdvancedAssembly>
+  <LL17VolumeExoticEngineering>Engenharia exótica</LL17VolumeExoticEngineering>
+  <LL17VolumeCooking>Culinária</LL17VolumeCooking>
+  <LL17VolumeSkilledCooking>Culinária avançada</LL17VolumeSkilledCooking>
+  <LL17VolumeBeginnerMath>Matemática básica</LL17VolumeBeginnerMath>
+  <LL17VolumeDiscreteMath>Matemática discreta</LL17VolumeDiscreteMath>
+  <LL17VolumeBasicPhysics>Física básica</LL17VolumeBasicPhysics>
+  <LL17VolumeMechanics>Mecânica</LL17VolumeMechanics>
+  <LL17VolumePhotonics>Fotônica</LL17VolumePhotonics>
+  <LL17VolumeAdvancedPhysics>Física nuclear</LL17VolumeAdvancedPhysics>
+  <LL17VolumeMolecularBiology>Microbiologia</LL17VolumeMolecularBiology>
+  <LL17VolumeNanotechnology>Nanomecânica</LL17VolumeNanotechnology>
+  <LL17VolumeHydrogeology>Hidrogeologia</LL17VolumeHydrogeology>
+  <LL17VolumeBasicMechanicAssembly>Reparo de veículos</LL17VolumeBasicMechanicAssembly>
+  <LL17VolumePowerArmor>Projeto de armaduras motorizadas</LL17VolumePowerArmor>
+  <LL17VolumeBionicsAssembly>Biônica</LL17VolumeBionicsAssembly>
+  <LL17VolumeSmithing>Ferraria</LL17VolumeSmithing>
+  <LL17VolumeGunsmithing>Armeiraria</LL17VolumeGunsmithing>
+  <LL17VolumeWoodworking>Carpintaria</LL17VolumeWoodworking>
+  <LL17VolumeStoneworking>Alvenaria</LL17VolumeStoneworking>
+  <LL17VolumeSculpting>Escultura</LL17VolumeSculpting>
+</LanguageData>

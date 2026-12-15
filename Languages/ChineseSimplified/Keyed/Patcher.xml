@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL-DisclaimerText>本编辑器可协助制作 Life Lessons 的兼容性补丁。使用前，请先了解如何手动编写和安装补丁、如何查找游戏日志，以及如何排查 XML 错误。</LL-DisclaimerText>
+  <LL-PatcherCapabilities1>编辑器可为其他模组生成 XML 补丁。为确保完整兼容，请检查配方、手术、物品、建筑、拆除、任务、工作源、研究及背景故事。</LL-PatcherCapabilities1>
+  <LL-Rewards>工作在每刻都会获得经验，而拆除则在完成时结算经验。默认每刻获得 0.03 点经验。如需修改此数值，请设置 progressGain。对于耗时较长的任务，请使用较小的数值。</LL-Rewards>
+  <LL-DeconRewards>拆除经验仅单次结算，请在 progressGain 中填写经验总量。对于灯具等简单物件，建议不超过掌握一项专长所需经验的 1/100；对于复杂的飞船模块，建议不超过 1/10。可同时赋予多个科目的经验。</LL-DeconRewards>
+  <LL-Requirements>制作或建造需要具备所列的全部专长。只需指定各分支的最高层级，请勿重复添加其前置条件。设为可选要求时，角色仍可进行工作，但会受到速度或质量惩罚。</LL-Requirements>
+  <LL-PatchingWorkgivers>可为工作源设置要求与经验。默认每刻获得 0.03 点经验，可通过 progressGain 修改该数值。知识不足时，上下文菜单会给出提示。针对整个工作源的要求可能会覆盖单个清单的条件，请仅将其用于通用限制（例如工作台的操作准入）。</LL-PatchingWorkgivers>
+  <LL-PatchingInteractions>编辑器不支持制作互动补丁，请参阅文档进行手动配置。</LL-PatchingInteractions>
+  <LL-PatchingResearch>研究仅可设置要求，通常适用各类科学学科、电子学与工程学。至少须有一名已指派的研究人员具备所列的全部专长。</LL-PatchingResearch>
+  <LL-PatchingRecipes>此处列出了显式定义的配方（包括手术）。如果配方是自动生成的，请直接修改对应物品。手术通常需要医学或仿生学专长，制作则通常需要工艺类专长。</LL-PatchingRecipes>
+  <LL-PatchingItems>大多数物品的配方会在游戏启动时自动生成，请直接修改物品本身。选择专长时，请参考其分配建议。</LL-PatchingItems>
+  <LL-PatchingHediffs>编辑器不支持制作健康状态补丁，请参阅文档进行手动配置。</LL-PatchingHediffs>
+  <LL-PatchingJobs>任务仅可设置经验，不支持为休息、阅读和娱乐活动设置要求。修改此类内容可能会导致其他模组运行异常。</LL-PatchingJobs>
+  <LL-PatchingBuildings>可为建筑设置要求，以及建造与拆除经验。拆除飞船模块可赋予造船学、机械学、电子学与工程学经验；对于简单物件和自建建筑，请适度分配经验。要求通常选自建筑与工程类学科。</LL-PatchingBuildings>
+  <LL-PatchingBackstories>创建角色时会同时计入童年与成年背景。未配置的背景故事不会提供专长。请结合角色的受教育程度与专业方向进行设置：部落童年通常适合语言和实用技艺，士兵适合急救，高深的科学知识则应留给专业人员。\n\n点击“添加条件”按钮可设置候选专长池、抽取次数与成功概率。每次判定成功，角色都会从列表中获得一项专长。点击条件即可对其进行修改。</LL-PatchingBackstories>
+  <LL-PatchOutput>文件保存在 %appdata%\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\DevOutput\LifeLessons。请将 Content 中的补丁移至 Life Lessons/Content/Mods，或放入您自己模组的加载文件夹中。请勿将游戏本体和扩展包的补丁放入该处。\n\n请将 LoadFoldersAddon.xml 中的条目添加到 LoadFolders.xml。新增的 ProficiencyDef 会使用 MayRequire 属性。系统会同时兼顾常规 packageId 及带有 _Steam 后缀的变体。发生继承时，两项定义均会被计入。</LL-PatchOutput>
+  <LL-PatcherCapabilities2>背景故事模板保存在模组设置中。搜索不区分大小写。“添加到已选”按钮会对当前可见的所有背景故事生效。按住标题即可拖动分类，且排序会自动保存。健康状态与互动仅供查看。对象栏目会显示所选模组的全部 ThingDef。</LL-PatcherCapabilities2>
+  <LL-LabelCapabilities>编辑器功能</LL-LabelCapabilities>
+  <LL-LabelCapabilities2>补丁编写建议</LL-LabelCapabilities2>
+  <LL-LabelRewards>经验</LL-LabelRewards>
+  <LL-LabelRequirements>要求</LL-LabelRequirements>
+  <LL-LabelSoftRequirements>非强制要求</LL-LabelSoftRequirements>
+  <LL-LabelDeconRewards>拆除经验</LL-LabelDeconRewards>
+  <LL-LabelWorkgivers>工作源</LL-LabelWorkgivers>
+  <LL-LabelInteractions>互动</LL-LabelInteractions>
+  <LL-LabelResearch>研究</LL-LabelResearch>
+  <LL-LabelRecipes>配方</LL-LabelRecipes>
+  <LL-LabelItems>物品</LL-LabelItems>
+  <LL-LabelHediffs>健康状态</LL-LabelHediffs>
+  <LL-LabelJobs>任务</LL-LabelJobs>
+  <LL-LabelBuildings>建筑</LL-LabelBuildings>
+  <LL-LabelBackstories>背景故事</LL-LabelBackstories>
+  <LL-LabelOutput>输出</LL-LabelOutput>
+  <LL-ResearchUnlockedDefs>解锁</LL-ResearchUnlockedDefs>
+  <LL-RequiredResearchBench>研究场所</LL-RequiredResearchBench>
+  <LL-Prerequisites>前置条件</LL-Prerequisites>
+  <LL-Ingredients>原料</LL-Ingredients>
+  <LL-RecipeUsers>制作场所</LL-RecipeUsers>
+  <LL-LabelProgressGain>经验获取</LL-LabelProgressGain>
+  <LL-LabelProgressMult>经验乘数</LL-LabelProgressMult>
+  <LL-LabelMaxQuality>品质上限</LL-LabelMaxQuality>
+  <LL-LabelWorkMult>速度乘数</LL-LabelWorkMult>
+  <LL-HasRecipe>有配方</LL-HasRecipe>
+  <LL-Deconstructible>可拆除</LL-Deconstructible>
+  <LL-LabelSelectMod>选择模组</LL-LabelSelectMod>
+  <LL-ThingComps>物体组件</LL-ThingComps>
+  <LL-SpawnCategories>生成类别</LL-SpawnCategories>
+  <LL-SkillChanges>技能增减</LL-SkillChanges>
+  <LL-ForcedTraits>技能增减</LL-ForcedTraits>
+  <LL-DisabledWork>禁用工作</LL-DisabledWork>
+  <LL-LabelCopyTip>复制专长</LL-LabelCopyTip>
+  <LL-LabelPasteTip>粘贴专长</LL-LabelPasteTip>
+  <LL-LabelCopyAllTip>将已复制的专长应用到所有已筛选的背景故事</LL-LabelCopyAllTip>
+  <LL-LabelSearchDesc>按描述搜索</LL-LabelSearchDesc>
+  <LL-LabelSearchProf>搜索专长</LL-LabelSearchProf>
+  <LL-LabelModFilter>按模组筛选</LL-LabelModFilter>
+  <LL-LabelNone>无</LL-LabelNone>
+  <LL-LabelApplyFilters>筛选</LL-LabelApplyFilters>
+  <LL-FilterByDefNames>按 defName</LL-FilterByDefNames>
+  <LL-FilterByLabels>按名称</LL-FilterByLabels>
+  <LL-FilterByDescription>按描述</LL-FilterByDescription>
+  <LL-FilterByTitle>按背景故事名称</LL-FilterByTitle>
+  <LL-FilterBySpawnCategory>按背景故事类别</LL-FilterBySpawnCategory>
+  <LL-LabelAll>全部</LL-LabelAll>
+  <LL-LabelHelp>帮助</LL-LabelHelp>
+  <LL-PatchTool>补丁编辑器</LL-PatchTool>
+  <LL-Hide>隐藏</LL-Hide>
+  <LL-Show>显示</LL-Show>
+  <LL-Patched>有补丁</LL-Patched>
+  <LL-ButtonReward>经验</LL-ButtonReward>
+  <LL-ButtonRequire>需求</LL-ButtonRequire>
+  <LL-ButtonDeconReward>拆除</LL-ButtonDeconReward>
+  <LL-ButtonAdd>添加</LL-ButtonAdd>
+  <LL-ButtonAddFiltered>添加到已筛选项</LL-ButtonAddFiltered>
+  <LL-ButtonAddConditional>添加条件</LL-ButtonAddConditional>
+  <LL-ButtonAddTemplate>添加模板</LL-ButtonAddTemplate>
+  <LL-Conditional>条件</LL-Conditional>
+  <LL-ConditionalRolls>尝试次数</LL-ConditionalRolls>
+  <LL-ConditionalChance>每次尝试概率（%）</LL-ConditionalChance>
+  <LL-NewTemplateLabel>新建模板</LL-NewTemplateLabel>
+  <LL-ApplyTemplate>应用</LL-ApplyTemplate>
+  <LL-ReportActivityXp>练习经验</LL-ReportActivityXp>
+  <LL-ReportsLabel>报告</LL-ReportsLabel>
+</LanguageData>

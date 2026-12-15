@@ -1,0 +1,199 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LL17Tree_ProficiencyCategory_Medical_label>Медицина</LL17Tree_ProficiencyCategory_Medical_label>
+  <LL17Tree_ProficiencyCategory_PlantCare_label>Рослинництво</LL17Tree_ProficiencyCategory_PlantCare_label>
+  <LL17Tree_ProficiencyCategory_Cooking_label>Основи кулінарії</LL17Tree_ProficiencyCategory_Cooking_label>
+  <LL17Tree_ProficiencyCategory_CookingAdvanced_label>Кулінарна майстерність</LL17Tree_ProficiencyCategory_CookingAdvanced_label>
+  <LL17Tree_ProficiencyCategory_FabricationAdvanced_label>Складне виробництво</LL17Tree_ProficiencyCategory_FabricationAdvanced_label>
+  <LL17Tree_ProficiencyCategory_Knowledge_label>Загальні знання</LL17Tree_ProficiencyCategory_Knowledge_label>
+  <LL17Tree_ProficiencyCategory_KnowledgePhysics_label>Фізика</LL17Tree_ProficiencyCategory_KnowledgePhysics_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_label>Екзотична фізика</LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistry_label>Хімія</LL17Tree_ProficiencyCategory_KnowledgeChemistry_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_label>Поглиблена хімія</LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeology_label>Геологія</LL17Tree_ProficiencyCategory_KnowledgeGeology_label>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_label>Поглиблена геологія</LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_label>
+  <LL17Tree_ProficiencyCategory_Medical_description>Лікування, хірургія та інші медичні процедури.</LL17Tree_ProficiencyCategory_Medical_description>
+  <LL17Tree_ProficiencyCategory_PlantCare_description>Вирощування рослин і догляд за ними.</LL17Tree_ProficiencyCategory_PlantCare_description>
+  <LL17Tree_ProficiencyCategory_Cooking_description>Основні способи приготування їжі.</LL17Tree_ProficiencyCategory_Cooking_description>
+  <LL17Tree_ProficiencyCategory_CookingAdvanced_description>Складні кулінарні прийоми.</LL17Tree_ProficiencyCategory_CookingAdvanced_description>
+  <LL17Tree_ProficiencyCategory_FabricationAdvanced_description>Використання складних верстатів та інструментів для виготовлення виробів.</LL17Tree_ProficiencyCategory_FabricationAdvanced_description>
+  <LL17Tree_ProficiencyCategory_Knowledge_description>Теоретичні знання про історію та науку.</LL17Tree_ProficiencyCategory_Knowledge_description>
+  <LL17Tree_ProficiencyCategory_KnowledgePhysics_description>Теорія фізичних явищ.</LL17Tree_ProficiencyCategory_KnowledgePhysics_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_description>Теорія незвичайних фізичних процесів.</LL17Tree_ProficiencyCategory_KnowledgeExoticPhysics_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistry_description>Основи хімії речовин і реакцій.</LL17Tree_ProficiencyCategory_KnowledgeChemistry_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_description>Спеціальні розділи хімії.</LL17Tree_ProficiencyCategory_KnowledgeChemistryAdvanced_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeology_description>Знання про гірські породи та мінерали.</LL17Tree_ProficiencyCategory_KnowledgeGeology_description>
+  <LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_description>Спеціальні розділи геології.</LL17Tree_ProficiencyCategory_KnowledgeGeologyAdvanced_description>
+  <LL17Tree_BasicMathematics_label>Основи математики</LL17Tree_BasicMathematics_label>
+  <LL17Tree_Construction_label>Будівництво</LL17Tree_Construction_label>
+  <LL17Tree_AdvancedMathematics_label>Вища математика</LL17Tree_AdvancedMathematics_label>
+  <LL17Tree_AdvancedConstruction_label>Складне будівництво</LL17Tree_AdvancedConstruction_label>
+  <LL17Tree_ShipBuilding_label>Кораблебудування</LL17Tree_ShipBuilding_label>
+  <LL17Tree_BasicScience_label>Основи природничих наук</LL17Tree_BasicScience_label>
+  <LL17Tree_AdvancedScience_label>Поглиблені природничі науки</LL17Tree_AdvancedScience_label>
+  <LL17Tree_Astronomy_label>Астрономія</LL17Tree_Astronomy_label>
+  <LL17Tree_Chemistry_label>Основи хімії</LL17Tree_Chemistry_label>
+  <LL17Tree_MedicinalChemistry_label>Медична хімія</LL17Tree_MedicinalChemistry_label>
+  <LL17Tree_BasicPsychochemistry_label>Основи психохімії</LL17Tree_BasicPsychochemistry_label>
+  <LL17Tree_EnvironmentalChemistry_label>Хімія довкілля</LL17Tree_EnvironmentalChemistry_label>
+  <LL17Tree_MaterialsChemistry_label>Хімія матеріалів</LL17Tree_MaterialsChemistry_label>
+  <LL17Tree_Geology_label>Основи геології</LL17Tree_Geology_label>
+  <LL17Tree_SoilScience_label>Ґрунтознавство</LL17Tree_SoilScience_label>
+  <LL17Tree_AdvancedGeology_label>Поглиблена геологія</LL17Tree_AdvancedGeology_label>
+  <LL17Tree_Geochemistry_label>Геохімія</LL17Tree_Geochemistry_label>
+  <LL17Tree_PetroleumGeology_label>Геологія нафти й газу</LL17Tree_PetroleumGeology_label>
+  <LL17Tree_AdvancedChemistry_label>Поглиблена хімія</LL17Tree_AdvancedChemistry_label>
+  <LL17Tree_PharmaceuticalChemistry_label>Фармацевтична хімія</LL17Tree_PharmaceuticalChemistry_label>
+  <LL17Tree_PsychochemistryAdvanced_label>Поглиблена психохімія</LL17Tree_PsychochemistryAdvanced_label>
+  <LL17Tree_Agrochemistry_label>Агрохімія</LL17Tree_Agrochemistry_label>
+  <LL17Tree_IndustrialChemistry_label>Промислова хімія</LL17Tree_IndustrialChemistry_label>
+  <LL17Tree_Petrochemistry_label>Нафтохімія</LL17Tree_Petrochemistry_label>
+  <LL17Tree_PolymerChemistry_label>Хімія полімерів</LL17Tree_PolymerChemistry_label>
+  <LL17Tree_Biology_label>Поглиблена біологія</LL17Tree_Biology_label>
+  <LL17Tree_Hydroponics_label>Гідропоніка</LL17Tree_Hydroponics_label>
+  <LL17Tree_FirstAid_label>Перша допомога</LL17Tree_FirstAid_label>
+  <LL17Tree_AdvancedFirstAid_label>Поглиблена перша допомога</LL17Tree_AdvancedFirstAid_label>
+  <LL17Tree_Medical_label>Клінічна медицина</LL17Tree_Medical_label>
+  <LL17Tree_TransplantSurgery_label>Трансплантологія</LL17Tree_TransplantSurgery_label>
+  <LL17Tree_TraumaSurgery_label>Травматологія</LL17Tree_TraumaSurgery_label>
+  <LL17Tree_PlasticSurgery_label>Пластична хірургія</LL17Tree_PlasticSurgery_label>
+  <LL17Tree_GeneralSurgery_label>Загальна хірургія</LL17Tree_GeneralSurgery_label>
+  <LL17Tree_Orthopedics_label>Ортопедія</LL17Tree_Orthopedics_label>
+  <LL17Tree_Neurosurgery_label>Нейрохірургія</LL17Tree_Neurosurgery_label>
+  <LL17Tree_CardiothoracicSurgery_label>Серцево-торакальна хірургія</LL17Tree_CardiothoracicSurgery_label>
+  <LL17Tree_PlantCare_label>Догляд за рослинами</LL17Tree_PlantCare_label>
+  <LL17Tree_Forestry_label>Лісівництво</LL17Tree_Forestry_label>
+  <LL17Tree_Ecology_label>Екологія</LL17Tree_Ecology_label>
+  <LL17Tree_Cultivation_label>Землеробство</LL17Tree_Cultivation_label>
+  <LL17Tree_Fertilization_label>Удобрення ґрунту</LL17Tree_Fertilization_label>
+  <LL17Tree_BasicFabrication_label>Основи ремесла</LL17Tree_BasicFabrication_label>
+  <LL17Tree_Smithing_label>Ковальство</LL17Tree_Smithing_label>
+  <LL17Tree_ArmorSmith_label>Виготовлення обладунків</LL17Tree_ArmorSmith_label>
+  <LL17Tree_Labourer_label>Ручна праця</LL17Tree_Labourer_label>
+  <LL17Tree_Artisan_label>Художні ремесла</LL17Tree_Artisan_label>
+  <LL17Tree_Glassworking_label>Склярство</LL17Tree_Glassworking_label>
+  <LL17Tree_Mechanics_label>Механіка</LL17Tree_Mechanics_label>
+  <LL17Tree_AdvancedFabrication_label>Складне виробництво</LL17Tree_AdvancedFabrication_label>
+  <LL17Tree_PowerarmorAssembly_label>Складання силової броні</LL17Tree_PowerarmorAssembly_label>
+  <LL17Tree_LaserManipulation_label>Лазерні технології</LL17Tree_LaserManipulation_label>
+  <LL17Tree_PlasmaManipulation_label>Плазмові технології</LL17Tree_PlasmaManipulation_label>
+  <LL17Tree_Physics_label>Фізика</LL17Tree_Physics_label>
+  <LL17Tree_Biosynthesis_label>Біосинтез</LL17Tree_Biosynthesis_label>
+  <LL17Tree_Bioelectronics_label>Біоелектроніка</LL17Tree_Bioelectronics_label>
+  <LL17Tree_Robotics_label>Робототехніка</LL17Tree_Robotics_label>
+  <LL17Tree_Fusion_label>Термоядерний синтез</LL17Tree_Fusion_label>
+  <LL17Tree_Nuclear_label>Ядерний поділ</LL17Tree_Nuclear_label>
+  <LL17Tree_Electromagnetism_label>Електромагнетизм</LL17Tree_Electromagnetism_label>
+  <LL17Tree_Wavelengths_label>Хвильова фізика</LL17Tree_Wavelengths_label>
+  <LL17Tree_Engineering_label>Інженерія</LL17Tree_Engineering_label>
+  <LL17Tree_Cooking_label>Кулінарія</LL17Tree_Cooking_label>
+  <LL17Tree_Grilling_label>Готування на грилі</LL17Tree_Grilling_label>
+  <LL17Tree_Roasting_label>Запікання</LL17Tree_Roasting_label>
+  <LL17Tree_Baking_label>Випікання</LL17Tree_Baking_label>
+  <LL17Tree_Boiling_label>Варіння</LL17Tree_Boiling_label>
+  <LL17Tree_Brewing_label>Приготування напоїв</LL17Tree_Brewing_label>
+  <LL17Tree_Stew_label>Тушкування</LL17Tree_Stew_label>
+  <LL17Tree_PanFrying_label>Смаження на пательні</LL17Tree_PanFrying_label>
+  <LL17Tree_Searing_label>Обсмажування до скоринки</LL17Tree_Searing_label>
+  <LL17Tree_Simmering_label>Томління</LL17Tree_Simmering_label>
+  <LL17Tree_SkilledCooking_label>Кулінарна майстерність</LL17Tree_SkilledCooking_label>
+  <LL17Tree_StirFrying_label>Швидке смаження з помішуванням</LL17Tree_StirFrying_label>
+  <LL17Tree_Sauteing_label>Пасерування</LL17Tree_Sauteing_label>
+  <LL17Tree_Braising_label>Тушкування після обсмаження</LL17Tree_Braising_label>
+  <LL17Tree_Basting_label>Поливання соком під час запікання</LL17Tree_Basting_label>
+  <LL17Tree_Poaching_label>Припускання</LL17Tree_Poaching_label>
+  <LL17Tree_SousVide_label>Су-від</LL17Tree_SousVide_label>
+  <LL17Tree_PressureCooking_label>Готування під тиском</LL17Tree_PressureCooking_label>
+  <LL17Tree_Fermentation_label>Ферментація</LL17Tree_Fermentation_label>
+  <LL17Tree_CheeseMaking_label>Сироваріння</LL17Tree_CheeseMaking_label>
+  <LL17Tree_DeepFrying_label>Смаження у фритюрі</LL17Tree_DeepFrying_label>
+  <LL17Tree_Caramelization_label>Карамелізація</LL17Tree_Caramelization_label>
+  <LL17Tree_Bionics_label>Біоніка</LL17Tree_Bionics_label>
+  <LL17Tree_BasicMathematics_description>Володіння лічбою та простими математичними операціями.</LL17Tree_BasicMathematics_description>
+  <LL17Tree_Construction_description>Виготовлення меблів і зведення простих споруд.</LL17Tree_Construction_description>
+  <LL17Tree_AdvancedMathematics_description>Застосування складних математичних методів для розв'язання прикладних задач.</LL17Tree_AdvancedMathematics_description>
+  <LL17Tree_AdvancedConstruction_description>Зведення складних споруд і монтаж механізмів.</LL17Tree_AdvancedConstruction_description>
+  <LL17Tree_ShipBuilding_description>Проєктування та складання модулів космічних кораблів.</LL17Tree_ShipBuilding_description>
+  <LL17Tree_BasicScience_description>Знання наукового методу та основ проведення досліджень.</LL17Tree_BasicScience_description>
+  <LL17Tree_AdvancedScience_description>Розуміння складних наукових методів і процесів.</LL17Tree_AdvancedScience_description>
+  <LL17Tree_Astronomy_description>Вивчення властивостей та взаємодії небесних тіл.</LL17Tree_Astronomy_description>
+  <LL17Tree_Chemistry_description>Знання простих хімічних реакцій та сумішей.</LL17Tree_Chemistry_description>
+  <LL17Tree_MedicinalChemistry_description>Виготовлення лікарських засобів із доступної сировини.</LL17Tree_MedicinalChemistry_description>
+  <LL17Tree_BasicPsychochemistry_description>Отримання простих психоактивних речовин.</LL17Tree_BasicPsychochemistry_description>
+  <LL17Tree_EnvironmentalChemistry_description>Розуміння того, як хімічні речовини впливають на довкілля.</LL17Tree_EnvironmentalChemistry_description>
+  <LL17Tree_MaterialsChemistry_description>Знання хімічних властивостей сировини та способів отримання матеріалів.</LL17Tree_MaterialsChemistry_description>
+  <LL17Tree_Geology_description>Уміння розпізнавати поширені мінерали та гірські породи.</LL17Tree_Geology_description>
+  <LL17Tree_SoilScience_description>Знання ґрунтів і природних ресурсів поверхневого шару землі.</LL17Tree_SoilScience_description>
+  <LL17Tree_AdvancedGeology_description>Вивчення рідкісних мінералів і складних геологічних утворень.</LL17Tree_AdvancedGeology_description>
+  <LL17Tree_Geochemistry_description>Вивчення хімічного складу гірських порід і розподілу елементів.</LL17Tree_Geochemistry_description>
+  <LL17Tree_PetroleumGeology_description>Знання процесів утворення, накопичення та переміщення вуглеводнів.</LL17Tree_PetroleumGeology_description>
+  <LL17Tree_AdvancedChemistry_description>Робота зі складними хімічними реакціями та сумішами.</LL17Tree_AdvancedChemistry_description>
+  <LL17Tree_PharmaceuticalChemistry_description>Знання властивостей та способів отримання складних лікарських речовин.</LL17Tree_PharmaceuticalChemistry_description>
+  <LL17Tree_PsychochemistryAdvanced_description>Вивчення впливу хімічних речовин на психіку та поведінку.</LL17Tree_PsychochemistryAdvanced_description>
+  <LL17Tree_Agrochemistry_description>Застосування добрив, засобів захисту рослин та інших речовин у сільському господарстві.</LL17Tree_Agrochemistry_description>
+  <LL17Tree_IndustrialChemistry_description>Переробка сировини хімічними та фізичними методами у промислових масштабах.</LL17Tree_IndustrialChemistry_description>
+  <LL17Tree_Petrochemistry_description>Отримання хімічних продуктів із нафти й газу.</LL17Tree_Petrochemistry_description>
+  <LL17Tree_PolymerChemistry_description>Вивчення будови, синтезу та властивостей полімерів.</LL17Tree_PolymerChemistry_description>
+  <LL17Tree_Biology_description>Знання анатомії та складних процесів у живих організмах.</LL17Tree_Biology_description>
+  <LL17Tree_Hydroponics_description>Вирощування харчових і лікарських рослин без ґрунту.</LL17Tree_Hydroponics_description>
+  <LL17Tree_FirstAid_description>Уміння надати базову допомогу в разі загрози життю.</LL17Tree_FirstAid_description>
+  <LL17Tree_AdvancedFirstAid_description>Володіння складнішими прийомами екстреної допомоги.</LL17Tree_AdvancedFirstAid_description>
+  <LL17Tree_Medical_description>Глибоке знання анатомії, діагностики та методів лікування.</LL17Tree_Medical_description>
+  <LL17Tree_TransplantSurgery_description>Пересадка органів від донора до реципієнта.</LL17Tree_TransplantSurgery_description>
+  <LL17Tree_TraumaSurgery_description>Невідкладна хірургічна допомога в разі тяжких травм.</LL17Tree_TraumaSurgery_description>
+  <LL17Tree_PlasticSurgery_description>Відновлення та зміна форми тканин і частин тіла.</LL17Tree_PlasticSurgery_description>
+  <LL17Tree_GeneralSurgery_description>Проведення поширених хірургічних операцій.</LL17Tree_GeneralSurgery_description>
+  <LL17Tree_Orthopedics_description>Лікування захворювань і травм опорно-рухової системи.</LL17Tree_Orthopedics_description>
+  <LL17Tree_Neurosurgery_description>Хірургічне лікування головного мозку та нервової системи.</LL17Tree_Neurosurgery_description>
+  <LL17Tree_CardiothoracicSurgery_description>Операції на серці та інших органах грудної клітки.</LL17Tree_CardiothoracicSurgery_description>
+  <LL17Tree_PlantCare_description>Знання основ життя рослин і тварин та правил догляду за ними.</LL17Tree_PlantCare_description>
+  <LL17Tree_Forestry_description>Заготівля деревини та догляд за лісом.</LL17Tree_Forestry_description>
+  <LL17Tree_Ecology_description>Розуміння зв'язків тварин з іншими організмами та довкіллям.</LL17Tree_Ecology_description>
+  <LL17Tree_Cultivation_description>Підготовка ґрунту, сівба та вирощування культур.</LL17Tree_Cultivation_description>
+  <LL17Tree_Fertilization_description>Приготування та застосування добрив з урахуванням їхнього впливу на ґрунт і врожай.</LL17Tree_Fertilization_description>
+  <LL17Tree_BasicFabrication_description>Робота з ручними інструментами та простими верстатами.</LL17Tree_BasicFabrication_description>
+  <LL17Tree_Smithing_description>Кування та обробка металу для виготовлення корисних виробів.</LL17Tree_Smithing_description>
+  <LL17Tree_ArmorSmith_description>Виготовлення захисного спорядження.</LL17Tree_ArmorSmith_description>
+  <LL17Tree_Labourer_description>Виконання повторюваних операцій, що потребують сили й точності.</LL17Tree_Labourer_description>
+  <LL17Tree_Artisan_description>Виготовлення виробів із дрібними деталями, яке потребує акуратності.</LL17Tree_Artisan_description>
+  <LL17Tree_Glassworking_description>Варіння скла та надання йому потрібної форми.</LL17Tree_Glassworking_description>
+  <LL17Tree_Mechanics_description>Розуміння будови механізмів, їхнього складання та обслуговування.</LL17Tree_Mechanics_description>
+  <LL17Tree_AdvancedFabrication_description>Виготовлення складних виробів за допомогою спеціалізованого обладнання.</LL17Tree_AdvancedFabrication_description>
+  <LL17Tree_PowerarmorAssembly_description>Складання броні із силовими приводами.</LL17Tree_PowerarmorAssembly_description>
+  <LL17Tree_LaserManipulation_description>Виготовлення лазерних пристроїв та їхніх компонентів.</LL17Tree_LaserManipulation_description>
+  <LL17Tree_PlasmaManipulation_description>Виготовлення пристроїв, що використовують плазму.</LL17Tree_PlasmaManipulation_description>
+  <LL17Tree_Physics_description>Вивчення властивостей матерії та фізичних взаємодій.</LL17Tree_Physics_description>
+  <LL17Tree_Biosynthesis_description>Розуміння того, як живі організми синтезують речовини.</LL17Tree_Biosynthesis_description>
+  <LL17Tree_Bioelectronics_description>Вивчення взаємодії електроніки із живими тканинами.</LL17Tree_Bioelectronics_description>
+  <LL17Tree_Robotics_description>Проєктування та створення роботів.</LL17Tree_Robotics_description>
+  <LL17Tree_Fusion_description>Знання процесів злиття атомних ядер.</LL17Tree_Fusion_description>
+  <LL17Tree_Nuclear_description>Знання процесів поділу атомних ядер.</LL17Tree_Nuclear_description>
+  <LL17Tree_Electromagnetism_description>Вивчення зв'язку електричних і магнітних явищ.</LL17Tree_Electromagnetism_description>
+  <LL17Tree_Wavelengths_description>Знання властивостей хвиль і значення довжини хвилі.</LL17Tree_Wavelengths_description>
+  <LL17Tree_Engineering_description>Проєктування та створення складних механічних і електричних систем.</LL17Tree_Engineering_description>
+  <LL17Tree_Cooking_description>Основи приготування їжі та безпечного поводження з продуктами.</LL17Tree_Cooking_description>
+  <LL17Tree_Grilling_description>Приготування продуктів на решітці над джерелом жару.</LL17Tree_Grilling_description>
+  <LL17Tree_Roasting_description>Приготування страв сухим жаром у печі.</LL17Tree_Roasting_description>
+  <LL17Tree_Baking_description>Приготування хліба та інших виробів із тіста.</LL17Tree_Baking_description>
+  <LL17Tree_Boiling_description>Приготування продуктів у киплячій рідині.</LL17Tree_Boiling_description>
+  <LL17Tree_Brewing_description>Приготування напоїв із різноманітної сировини.</LL17Tree_Brewing_description>
+  <LL17Tree_Stew_description>Тривале приготування продуктів у невеликій кількості рідини.</LL17Tree_Stew_description>
+  <LL17Tree_PanFrying_description>Обсмажування продуктів на сковороді з невеликою кількістю жиру.</LL17Tree_PanFrying_description>
+  <LL17Tree_Searing_description>Обсмажування поверхні продукту на сильному вогні до утворення скоринки.</LL17Tree_Searing_description>
+  <LL17Tree_Simmering_description>Повільне приготування на слабкому вогні.</LL17Tree_Simmering_description>
+  <LL17Tree_SkilledCooking_description>Організація роботи на кухні та приготування складних страв.</LL17Tree_SkilledCooking_description>
+  <LL17Tree_StirFrying_description>Швидке смаження дрібно нарізаних продуктів за постійного перемішування.</LL17Tree_StirFrying_description>
+  <LL17Tree_Sauteing_description>М'яке обсмажування продуктів у жирі.</LL17Tree_Sauteing_description>
+  <LL17Tree_Braising_description>Поєднання попереднього обсмажування з повільним тушкуванням під кришкою.</LL17Tree_Braising_description>
+  <LL17Tree_Basting_description>Поливання страви соком, жиром або соусом під час приготування.</LL17Tree_Basting_description>
+  <LL17Tree_Poaching_description>Делікатне приготування в рідині без бурхливого кипіння.</LL17Tree_Poaching_description>
+  <LL17Tree_SousVide_description>Приготування продуктів у герметичній упаковці за точно заданої температури.</LL17Tree_SousVide_description>
+  <LL17Tree_PressureCooking_description>Приготування страв під підвищеним тиском.</LL17Tree_PressureCooking_description>
+  <LL17Tree_Fermentation_description>Використання мікроорганізмів для перетворення продуктів.</LL17Tree_Fermentation_description>
+  <LL17Tree_CheeseMaking_description>Приготування та дозрівання сиру.</LL17Tree_CheeseMaking_description>
+  <LL17Tree_DeepFrying_description>Обсмажування продуктів із повним зануренням у гарячий жир.</LL17Tree_DeepFrying_description>
+  <LL17Tree_Caramelization_description>Нагрівання цукрів до утворення карамелі.</LL17Tree_Caramelization_description>
+  <LL17Tree_Bionics_description>Проєктування та встановлення біомеханічних частин тіла.</LL17Tree_Bionics_description>
+  <LL17Tree_WoodWorking_label>Деревообробка</LL17Tree_WoodWorking_label>
+  <LL17Tree_WoodWorking_description>Уміння користуватися інструментами для обробки деревини.</LL17Tree_WoodWorking_description>
+</LanguageData>

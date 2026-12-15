@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LetterLabelTendingFailed>治疗失误：{PATIENT_labelShort}</LetterLabelTendingFailed>
+  <MessageTendingFailed>{TENDER_labelShort}在缺乏必要专业训练的情况下贸然施治，结果{TENDER_pronoun}不仅没能帮上忙，反而造成了更多伤害。患者：{PATIENT_labelShort}。缺少专长：{2}。</MessageTendingFailed>
+  <UnqualifiedResearch>没有合适的研究人员</UnqualifiedResearch>
+  <UnqualifiedResearchDesc>已指派的研究人员中，无人具备所选项目要求的全部知识。</UnqualifiedResearchDesc>
+  <UnqualifiedBuild>没有合适的建造者</UnqualifiedBuild>
+  <UnqualifiedBuildDesc>殖民地中无人具备按这些蓝图施工所需的知识。</UnqualifiedBuildDesc>
+  <UnqualifiedDoctors>没有合格的医生</UnqualifiedDoctors>
+  <UnqualifiedDoctorsDesc>有殖民者、访客或囚犯需要治疗，但殖民地中没有具备相应知识的医生。\n\n可在殖民者的“健康”标签页中启用“治疗所有人”，使其在缺乏专业训练的情况下也尝试施治。\n\n这可能会导致患者状况严重恶化。</UnqualifiedDoctorsDesc>
+</LanguageData>

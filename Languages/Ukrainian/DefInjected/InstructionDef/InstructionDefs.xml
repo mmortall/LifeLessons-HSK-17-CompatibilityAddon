@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLTCreateLessonPlan.text>Тут можна складати плани занять і розклади. У плані вказують предмети, учнів і вчителя. Натисніть «+» на лівій панелі, щоб створити план.</LLTCreateLessonPlan.text>
+  <LLTAssignProfToPlan.text>Натисніть на компетенцію ліворуч, щоб додати її до плану. Навівши на неї вказівник, ви побачите, хто вже опанував предмет і в кого достатньо базових знань для навчання.</LLTAssignProfToPlan.text>
+  <LLTProfEffectivenessReview.text>Досвід за урок ділиться між усіма предметами. Що їх більше, то менше досвіду припадає на кожен. Наведіть вказівник на відсоток ефективності, щоб побачити подробиці.</LLTProfEffectivenessReview.text>
+  <LLTAddStudent.text>Учні отримують досвід із кожного предмета заняття. Перетягніть поселенця на панель учнів.</LLTAddStudent.text>
+  <LLTAddTeacher.text>Учитель повинен знати предмет, який викладає. Що вищий його інтелект, то більше досвіду учні отримують за годину. Перетягніть поселенця на панель учителя.</LLTAddTeacher.text>
+  <LLTCreateSchedule.text>Тепер укажіть, коли поселенцям збиратися на урок. Натисніть «+» на центральній панелі, щоб створити розклад.</LLTCreateSchedule.text>
+  <LLTAssignHour.text>Розклад складається на сезон із 15 днів. Сусідні години з одним планом утворюють безперервне заняття. Виділяйте по 2–3 години, щоб учні встигли дійти до класу. Залишайте перерви на 1–2 години. Виберіть план у центрі й натисніть на потрібну годину.</LLTAssignHour.text>
+  <LLTBulkAssign.text>Натисніть на назву дня ліворуч або на годину вгорі, щоб заповнити одразу весь рядок або стовпець.</LLTBulkAssign.text>
+  <LLTEnd.text>Виберіть на мапі вчительський стіл або місце для занять і призначте розклад. Навчання потребує часу. Іноді простіше знайти готового фахівця. Закрийте вікно, щоб завершити навчання.</LLTEnd.text>
+  <LLTCreateLessonPlan.rejectInputMessage>Спочатку створіть план заняття.</LLTCreateLessonPlan.rejectInputMessage>
+  <LLTAssignProfToPlan.rejectInputMessage>Натисніть на компетенцію, щоб додати її до плану.</LLTAssignProfToPlan.rejectInputMessage>
+  <LLTProfEffectivenessReview.rejectInputMessage>Наведіть вказівник на відсоток ефективності.</LLTProfEffectivenessReview.rejectInputMessage>
+  <LLTAddStudent.rejectInputMessage>Додайте учня до плану заняття.</LLTAddStudent.rejectInputMessage>
+  <LLTAddTeacher.rejectInputMessage>Призначте вчителя.</LLTAddTeacher.rejectInputMessage>
+  <LLTCreateSchedule.rejectInputMessage>Створіть розклад.</LLTCreateSchedule.rejectInputMessage>
+  <LLTAssignHour.rejectInputMessage>Виберіть план і призначте його на потрібну годину.</LLTAssignHour.rejectInputMessage>
+  <LLTBulkAssign.rejectInputMessage>Натисніть на заголовок рядка або стовпця розкладу.</LLTBulkAssign.rejectInputMessage>
+  <LLTEnd.rejectInputMessage>Натисніть Esc для виходу.</LLTEnd.rejectInputMessage>
+</LanguageData>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLReadTextbookBase.label>교재 읽기</LLReadTextbookBase.label>
+  <LLBrainstorm.label>아이디어 탐색</LLBrainstorm.label>
+  <LLAnalyzeWriting.label>언어 학습</LLAnalyzeWriting.label>
+  <LLDocument.label>기록 작성</LLDocument.label>
+  <LLDraft.label>설계도 작성</LLDraft.label>
+  <LLCountsAndMeasures.label>계산과 측정</LLCountsAndMeasures.label>
+  <LLRigorization.label>이론 보완</LLRigorization.label>
+  <LLDissectCritterCorpse.label>동물 해부</LLDissectCritterCorpse.label>
+  <LLDissectHumanCorpse.label>인체 해부학 연구</LLDissectHumanCorpse.label>
+  <LLBionicsExamineCorpse.label>신경계 연구</LLBionicsExamineCorpse.label>
+  <LLAnalyzePlantBiomatter.label>원자재 생물학적 분석</LLAnalyzePlantBiomatter.label>
+  <LLAnalyzePlantBiomatterChemistry.label>원료 화학 분석</LLAnalyzePlantBiomatterChemistry.label>
+  <LLTinkerWithComponents.label>전자 장치 실험</LLTinkerWithComponents.label>
+  <LLTinkerWithAdvancedComponents.label>조립체 구조 연구</LLTinkerWithAdvancedComponents.label>
+  <LLTinkerWithMechanisms.label>기계 장치 실험</LLTinkerWithMechanisms.label>
+  <LLAnalyzeConstruction.label>구조물 연구</LLAnalyzeConstruction.label>
+  <LLAnalyzeGadget.label>물품 연구</LLAnalyzeGadget.label>
+  <LLReverseEngineerGadget.label>물품 분석</LLReverseEngineerGadget.label>
+  <LLAnalyzeDrugs.label>약물 분석</LLAnalyzeDrugs.label>
+  <LLTestExperimentationProcess.label>실험 방법 검증</LLTestExperimentationProcess.label>
+  <LLChemistryExperimentation.label>화학 실험</LLChemistryExperimentation.label>
+  <LLAnalyzeConstellations.label>성도 작성</LLAnalyzeConstellations.label>
+  <LLAnalyzeGeyser.label>간헐천 연구</LLAnalyzeGeyser.label>
+  <LLAnalyzeFormation.label>암석 및 광물 연구</LLAnalyzeFormation.label>
+  <LLAnalyzeBionics.label>보철물 연구</LLAnalyzeBionics.label>
+  <LLReverseEngineerBionics.label>보철물 분해</LLReverseEngineerBionics.label>
+  <LLReadTextbookBase.description>교과서를 읽고 검증된 지식을 활용합니다. 하루가 끝날 때까지 모든 종류의 학습 속도가 크게 빨라집니다.</LLReadTextbookBase.description>
+  <LLBrainstorm.description>문제를 숙고하고 새로운 아이디어를 찾아 주제를 더 깊이 이해합니다.</LLBrainstorm.description>
+  <LLAnalyzeWriting.description>작성된 글의 예시를 학습하고 글쓰기를 연습합니다.</LLAnalyzeWriting.description>
+  <LLDocument.description>연구 결과를 기록하고 메모와 문서를 정리합니다.</LLDocument.description>
+  <LLDraft.description>기계 장치, 전력망 또는 기타 복잡한 시스템의 설계도를 작성합니다.</LLDraft.description>
+  <LLCountsAndMeasures.description>계산과 측정의 원리를 이해하고 표기 체계를 고안합니다.</LLCountsAndMeasures.description>
+  <LLRigorization.description>'{proficiencyAdjective}' 주제의 개념들에 관한 정리의 진술을 명확히 다듬고 엄밀한 표기법을 도입합니다.</LLRigorization.description>
+  <LLDissectCritterCorpse.description>동물과 곤충을 해부하여 신체 구조와 생명 활동을 연구합니다.</LLDissectCritterCorpse.description>
+  <LLDissectHumanCorpse.description>인간 및 기타 인간형 생명체의 시신을 해부하여 해부학적 구조와 생명 활동을 연구합니다.</LLDissectHumanCorpse.description>
+  <LLBionicsExamineCorpse.description>해부를 통해 인공 신체 부위를 신경계에 연결할 가능성을 연구합니다.</LLBionicsExamineCorpse.description>
+  <LLAnalyzePlantBiomatter.description>식물성 원료의 생물학적 특성을 조사하여 기록합니다.</LLAnalyzePlantBiomatter.description>
+  <LLAnalyzePlantBiomatterChemistry.description>식물성 원료의 화학적 특성을 조사하여 기록합니다.</LLAnalyzePlantBiomatterChemistry.description>
+  <LLTinkerWithComponents.description>전자 부품과 회로를 이용해 실험을 진행합니다.</LLTinkerWithComponents.description>
+  <LLTinkerWithAdvancedComponents.description>전자 조립체와 회로의 구조를 연구합니다.</LLTinkerWithAdvancedComponents.description>
+  <LLTinkerWithMechanisms.description>기계 부품과 조립체를 이용해 실험을 진행합니다.</LLTinkerWithMechanisms.description>
+  <LLAnalyzeConstruction.description>구조물을 손상하지 않고 그 특성을 조사하여 기록합니다.</LLAnalyzeConstruction.description>
+  <LLAnalyzeGadget.description>물품 자체를 보존한 채 그 구조를 연구하고 결과를 기록합니다.</LLAnalyzeGadget.description>
+  <LLReverseEngineerGadget.description>물품을 손상하지 않고 그 특성을 파악하여 기록합니다.</LLReverseEngineerGadget.description>
+  <LLAnalyzeDrugs.description>다양한 약물의 화학 조성을 파악합니다.</LLAnalyzeDrugs.description>
+  <LLTestExperimentationProcess.description>제시된 진행 절차를 점검하고 실험 방법의 오류를 찾아냅니다.</LLTestExperimentationProcess.description>
+  <LLChemistryExperimentation.description>다양한 물질과 화학 반응에 대한 실험을 진행합니다.</LLChemistryExperimentation.description>
+  <LLAnalyzeConstellations.description>별자리와 행성을 관측하고 그 위치를 기록합니다.</LLAnalyzeConstellations.description>
+  <LLAnalyzeGeyser.description>지하의 지열 작용을 이해하기 위해 간헐천을 관찰합니다.</LLAnalyzeGeyser.description>
+  <LLAnalyzeFormation.description>암석과 광물 노두를 조사하여 형성 역사를 재구성합니다.</LLAnalyzeFormation.description>
+  <LLAnalyzeBionics.description>생체공학 보철물을 손상하지 않고 작동 방식과 신경계 연결을 연구합니다.</LLAnalyzeBionics.description>
+  <LLReverseEngineerBionics.description>구조와 작동 원리를 연구하기 위해 생체공학 보철물을 완전히 분해합니다.</LLReverseEngineerBionics.description>
+</LanguageData>

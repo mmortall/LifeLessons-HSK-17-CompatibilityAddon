@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Speaking.label>말하기</Speaking.label>
+  <ReadingWriting.label>읽기와 쓰기</ReadingWriting.label>
+  <Computers.label>컴퓨터 사용</Computers.label>
+  <Piloting.label>조종</Piloting.label>
+  <AdvancedPiloting.label>우주선 조종</AdvancedPiloting.label>
+  <Mineralogy.label>광물학</Mineralogy.label>
+  <Hydrogeology.label>수리지질학</Hydrogeology.label>
+  <Tailoring.label>재봉</Tailoring.label>
+  <Machining.label>기계 가공</Machining.label>
+  <Electronics.label>전자공학</Electronics.label>
+  <ExoticPhysics.label>특수 물리학</ExoticPhysics.label>
+  <ParticlePhysics.label>입자 물리학</ParticlePhysics.label>
+  <QuantumPhysics.label>양자 물리학</QuantumPhysics.label>
+  <Programming.label>프로그래밍</Programming.label>
+  <EVATraining.label>우주 유영</EVATraining.label>
+  <Speaking.description>말을 이해하고 소통하는 능력입니다. 이 능력이 없으면 정착민이 다른 사람에게 자신의 의사를 전달하기 어렵습니다.</Speaking.description>
+  <ReadingWriting.description>정보를 읽고 기록하는 능력입니다. 글로 된 자료를 다루는 데 필요합니다.</ReadingWriting.description>
+  <Computers.description>컴퓨터로 일상적인 작업을 수행하는 능력입니다.</Computers.description>
+  <Piloting.description>대기권 내 비행체 조종입니다.</Piloting.description>
+  <AdvancedPiloting.description>궤도와 무중력 상태에서 우주선을 조종하는 기술입니다.</AdvancedPiloting.description>
+  <Mineralogy.description>광물의 조성, 결정 구조 및 물리적 특성에 대한 연구입니다.</Mineralogy.description>
+  <Hydrogeology.description>지하수의 분포와 이동에 대한 연구입니다.</Hydrogeology.description>
+  <Tailoring.description>천과 가죽으로 의복을 재봉하는 기술입니다.</Tailoring.description>
+  <Machining.description>산업용 공작기계로 정밀 부품을 제작하는 기술입니다.</Machining.description>
+  <Electronics.description>전기 현상과 회로 및 전자 부품에 대한 지식입니다.</Electronics.description>
+  <ExoticPhysics.description>복잡한 물리 원리를 독특한 기술에 응용하는 분야입니다.</ExoticPhysics.description>
+  <ParticlePhysics.description>기본 입자와 그 상호작용에 대한 연구입니다.</ParticlePhysics.description>
+  <QuantumPhysics.description>양자 수준에서 작용하는 법칙에 대한 이해입니다.</QuantumPhysics.description>
+  <Programming.description>알고리즘과 복잡한 프로그램을 개발합니다.</Programming.description>
+  <EVATraining.description>우주 공간과 무중력 환경에서 작업하는 능력입니다.</EVATraining.description>
+</LanguageData>

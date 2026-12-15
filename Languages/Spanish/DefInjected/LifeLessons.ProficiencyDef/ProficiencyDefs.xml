@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Speaking.label>Habla</Speaking.label>
+  <ReadingWriting.label>Lectura y escritura</ReadingWriting.label>
+  <Computers.label>Informática básica</Computers.label>
+  <Piloting.label>Pilotaje</Piloting.label>
+  <AdvancedPiloting.label>Pilotaje espacial</AdvancedPiloting.label>
+  <Mineralogy.label>Mineralogía</Mineralogy.label>
+  <Hydrogeology.label>Hidrogeología</Hydrogeology.label>
+  <Tailoring.label>Sastrería</Tailoring.label>
+  <Machining.label>Mecanizado</Machining.label>
+  <Electronics.label>Electrónica</Electronics.label>
+  <ExoticPhysics.label>Física exótica</ExoticPhysics.label>
+  <ParticlePhysics.label>Física de partículas</ParticlePhysics.label>
+  <QuantumPhysics.label>Física cuántica</QuantumPhysics.label>
+  <Programming.label>Programación</Programming.label>
+  <EVATraining.label>Actividad extravehicular</EVATraining.label>
+  <Speaking.description>Capacidad para comprender el habla y comunicarse. Sin ella, al colono le resulta difícil hacerse entender por los demás.</Speaking.description>
+  <ReadingWriting.description>Capacidad para leer y registrar información por escrito. Necesaria para trabajar con textos.</ReadingWriting.description>
+  <Computers.description>Capacidad para realizar tareas cotidianas en un ordenador.</Computers.description>
+  <Piloting.description>Pilotaje de aeronaves en la atmósfera.</Piloting.description>
+  <AdvancedPiloting.description>Control de naves espaciales en órbita y en ingravidez.</AdvancedPiloting.description>
+  <Mineralogy.description>Estudio de la composición, la estructura cristalina y las propiedades físicas de los minerales.</Mineralogy.description>
+  <Hydrogeology.description>Estudio de la distribución y el movimiento de las aguas subterráneas.</Hydrogeology.description>
+  <Tailoring.description>Confección de ropa de tela y cuero.</Tailoring.description>
+  <Machining.description>Fabricación de piezas de precisión en máquinas herramienta industriales.</Machining.description>
+  <Electronics.description>Conocimiento de los fenómenos eléctricos, los circuitos y los componentes electrónicos.</Electronics.description>
+  <ExoticPhysics.description>Aplicación de principios físicos complejos en tecnologías inusuales.</ExoticPhysics.description>
+  <ParticlePhysics.description>Estudio de las partículas elementales y sus interacciones.</ParticlePhysics.description>
+  <QuantumPhysics.description>Comprensión de las leyes que rigen a nivel cuántico.</QuantumPhysics.description>
+  <Programming.description>Desarrollo de algoritmos y programas complejos.</Programming.description>
+  <EVATraining.description>Habilidad para trabajar en el espacio exterior y en ingravidez.</EVATraining.description>
+</LanguageData>

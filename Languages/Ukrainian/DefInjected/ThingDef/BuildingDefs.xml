@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachersDesk.label>учительський стіл</TeachersDesk.label>
+  <TeachingSpot.label>місце для занять</TeachingSpot.label>
+  <LLChemistryStation.label>хімічний стіл</LLChemistryStation.label>
+  <LLTinkeringStation.label>стіл для технічних дослідів</LLTinkeringStation.label>
+  <LLAutopsyTable.label>секційний стіл</LLAutopsyTable.label>
+  <LLBookCase.label>книжкова шафа</LLBookCase.label>
+  <TeachersDesk.description>Великий стіл для навчальних матеріалів. Тут учитель може проводити заняття.</TeachersDesk.description>
+  <TeachingSpot.description>Місце, де учні можуть зібратися на лекцію без окремого класу.</TeachingSpot.description>
+  <LLChemistryStation.description>Невелика лабораторія з довідниками, таблицями, пробірками та хімічним посудом.</LLChemistryStation.description>
+  <LLTinkeringStation.description>Верстак для дослідів із механізмами та електронікою.</LLTinkeringStation.description>
+  <LLAutopsyTable.description>Металевий стіл для дослідження та розтину тіл.</LLAutopsyTable.description>
+  <LLBookCase.description>Проста шафа для зберігання підручників.</LLBookCase.description>
+</LanguageData>

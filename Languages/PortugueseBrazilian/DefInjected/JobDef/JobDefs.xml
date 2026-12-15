@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <TeachClass.reportString>dando aula.</TeachClass.reportString>
+  <AttendClass.reportString>estudando na aula.</AttendClass.reportString>
+  <LLBrainStorming.reportString>refletindo sobre o tema "{proficiency}" (TargetA).</LLBrainStorming.reportString>
+  <LLReadBookAt.reportString>lendo o livro didático "{proficiency}" (TargetA).</LLReadBookAt.reportString>
+  <LLLanguageStudy.reportString>estudando um idioma (TargetA).</LLLanguageStudy.reportString>
+  <LLDocumenting.reportString>registrando resultados sobre o tema "{proficiencyAdjective}" (TargetA).</LLDocumenting.reportString>
+  <LLDrafting.reportString>preparando desenhos técnicos sobre o tema "{proficiencyAdjective}" (TargetA).</LLDrafting.reportString>
+  <LLAnalyzeConstellation.reportString>observando estrelas e constelações (TargetA).</LLAnalyzeConstellation.reportString>
+  <LLMathDocumenting.reportString>praticando cálculos e medições (TargetA).</LLMathDocumenting.reportString>
+  <LLRigorization.reportString>refinando teoremas sobre o tema "{proficiencyAdjective}" (TargetA).</LLRigorization.reportString>
+  <LLExperimenting.reportString>testando teorias sobre o tema "{proficiencyAdjective}" (TargetA).</LLExperimenting.reportString>
+  <LLChemicalExperimenting.reportString>realizando experimentos químicos (TargetA).</LLChemicalExperimenting.reportString>
+  <LLTinkering.reportString>estudando componentes no tema "{proficiencyAdjective}" (TargetA).</LLTinkering.reportString>
+  <LLAnalyzeBuilding.reportString>estudando o objeto TargetA no tema "{proficiencyAdjective}".</LLAnalyzeBuilding.reportString>
+  <LLAnalyzeGadget.reportString>estudando um item no tema "{proficiencyAdjective}".</LLAnalyzeGadget.reportString>
+  <LLReverseEngineer.reportString>desmontando um item no tema "{proficiencyAdjective}".</LLReverseEngineer.reportString>
+  <LLCritterAutopsy.reportString>realizando uma dissecação (TargetB, TargetA).</LLCritterAutopsy.reportString>
+  <LLHumanoidAutopsy.reportString>realizando uma dissecação (TargetB, TargetA).</LLHumanoidAutopsy.reportString>
+  <LLAnalyzePlant.reportString>examinando matéria orgânica (TargetB, TargetA).</LLAnalyzePlant.reportString>
+  <LLAnalyzeGeothermalVent.reportString>estudando as propriedades geotérmicas de TargetA.</LLAnalyzeGeothermalVent.reportString>
+</LanguageData>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLLearningTabLessons>Плани занять</LLLearningTabLessons>
+  <LLLearningTabPioneering>Самонавчання</LLLearningTabPioneering>
+  <LLLearningTabMentoring>Наставництво</LLLearningTabMentoring>
+  <RequiredSoftLabel>Необов'язкові вимоги</RequiredSoftLabel>
+  <RequiredSoftDesc>Навіть без потрібних знань поселенець може працювати над цією спорудою або виконувати це завдання, але швидкість роботи чи якість результату можуть знизитися.</RequiredSoftDesc>
+  <UnqualifiedWorkspeedPenaltyLabel>Множник швидкості без підготовки</UnqualifiedWorkspeedPenaltyLabel>
+  <UnqualifiedWorkspeedPenaltyDesc>Якщо поселенцю бракує хоча б однієї компетенції, швидкість роботи множиться на це значення.</UnqualifiedWorkspeedPenaltyDesc>
+  <UnqualifiedQualityCapLabel>Межа якості без підготовки</UnqualifiedQualityCapLabel>
+  <UnqualifiedQualityCapDesc>Якщо поселенцю бракує хоча б однієї компетенції, якість готового предмета чи споруди не перевищить цього рівня.</UnqualifiedQualityCapDesc>
+  <RewardedProficienciesLabel>Компетенції, що опановуються</RewardedProficienciesLabel>
+  <RewardedProficienciesDesc>Ці компетенції розвиваються під час будівництва або виконання завдання.</RewardedProficienciesDesc>
+  <DeconstructProficienciesAwardedLabel>Досвід під час розбирання</DeconstructProficienciesAwardedLabel>
+  <DeconstructProficienciesAwardedDesc>Ці компетенції розвиваються під час розбирання споруди.</DeconstructProficienciesAwardedDesc>
+  <RequiredProficienciesLabel>Необхідні компетенції</RequiredProficienciesLabel>
+  <RequiredProficienciesDesc>Знання, без яких не можна виконати це завдання.</RequiredProficienciesDesc>
+  <LetterGainedProficiencyLabel>Опановано — {0}</LetterGainedProficiencyLabel>
+  <LetterGainedProficiency>{PAWN_labelShort} тепер володіє компетенцією «{1}».</LetterGainedProficiency>
+  <EarnedByCrafting>Досвід за виготовлення:</EarnedByCrafting>
+  <EarnedByDeconstructing>Досвід за розбирання:</EarnedByDeconstructing>
+  <EarnedByBuilding>Досвід за будівництво:</EarnedByBuilding>
+  <RequiredToCraft>Потрібно для виготовлення:</RequiredToCraft>
+  <RequiredToBuild>Потрібно для будівництва:</RequiredToBuild>
+  <RequiredToResearch>Потрібно для досліджень:</RequiredToResearch>
+  <EarnedByTeachingLabel>Можна викладати.</EarnedByTeachingLabel>
+  <EarnedByTeachingDesc>Той, хто вже опанував цю компетенцію, може навчити цього інших.</EarnedByTeachingDesc>
+  <AllowUntrainedTendingLabel>Лікувати всіх</AllowUntrainedTendingLabel>
+  <AllowUntrainedTendingDesc>Поселенець братиметься за лікування навіть без потрібної підготовки. Це може зашкодити пацієнту.</AllowUntrainedTendingDesc>
+  <NoTeacher>Немає вчителя.</NoTeacher>
+  <TeacherLabel>Учитель</TeacherLabel>
+  <StudentLabel>Учні</StudentLabel>
+  <LessonPlanProficienciesLabel>Предмети заняття</LessonPlanProficienciesLabel>
+  <EffectivenessLabel>Ефективність</EffectivenessLabel>
+  <learnedLabel>Опановано</learnedLabel>
+  <learnableLabel>Можна опанувати</learnableLabel>
+  <SchedulerLabel>Розклад</SchedulerLabel>
+  <None>Немає</None>
+  <PracticalExperience>Практичний досвід</PracticalExperience>
+  <TheoreticalExperience>Теоретичний досвід</TheoreticalExperience>
+  <PracticalLabel>Практика</PracticalLabel>
+  <TheoreticalLabel>Теорія</TheoreticalLabel>
+  <PreferredLabel>У пріоритеті</PreferredLabel>
+  <FilterLabel>Фільтр</FilterLabel>
+  <ActivityConsumesTargets>Об'єкти витрачаються!</ActivityConsumesTargets>
+  <WorkstationsLabel>Робочі місця</WorkstationsLabel>
+  <StudyTargetsLabel>Об'єкти вивчення</StudyTargetsLabel>
+  <ProficiencyAlreadyKnown>{PAWN_labelShort} вже володіє компетенцією «{1}».</ProficiencyAlreadyKnown>
+  <LackingPrerequisites>{PAWN_labelShort} не має достатньо базових знань для вивчення теми «{1}».</LackingPrerequisites>
+  <PrettyStorageStoredItems>Вміст</PrettyStorageStoredItems>
+  <TeacherXpText>Базовий досвід за годину: {0}\nБонус за інтелект учителя: {1} од. за годину\nУсього досвіду за годину: {2}</TeacherXpText>
+  <TeachXpTooltip>Кількість досвіду на кожного учня до врахування інших чинників. Досвід ділиться між усіма предметами заняття.</TeachXpTooltip>
+  <TeacherEffectivenessText>Загальна ефективність: {0}</TeacherEffectivenessText>
+  <TeacherEffectivenessTooltip>Ефективність учителя залежить від ясності свідомості та здатності говорити.</TeacherEffectivenessTooltip>
+  <EffectivenessTooltip>Базова ефективність: {0}\nПредметів без штрафу: {1}\nВтрата за кожен зайвий предмет: {2}\nУчнів без штрафу: {3}\nВтрата за кожного зайвого учня: {4}</EffectivenessTooltip>
+  <PioneeringDescribedText>Самонавчання дає змогу опанувати компетенцію без учителя. Це довгий шлях, що потребує щоденних зусиль.\n\nВиберіть тему та призначте поселенцю роботу «Дослідження». Щодня він самостійно виконуватиме доступні вправи. Для деяких потрібні витратні матеріали. Більшість вправ не потребує ресурсів або залишає цілими предмети та споруди, що вивчаються. Для роботи потрібні відповідні робочі місця.\n\nКожна вправа дає трохи практичного або теоретичного досвіду. Кількість повторень на день обмежена. Щоб вимкнути вправу, зніміть позначку в кутку її картки.\n\nРідкісну компетенцію зазвичай швидше здобути за допомогою нейротренера або вчителя. Можна також прийняти до колонії фахівця. Навіть розбирання споруд і виготовлення предметів часто дають більше практичного досвіду.</PioneeringDescribedText>
+  <NoScheduleLabel>Немає розкладу</NoScheduleLabel>
+  <ScheduleGizmoDesc>Виберіть розклад для цього приміщення.</ScheduleGizmoDesc>
+  <CancelClassGizmo>Скасувати урок</CancelClassGizmo>
+  <CancelClassGizmoDesc>Завершити заняття достроково.</CancelClassGizmoDesc>
+  <LeaveClassGizmo>Піти з уроку</LeaveClassGizmo>
+  <LeaveClassGizmoDesc>Покинути клас і зайнятися іншими справами.</LeaveClassGizmoDesc>
+  <SettingsBaseXpPerHour>Базовий досвід за годину уроку</SettingsBaseXpPerHour>
+  <SettingsBaseXpPerHour_desc>Скільки досвіду отримує кожен учень за годину занять.</SettingsBaseXpPerHour_desc>
+  <PatchedTooltip>Для цього визначення вже є прямий або успадкований патч.</PatchedTooltip>
+  <UnpatchedTooltip>Для цього визначення немає патча.</UnpatchedTooltip>
+  <TextbookItemLabel>Підручник «{0}»</TextbookItemLabel>
+  <TextbookItemDescription>У цьому підручнику є все необхідне для опанування основ предмета. Докладні пояснення, завдання для самостійної роботи та відповіді допоможуть розібратися в темі.\n\nПоставте підручник на полицю в класі. Учні самі візьмуть відповідні матеріали, щоб підвищити ефективність занять.</TextbookItemDescription>
+  <ProficiencyNeurotrainerLabel>нейротренер «{0}»</ProficiencyNeurotrainerLabel>
+  <ProficiencyNeurotrainerUseLabel>Використати нейротренер «{0}»</ProficiencyNeurotrainerUseLabel>
+  <ProficiencyNeurotrainerDescription>Одноразова доза механітів, що передає знання з конкретного предмета.\n\nМеханіти вводяться крізь очницю. Потрапивши в мозок, вони перебудовують його ділянки, за потреби перетворюючись на нервову тканину.</ProficiencyNeurotrainerDescription>
+  <ProficiencyNeurotrainerUsed>{USER_labelShort} опановує тему «{2}» за допомогою нейротренера «{1}».</ProficiencyNeurotrainerUsed>
+  <LL17SkillBasedKnowledge>Надавати знання за навичками</LL17SkillBasedKnowledge>
+  <LL17PresetOriginal>Лише Life Lessons. Якщо бракує шаблону, обидві передісторії не дають знань.</LL17PresetOriginal>
+  <LL17PresetExtended>Life Lessons і передісторії HSK без знань за навичками</LL17PresetExtended>
+  <LL17PresetCustom>Власні джерела знань і правила навичок</LL17PresetCustom>
+  <LL17Templates>Використовувати шаблони Life Lessons</LL17Templates>
+  <LL17Scenarios>Використовувати правила передісторій HSK</LL17Scenarios>
+  <LL17Founders>Надавати засновникам знання за стартовим сценарієм</LL17Founders>
+  <LL17ShareResearch>Надати всім засновникам знання, потрібні для стартових досліджень</LL17ShareResearch>
+  <LL17Specialties>Расова спеціалізація дає +10% до навчання за фахом</LL17Specialties>
+  <LL17Aptitudes>Здібності дають +10% до навчання за фахом. Не додається до бонусу від ідеології</LL17Aptitudes>
+  <LL17Beliefs>Ідеологія дає +10% до вивчення відповідних тем. Не додається до бонусу здібностей</LL17Beliefs>
+  <LL17PolicyMissing>Лише якщо для передісторії немає активного правила</LL17PolicyMissing>
+  <LL17PolicyAdd>Додавати досвід за навички один раз за кожен поріг</LL17PolicyAdd>
+  <LL17PolicyUnlock>Лише повністю відкривати теми без часткового досвіду</LL17PolicyUnlock>
+  <LL17PolicyReplace>Лише знання за навичками без обох передісторій</LL17PolicyReplace>
+  <LL17SkillBasedKnowledgeDesc>Кожен поріг відкриває теми відповідної навички. За замовчуванням основи будівництва відкриваються на рівні 5, складне будівництво — на рівні 15. Режими з частковим досвідом дають 50% складного будівництва на рівні 10. Недоступні навички не враховуються.</LL17SkillBasedKnowledgeDesc>
+  <LL17Tier0>Перший поріг</LL17Tier0>
+  <LL17Tier1>Другий поріг</LL17Tier1>
+  <LL17Tier2>Третій поріг</LL17Tier2>
+  <LL17Tier3>Четвертий поріг</LL17Tier3>
+  <LL17Literacy>Для грамотності потрібен достатній рівень інтелекту або, з указаного віку, будь-яка навичка потрібного рівня. Захоплення знижує поріг.</LL17Literacy>
+  <LL17Intellect>Інтелект у будь-якому віці</LL17Intellect>
+  <LL17Passion>Навичка із захопленням</LL17Passion>
+  <LL17NoPassion>Будь-яка навичка</LL17NoPassion>
+  <LL17Age>Мінімальний вік для інших навичок</LL17Age>
+  <LL17Keep>Здобуті знання й досвід збережуться. Після змін перезапустіть гру або завантажте збереження знову.</LL17Keep>
+  <LL17Reset>Відновити типові налаштування</LL17Reset>
+</LanguageData>

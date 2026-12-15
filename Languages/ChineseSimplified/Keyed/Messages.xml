@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MissingProficiency>缺少专长：{0} </MissingProficiency>
+  <MissingProficiencyVerbose>从事“{0}”工作缺少专长：{1} </MissingProficiencyVerbose>
+  <RequiredProficiencies>所需专长：{0} </RequiredProficiencies>
+  <RewardedProficiencies>培养专长：{0} </RewardedProficiencies>
+  <NoColonistWithRequirements>清单“{0}”需要以下专长：{1}。殖民地中无人具备全部所需专长，该清单将无法完成。</NoColonistWithRequirements>
+  <UnassignedColonistWithRequirements>清单“{0}”需要以下专长：{1}。殖民地中有合格人选，但未指派其从事这项工作。</UnassignedColonistWithRequirements>
+  <NoColonistWithRequirementsResearch>该研究需要以下专长：{0}。殖民地中无人具备此项目所需的全部知识。</NoColonistWithRequirementsResearch>
+  <UnassignedColonistWithRequirementsResearch>该研究需要以下专长：{0}。殖民地中有合格人选，但未指派其从事研究工作。\n请将其指派为研究人员，由其主导项目，其他人便可协助研究。</UnassignedColonistWithRequirementsResearch>
+  <NoColonistWithRequirementsResearchTask>该任务需要以下专长：{0}。殖民地中无人具备全部所需专长，该任务将无法完成。</NoColonistWithRequirementsResearchTask>
+  <UnassignedColonistWithRequirementsResearchTask>该任务需要以下专长：{0}。殖民地中有合格人选，但未指派其从事研究工作。</UnassignedColonistWithRequirementsResearchTask>
+  <SelectLessonPlanError>请先创建或选择教学计划。</SelectLessonPlanError>
+  <UnqualifiedTeacher>{0}目前还无法讲授“{1}”科目，必须先掌握该科目。</UnqualifiedTeacher>
+  <TeacherMissingAlert>{0}无法按教学计划“{1}”授课，课程已取消。</TeacherMissingAlert>
+  <StudentsMissingAlert>没有学生前来参加教学计划“{0}”的课程，课程已取消。</StudentsMissingAlert>
+  <NoTeacherAlert>教学计划“{0}”未指派教师，课程已取消。</NoTeacherAlert>
+  <NoStudentsAlert>教学计划“{0}”未指派学生，课程已取消。</NoStudentsAlert>
+  <NoLessonsAssignedAlert>教学计划“{0}”中没有科目。</NoLessonsAssignedAlert>
+  <LessonPlanMasteredAlert>{0}已掌握“{1}”课程的全部内容，继续按此计划上课将不再获得经验。</LessonPlanMasteredAlert>
+  <SeatlessStudentAlert>{0}缺席课程：没有空余座位。</SeatlessStudentAlert>
+  <UnvailableGeneric>{0}无法前去上课。</UnvailableGeneric>
+  <UnavailableCriticalJob>{0}因治疗或灭火等紧急工作而缺席课程。</UnavailableCriticalJob>
+  <UnavailableCannotReach>{0}缺席课程：无法到达教室。</UnavailableCannotReach>
+  <UnavailableSick>{0}因需要休息而缺席课程。</UnavailableSick>
+  <StudentLacksPrereqs>{0}目前还无法学习该计划中的一个或多个科目：缺少基础知识。</StudentLacksPrereqs>
+  <MissingQualifiedPilot>没有具备“驾驶”专长的飞行员。</MissingQualifiedPilot>
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <LLResearchRequirements.label>研究要求</LLResearchRequirements.label>
+  <LLLeadResearcher.label>首席研究员</LLLeadResearcher.label>
+  <LLMedicalRequirements.label>医生培训</LLMedicalRequirements.label>
+  <LLRecipeRequirements.label>工作清单要求</LLRecipeRequirements.label>
+  <LLBuildingRequirements.label>建造要求</LLBuildingRequirements.label>
+  <LLCommsRequirement.label>操作通讯台</LLCommsRequirement.label>
+  <LLSpeaking.label>学习说话</LLSpeaking.label>
+  <LLRareProficiency.label>稀有知识</LLRareProficiency.label>
+  <LLLessonPlanToolIntro1.label>课程表</LLLessonPlanToolIntro1.label>
+  <LLLessonPlanToolIntro2.label>如何制定教学计划</LLLessonPlanToolIntro2.label>
+  <LLResearchRequirements.helpText>部分研究项目需要专门的知识。例如，地热能项目可能需要地质学和电子学。选择项目即可查看具体要求。请提前培养至少一名研究员，使其掌握各类科学与技术学科。</LLResearchRequirements.helpText>
+  <LLLeadResearcher.helpText>只要至少有一名殖民者掌握所需的全部专长、已分配研究工作且未忙于更优先的工作，其他研究员即使没有受过专门培训，也能协助其开展研究。</LLLeadResearcher.helpText>
+  <LLMedicalRequirements.helpText>治疗某些伤病需要专门的培训。如果别无选择，可在医生的“健康”标签页中启用“治疗所有人”。未经培训强行救治可能会伤害患者，且伤口感染的风险也会大幅增加。</LLMedicalRequirements.helpText>
+  <LLRecipeRequirements.helpText>选择配方即可查看所需的专长。部分工作清单即使缺乏相应知识也能完成，但速度会变慢，或品质受到限制。</LLRecipeRequirements.helpText>
+  <LLBuildingRequirements.helpText>选择建筑即可在信息面板中查看相关要求。有时即使未经培训也能建造，但速度会变慢，或品质受到限制。</LLBuildingRequirements.helpText>
+  <LLCommsRequirement.helpText>使用通讯台需要会说话并懂得操作计算机。这两项专长缺一不可。</LLCommsRequirement.helpText>
+  <LLSpeaking.helpText>有些殖民者不会说话，但仍会尝试与人交流。随着时间推移，与周围人的交谈会帮助他们学会说话。</LLSpeaking.helpText>
+  <LLRareProficiency.helpText>该角色掌握着对殖民地十分有用的稀有知识。不妨考虑是否邀请其加入殖民地。</LLRareProficiency.helpText>
+  <LLLessonPlanToolIntro1.helpText>请先在“教学”标签页中创建课程表，然后选择教学点，并点击高亮显示的课程表按钮。</LLLessonPlanToolIntro1.helpText>
+  <LLLessonPlanToolIntro2.helpText>点击高亮显示的按钮，即可随时查看关于教学计划的简短教程。</LLLessonPlanToolIntro2.helpText>
+</LanguageData>
