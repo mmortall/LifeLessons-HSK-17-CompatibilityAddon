@@ -12,6 +12,8 @@
   <LL17AutoSelfStudyMessage>{0}: самонавчання «{1}», це потрібно для споруди «{2}».</LL17AutoSelfStudyMessage>
   <LL17BankLockedXp>Накопичувати досвід без основ</LL17BankLockedXp>
   <LL17BankLockedXpDesc>Досвід за роботу за знанням, для якого колоніст ще не вивчив основи, не зникає, а накопичується. Знання відкриється, коли основи буде вивчено.</LL17BankLockedXpDesc>
+  <LL17BankedXpRate>Частка накопичуваного досвіду на початку: {0}%</LL17BankedXpRate>
+  <LL17BankedXpRateDesc>Яка частина досвіду за роботу накопичується в закритому знанні, поки смуга порожня. Що більше накопичено, то менше накопичується, і наприкінці майже нічого: вивчіть основи, щоб відкрити знання.</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>Панель «Досвід за роботу»</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>У вікні знань під вибраним знанням показано відомі колонії рецепти й будівлі, які дають за ним досвід.</LL17XpSourcesPanelDesc>
   <LL17XpHeader>Досвід за роботу (відомі рецепти):</LL17XpHeader>
@@ -29,5 +31,6 @@
   <LL17XpPopupsDesc>Показувати над колоністом «+N знання», коли він отримує досвід знань.</LL17XpPopupsDesc>
   <LL17TalkMessage>{0} розповів(ла) {1} про «{2}»: +{3} теорії.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
-  <LL17XpPopupBanked>+{0} {1} (накопичується)</LL17XpPopupBanked>
+  <LL17XpPopupBanked>+{0} {1} (накопичується, потрібна база: {2})</LL17XpPopupBanked>
+  <LL17XpPopupStalled>{0}: досвід майже не накопичується. Вивчіть базу: {1}</LL17XpPopupStalled>
 </LanguageData>

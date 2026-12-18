@@ -12,6 +12,8 @@
   <LL17AutoSelfStudyMessage>{0}: autoaprendizaje de {1}, necesario para construir {2}.</LL17AutoSelfStudyMessage>
   <LL17BankLockedXp>Guardar experiencia sin las bases</LL17BankLockedXp>
   <LL17BankLockedXpDesc>La experiencia de trabajo en un conocimiento cuyas bases el colono no ha completado se guarda en lugar de perderse. El conocimiento se abre al completar las bases.</LL17BankLockedXpDesc>
+  <LL17BankedXpRate>Experiencia guardada con la barra vacía: {0}%</LL17BankedXpRate>
+  <LL17BankedXpRateDesc>Parte de la experiencia de trabajo que se guarda en un conocimiento bloqueado mientras su barra está vacía. Baja al llenarse la barra y casi se detiene al final: completa las bases para abrir el conocimiento.</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>Panel «Experiencia por trabajo»</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>El visor de conocimientos muestra, bajo el conocimiento elegido, las recetas y construcciones conocidas por la colonia que dan experiencia en él.</LL17XpSourcesPanelDesc>
   <LL17XpHeader>Experiencia por trabajo (recetas conocidas):</LL17XpHeader>
@@ -29,5 +31,6 @@
   <LL17XpPopupsDesc>Mostrar "+N conocimiento" sobre el colono que gana experiencia de conocimiento.</LL17XpPopupsDesc>
   <LL17TalkMessage>{0} le habló a {1} de {2}: +{3} de teoría.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
-  <LL17XpPopupBanked>+{0} {1} (guardada)</LL17XpPopupBanked>
+  <LL17XpPopupBanked>+{0} {1} (guardada, faltan: {2})</LL17XpPopupBanked>
+  <LL17XpPopupStalled>{0}: la experiencia casi no avanza. Aprende las bases: {1}</LL17XpPopupStalled>
 </LanguageData>

@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Reflection;
 using HarmonyLib;
+using UnityEngine;
 using Verse;
 
 namespace LifeLessonsHskAddon;
@@ -98,6 +99,11 @@ internal static class LockedKnowledge
         float cost = (int)costPractical.GetValue(def)! + (int)costTheoretical.GetValue(def)!;
         float today = (float)earnedToday.GetValue(rec)!, total = (float)totalToday.GetValue(__instance)!;
         if (today >= cost * 0.2f || total >= 1000f) xp *= 0.2f;
+        // Diminishing: the set share at an empty bar, falling to nothing as the bar fills.
+        bool isPractical = Equals(__args[2], practicalType);
+        float barCost = (int)(isPractical ? costPractical : costTheoretical).GetValue(def)!;
+        float barEarned = (float)(isPractical ? practical : theoretical).GetValue(rec)!;
+        xp = BankedGain(barEarned, barCost, xp);
         float before = Earned(__instance, def);
         addXp.Invoke(rec, [xp, __args[2]]);
         completeField.SetValue(rec, false);
@@ -111,6 +117,35 @@ internal static class LockedKnowledge
             lastTick.SetValue(rec, Find.TickManager?.TicksGame ?? 0);
         }
         return false;
+    }
+
+    internal static float BankRate(float earned, float cost) =>
+        cost <= 0f ? 0f : KnowledgeCompatibility.Options.BankedXpRate * Mathf.Clamp01(1f - earned / cost);
+
+    // What a gain of xp adds to a bar at earned of cost, with the rate falling along the way (de/dx = BankRate(e, cost)).
+    // The result is the same however the xp is split, and the bar never fills by banking alone.
+    internal static float BankedGain(float earned, float cost, float xp)
+    {
+        if (cost <= 0f || xp <= 0f || earned >= cost) return 0f;
+        return (cost - earned) * (1f - Mathf.Exp(-KnowledgeCompatibility.Options.BankedXpRate * xp / cost));
+    }
+
+    // The banked share the next gain of this type would get.
+    internal static float BankRateNow(object comp, object def, object type)
+    {
+        bool isPractical = Equals(type, practicalType);
+        float cost = (int)(isPractical ? costPractical : costTheoretical).GetValue(def)!;
+        float earned = record.Invoke(comp, [def]) is { } rec ? (float)(isPractical ? practical : theoretical).GetValue(rec)! : 0f;
+        return BankRate(earned, cost);
+    }
+
+    // Labels of the prerequisites the pawn has not finished.
+    internal static string MissingBasics(object comp, object def)
+    {
+        var done = (IList)completed.GetValue(comp)!;
+        return prerequisites.GetValue(def) is IList pre
+            ? string.Join(", ", pre.Cast<Def>().Where(p => !done.Contains(p)).Select(p => p.label))
+            : "";
     }
 
     internal static bool Full(object rec)

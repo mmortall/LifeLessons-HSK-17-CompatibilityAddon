@@ -12,6 +12,8 @@
   <LL17AutoSelfStudyMessage>{0}: самообучение «{1}», это нужно для постройки «{2}».</LL17AutoSelfStudyMessage>
   <LL17BankLockedXp>Копить опыт без основ</LL17BankLockedXp>
   <LL17BankLockedXpDesc>Опыт за работу по знанию, для которого колонист ещё не изучил основы, не пропадает, а копится. Знание откроется, когда основы будут изучены.</LL17BankLockedXpDesc>
+  <LL17BankedXpRate>Доля копимого опыта в начале: {0}%</LL17BankedXpRate>
+  <LL17BankedXpRateDesc>Какая часть опыта за работу копится в закрытом знании, пока полоса пуста. Чем больше накоплено, тем меньше копится, и к концу почти ничего: изучите основы, чтобы открыть знание.</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>Панель «Опыт за работу»</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>В окне знаний под выбранным знанием показываются известные колонии рецепты и постройки, которые дают по нему опыт.</LL17XpSourcesPanelDesc>
   <LL17XpHeader>Опыт за работу (известные рецепты):</LL17XpHeader>
@@ -29,5 +31,6 @@
   <LL17XpPopupsDesc>Показывать над колонистом «+N знание», когда он получает опыт знаний.</LL17XpPopupsDesc>
   <LL17TalkMessage>{0} рассказал(а) {1} о теме «{2}»: +{3} теории.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
-  <LL17XpPopupBanked>+{0} {1} (копится)</LL17XpPopupBanked>
+  <LL17XpPopupBanked>+{0} {1} (копится, нужна база: {2})</LL17XpPopupBanked>
+  <LL17XpPopupStalled>{0}: опыт почти не копится. Изучите базу: {1}</LL17XpPopupStalled>
 </LanguageData>

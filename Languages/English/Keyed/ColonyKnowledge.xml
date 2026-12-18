@@ -12,6 +12,8 @@
   <LL17AutoSelfStudyMessage>{0}: self-study {1}, needed to build {2}.</LL17AutoSelfStudyMessage>
   <LL17BankLockedXp>Keep xp without the basics</LL17BankLockedXp>
   <LL17BankLockedXpDesc>Work xp for a knowledge whose basics a colonist has not finished is kept instead of lost. The knowledge opens once the basics are done.</LL17BankLockedXpDesc>
+  <LL17BankedXpRate>Banked xp at an empty bar: {0}%</LL17BankedXpRate>
+  <LL17BankedXpRateDesc>Share of work xp kept for a locked knowledge while its bar is empty. It falls as the bar fills and stops near the end: finish the basics to open the knowledge.</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>"Xp from work" panel</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>The knowledge viewer lists, under the selected knowledge, the recipes and buildings the colony knows that give xp in it.</LL17XpSourcesPanelDesc>
   <LL17XpHeader>Xp from work (known recipes):</LL17XpHeader>
@@ -29,5 +31,6 @@
   <LL17XpPopupsDesc>Show "+N knowledge" over a colonist who gains knowledge xp.</LL17XpPopupsDesc>
   <LL17TalkMessage>{0} told {1} about {2}: +{3} theory.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
-  <LL17XpPopupBanked>+{0} {1} (kept)</LL17XpPopupBanked>
+  <LL17XpPopupBanked>+{0} {1} (kept, needs {2})</LL17XpPopupBanked>
+  <LL17XpPopupStalled>{0}: xp has almost stopped. Learn the basics: {1}</LL17XpPopupStalled>
 </LanguageData>
