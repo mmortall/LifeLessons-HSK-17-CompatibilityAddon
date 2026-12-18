@@ -32,5 +32,5 @@
   <LL17TalkMessage>{0}向{1}讲述了{2}：+{3}理论。</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
   <LL17XpPopupBanked>+{0} {1}（保留，需要：{2}）</LL17XpPopupBanked>
-  <LL17XpPopupStalled>{0}：经验几乎不再增长。请学习基础：{1}</LL17XpPopupStalled>
+  <LL17XpPopupStalled>{0}：经验积累越来越慢。请学习基础：{1}</LL17XpPopupStalled>
 </LanguageData>

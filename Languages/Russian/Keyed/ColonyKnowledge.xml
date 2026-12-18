@@ -32,5 +32,5 @@
   <LL17TalkMessage>{0} рассказал(а) {1} о теме «{2}»: +{3} теории.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
   <LL17XpPopupBanked>+{0} {1} (копится, нужна база: {2})</LL17XpPopupBanked>
-  <LL17XpPopupStalled>{0}: опыт почти не копится. Изучите базу: {1}</LL17XpPopupStalled>
+  <LL17XpPopupStalled>{0}: опыт копится всё медленнее. Изучите базу: {1}</LL17XpPopupStalled>
 </LanguageData>

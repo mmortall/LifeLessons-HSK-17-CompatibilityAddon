@@ -32,5 +32,5 @@
   <LL17TalkMessage>{0}이(가) {1}에게 {2}에 대해 이야기했습니다: 이론 +{3}.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
   <LL17XpPopupBanked>+{0} {1} (보관, 필요: {2})</LL17XpPopupBanked>
-  <LL17XpPopupStalled>{0}: 경험치가 거의 오르지 않습니다. 기초를 배우세요: {1}</LL17XpPopupStalled>
+  <LL17XpPopupStalled>{0}: 경험치가 점점 느리게 쌓입니다. 기초를 배우세요: {1}</LL17XpPopupStalled>
 </LanguageData>

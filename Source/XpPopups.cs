@@ -8,7 +8,7 @@ namespace LifeLessonsHskAddon;
 
 // Floating "+12 Basic Chemistry" text over a pawn when knowledge xp comes in, like vanilla motes. Work gives xp
 // in tiny pieces every tick, so gains are summed per pawn and topic and shown at most every 600 ticks per pawn.
-// Banked xp (basics missing) is shown grey with the missing basics; once banking has nearly stopped, an orange
+// Banked xp (basics missing) is shown grey with the missing basics; once a bar is 20% full, an orange
 // "learn the basics" line shows at most once a day per pawn and topic. A gain that finishes a topic is left to the letter.
 internal static class XpPopups
 {
@@ -17,8 +17,8 @@ internal static class XpPopups
     private static readonly Dictionary<(int pawn, Def def), float> pending = [];
     private static readonly Dictionary<int, int> lastShown = [];
     private static readonly Dictionary<(int pawn, Def def), int> lastStalled = [];
-    // Banking counts as stalled below a fifth of the starting share, i.e. past 60% of the bar (it stops at 75%).
-    private const float StalledShare = 0.2f;
+    // The "learn the basics" hint shows once a bar is this full (banking stops at 75%).
+    private const float HintAt = 0.2f;
     private static Game? game;
 
     internal static void Install(Harmony harmony, Assembly dependency)
@@ -42,7 +42,7 @@ internal static class XpPopups
         var key = (pawn.thingIDNumber, def);
         int now = Find.TickManager.TicksGame;
         bool banked = !LockedKnowledge.CanLearn(__instance, def);
-        if (banked && LockedKnowledge.Locked(__instance, def) && LockedKnowledge.BankRateNow(__instance, def, __args[2]) < StalledShare * KnowledgeCompatibility.Options.BankedXpRate
+        if (banked && LockedKnowledge.Locked(__instance, def) && LockedKnowledge.BankRateNow(__instance, def, __args[2]) <= KnowledgeCompatibility.Options.BankedXpRate * (1f - HintAt / LockedKnowledge.BankLimit)
             && (!lastStalled.TryGetValue(key, out int stalled) || now - stalled >= GenDate.TicksPerDay || now < stalled))
         {
             lastStalled[key] = now;

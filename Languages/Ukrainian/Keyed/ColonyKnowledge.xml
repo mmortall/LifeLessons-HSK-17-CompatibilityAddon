@@ -32,5 +32,5 @@
   <LL17TalkMessage>{0} розповів(ла) {1} про «{2}»: +{3} теорії.</LL17TalkMessage>
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
   <LL17XpPopupBanked>+{0} {1} (накопичується, потрібна база: {2})</LL17XpPopupBanked>
-  <LL17XpPopupStalled>{0}: досвід майже не накопичується. Вивчіть базу: {1}</LL17XpPopupStalled>
+  <LL17XpPopupStalled>{0}: досвід накопичується дедалі повільніше. Вивчіть базу: {1}</LL17XpPopupStalled>
 </LanguageData>
