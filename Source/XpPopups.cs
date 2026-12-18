@@ -17,7 +17,8 @@ internal static class XpPopups
     private static readonly Dictionary<(int pawn, Def def), float> pending = [];
     private static readonly Dictionary<int, int> lastShown = [];
     private static readonly Dictionary<(int pawn, Def def), int> lastStalled = [];
-    private const float StalledRate = 0.1f;
+    // Banking counts as stalled below a fifth of the starting share, i.e. past 80% of the bar.
+    private const float StalledShare = 0.2f;
     private static Game? game;
 
     internal static void Install(Harmony harmony, Assembly dependency)
@@ -41,7 +42,7 @@ internal static class XpPopups
         var key = (pawn.thingIDNumber, def);
         int now = Find.TickManager.TicksGame;
         bool banked = !LockedKnowledge.CanLearn(__instance, def);
-        if (banked && LockedKnowledge.Locked(__instance, def) && LockedKnowledge.BankRateNow(__instance, def, __args[2]) < StalledRate
+        if (banked && LockedKnowledge.Locked(__instance, def) && LockedKnowledge.BankRateNow(__instance, def, __args[2]) < StalledShare * KnowledgeCompatibility.Options.BankedXpRate
             && (!lastStalled.TryGetValue(key, out int stalled) || now - stalled >= GenDate.TicksPerDay || now < stalled))
         {
             lastStalled[key] = now;

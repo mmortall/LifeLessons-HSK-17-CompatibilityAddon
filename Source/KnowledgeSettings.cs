@@ -14,7 +14,7 @@ public sealed class KnowledgeSettings : ModSettings
     internal int[] Levels = [5,10,15,20];
     internal int Intellectual = 5, Passion = 6, Ordinary = 10, Age = 18;
     // Share of banked xp kept while a topic is still locked, at an empty bar; it falls to zero as the bar fills.
-    internal float BankedXpRate = 0.5f;
+    internal float BankedXpRate = 0.3f;
     internal bool Specialties=true, ShareResearch, Starts=true, Talents=true, Beliefs=true;
     internal bool SharedBuildKnowledge=true, AutoSelfStudy=true, SelfStudyButton=true, BankLockedXp=true, XpSourcesPanel=true, ColonistTalks=true, XpPopups=true;
     internal bool Context => Preset==KnowledgePreset.Custom && !IgnoreStories;
@@ -46,7 +46,7 @@ public sealed class KnowledgeSettings : ModSettings
         Scribe_Values.Look(ref AutoSelfStudy,"autoSelfStudy",true);
         Scribe_Values.Look(ref SelfStudyButton,"selfStudyButton",true);
         Scribe_Values.Look(ref BankLockedXp,"bankLockedXp",true);
-        Scribe_Values.Look(ref BankedXpRate,"bankedXpRate",0.5f);
+        Scribe_Values.Look(ref BankedXpRate,"bankedXpRate",0.3f);
         BankedXpRate=Mathf.Clamp01(BankedXpRate);
         Scribe_Values.Look(ref XpSourcesPanel,"xpSourcesPanel",true);
         Scribe_Values.Look(ref ColonistTalks,"colonistTalks",true);
@@ -123,7 +123,7 @@ public sealed class KnowledgeSettings : ModSettings
             ShareResearch=false;
             Specialties=Original=Hsk=SkillBasedKnowledge=Starts=Talents=Beliefs=true;
             SharedBuildKnowledge=AutoSelfStudy=SelfStudyButton=BankLockedXp=XpSourcesPanel=ColonistTalks=XpPopups=true;
-            BankedXpRate=0.5f;
+            BankedXpRate=0.3f;
             Levels=[5,10,15,20];
             Intellectual=5; Passion=6; Ordinary=10; Age=18;
         }
