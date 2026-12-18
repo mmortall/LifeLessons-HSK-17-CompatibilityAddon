@@ -49,6 +49,8 @@ RimWorld/Mods/LifeLessonsHskAddon/Assemblies/LifeLessonsHskAddon.dll
 
 Use a new colony. Migration of saves between knowledge trees is unverified. Releases through alpha.6 target Life Lessons 1.2.6 and cannot be used for this setup.
 
+**When an official Life Lessons 1.7 is released:** this addon is a temporary bridge for the 1.6 build and is retired then. It checks for the exact 2.1.2.0 DLL and does not initialise with any other build, so it applies no patches to a newer Life Lessons. The addon saves only three extra values of its own, which the game ignores without it. Life Lessons data in a save is written by Life Lessons itself, but how its 1.7 release will load saves made with 2.1.2.0 is unknown. Back up your saves before switching to the official 1.7 build, and remove this addon then.
+
 ## Knowledge compatibility
 
 Open **Mod settings → Life Lessons HSK 1.7 Compatibility Addon**. The default uses existing Life Lessons templates, individual scenarios for uncovered backgrounds (561 gaps in the expanded test profile), 26 targeted template supplements and complete skill unlocks only. Explicit childhood limits can block specific skill inferences. Later background knowledge and learned subjects survive. Construction 10 grants ordinary construction without advanced XP. At 15 it grants advanced construction. Passion changes the literacy threshold only.
