@@ -27,8 +27,24 @@ internal static class StateGuards
         harmony.Patch(AccessTools.Method(typeof(LordJob), "get_LostImportantReferenceDuringLoading"), postfix: new HarmonyMethod(typeof(StateGuards), nameof(InvalidClass)));
         harmony.Patch(AccessTools.Method(typeof(LordJob), nameof(LordJob.EndPawnJobOnCleanup)), postfix: new HarmonyMethod(typeof(StateGuards), nameof(EndClassJob)));
         harmony.Patch(AccessTools.Method(Type("PioneeringComp"), "PostExposeData"), postfix: new HarmonyMethod(typeof(StateGuards), nameof(CurrentActivityReference)));
+        harmony.Patch(AccessTools.Method(Type("ProficiencyComp"), "PostExposeData"), postfix: new HarmonyMethod(typeof(StateGuards), nameof(RepairSubcomponents)));
         foreach(var method in new[]{"GetLearningActivity","GetUnexhaustedActivities","GetUnexhaustedPreferredActivities"})
             harmony.Patch(AccessTools.Method(Type("PioneeringComp"),method), prefix: new HarmonyMethod(typeof(StateGuards), nameof(FilterActivities)), finalizer: new HarmonyMethod(typeof(StateGuards), nameof(RestoreActivities)));
+    }
+    // Saves from the 1.7 port keep subcomponent data inside a <pioneering> node that 2.1.2 does not read,
+    // so the owner links and the daily counters load as null and the day rollover throws.
+    private static void RepairSubcomponents(ThingComp __instance)
+    {
+        if (Scribe.mode != LoadSaveMode.PostLoadInit || Read(__instance,"subcomponents") is not IList parts) return;
+        foreach (var part in parts)
+        {
+            if (part is null) continue;
+            if (Read(part,"parentPawn") is null && __instance.parent is Pawn pawn) Write(part,"parentPawn",pawn);
+            if (Read(part,"parentComp") is null) Write(part,"parentComp",__instance);
+            if (part.GetType() == Type("PioneeringComp")) AccessTools.Method(part.GetType(),"Initialize").Invoke(part,null);
+            foreach (var name in new[]{"theoreticalLearningActivities","practicalLearningActivities","preferredLearningActivities"})
+                if (AccessTools.Field(part.GetType(),name) is { } field && field.GetValue(part) is null) field.SetValue(part,Activator.CreateInstance(field.FieldType));
+        }
     }
     private static void ChangingSubject(object __instance, object? __0)
     {
