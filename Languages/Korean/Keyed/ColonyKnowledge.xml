@@ -13,7 +13,7 @@
   <LL17BankLockedXp>기초 없이 경험치 보관</LL17BankLockedXp>
   <LL17BankLockedXpDesc>정착민이 기초를 마치지 않은 지식의 작업 경험치를 버리지 않고 보관합니다. 기초를 마치면 지식이 열립니다.</LL17BankLockedXpDesc>
   <LL17BankedXpRate>빈 막대에서 보관되는 경험치: {0}%</LL17BankedXpRate>
-  <LL17BankedXpRateDesc>잠긴 지식의 막대가 비어 있을 때 보관되는 작업 경험치 비율입니다. 막대가 찰수록 줄고 끝에서는 거의 멈춥니다: 기초를 마치면 지식이 열립니다.</LL17BankedXpRateDesc>
+  <LL17BankedXpRateDesc>잠긴 지식의 막대가 비어 있을 때 보관되는 작업 경험치 비율입니다. 막대가 찰수록 줄고 약 사분의 삼에서 멈춥니다: 기초를 마치면 지식이 열립니다.</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>"작업 경험치" 패널</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>지식 창에서 선택한 지식 아래에 그 지식의 경험치를 주는, 정착지가 아는 제작법과 건물을 보여 줍니다.</LL17XpSourcesPanelDesc>
   <LL17XpHeader>작업 경험치 (알려진 제작법):</LL17XpHeader>

@@ -120,14 +120,18 @@ internal static class LockedKnowledge
     }
 
     internal static float BankRate(float earned, float cost) =>
-        cost <= 0f ? 0f : KnowledgeCompatibility.Options.BankedXpRate * Mathf.Clamp01(1f - earned / cost);
+        cost <= 0f ? 0f : KnowledgeCompatibility.Options.BankedXpRate * Mathf.Clamp01(1f - earned / (cost * BankLimit));
+
+    // Banking fades to nothing at this share of a bar.
+    internal const float BankLimit = 0.75f;
 
     // What a gain of xp adds to a bar at earned of cost, with the rate falling along the way (de/dx = BankRate(e, cost)).
-    // The result is the same however the xp is split, and the bar never fills by banking alone.
+    // The result is the same however the xp is split, and banking alone brings a bar only toward BankLimit.
     internal static float BankedGain(float earned, float cost, float xp)
     {
-        if (cost <= 0f || xp <= 0f || earned >= cost) return 0f;
-        return (cost - earned) * (1f - Mathf.Exp(-KnowledgeCompatibility.Options.BankedXpRate * xp / cost));
+        float limit = cost * BankLimit;
+        if (limit <= 0f || xp <= 0f || earned >= limit) return 0f;
+        return (limit - earned) * (1f - Mathf.Exp(-KnowledgeCompatibility.Options.BankedXpRate * xp / limit));
     }
 
     // The banked share the next gain of this type would get.

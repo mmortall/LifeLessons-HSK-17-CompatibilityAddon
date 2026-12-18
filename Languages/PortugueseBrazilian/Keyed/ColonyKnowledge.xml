@@ -13,7 +13,7 @@
   <LL17BankLockedXp>Guardar experiência sem as bases</LL17BankLockedXp>
   <LL17BankLockedXpDesc>A experiência de trabalho em um conhecimento cujas bases o colono não concluiu é guardada em vez de perdida. O conhecimento abre quando as bases forem concluídas.</LL17BankLockedXpDesc>
   <LL17BankedXpRate>Experiência guardada com a barra vazia: {0}%</LL17BankedXpRate>
-  <LL17BankedXpRateDesc>Parte da experiência de trabalho guardada em um conhecimento bloqueado enquanto a barra está vazia. Cai conforme a barra enche e quase para no fim: conclua as bases para abrir o conhecimento.</LL17BankedXpRateDesc>
+  <LL17BankedXpRateDesc>Parte da experiência de trabalho guardada em um conhecimento bloqueado enquanto a barra está vazia. Cai conforme a barra enche e para perto de três quartos: conclua as bases para abrir o conhecimento.</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>Painel «Experiência por trabalho»</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>O visualizador de conhecimentos mostra, sob o conhecimento escolhido, as receitas e construções conhecidas pela colônia que dão experiência nele.</LL17XpSourcesPanelDesc>
   <LL17XpHeader>Experiência por trabalho (receitas conhecidas):</LL17XpHeader>

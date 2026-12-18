@@ -13,7 +13,7 @@
   <LL17BankLockedXp>无基础时保留经验</LL17BankLockedXp>
   <LL17BankLockedXpDesc>殖民者尚未掌握某知识的前置基础时，工作获得的该知识经验会被保留而不是丢失。掌握基础后该知识即会解锁。</LL17BankLockedXpDesc>
   <LL17BankedXpRate>空进度时保留经验比例：{0}%</LL17BankedXpRate>
-  <LL17BankedXpRateDesc>知识未解锁且进度为空时，工作经验保留的比例。进度越满保留越少，接近末尾时几乎停止：完成基础即可解锁该知识。</LL17BankedXpRateDesc>
+  <LL17BankedXpRateDesc>知识未解锁且进度为空时，工作经验保留的比例。进度越满保留越少，约到四分之三时停止：完成基础即可解锁该知识。</LL17BankedXpRateDesc>
   <LL17XpSourcesPanel>“工作经验”面板</LL17XpSourcesPanel>
   <LL17XpSourcesPanelDesc>在知识窗口中，于所选知识下方列出殖民地已知的、能提供该知识经验的配方和建筑。</LL17XpSourcesPanelDesc>
   <LL17XpHeader>工作经验（已知配方）：</LL17XpHeader>

@@ -17,7 +17,7 @@ internal static class XpPopups
     private static readonly Dictionary<(int pawn, Def def), float> pending = [];
     private static readonly Dictionary<int, int> lastShown = [];
     private static readonly Dictionary<(int pawn, Def def), int> lastStalled = [];
-    // Banking counts as stalled below a fifth of the starting share, i.e. past 80% of the bar.
+    // Banking counts as stalled below a fifth of the starting share, i.e. past 60% of the bar (it stops at 75%).
     private const float StalledShare = 0.2f;
     private static Game? game;
 
