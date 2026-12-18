@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LL17SharedBuildKnowledge>건설 지식 공유</LL17SharedBuildKnowledge>
+  <LL17SharedBuildKnowledgeDesc>지도에 있는 자유 정착민들이 함께 필요한 지식을 알고 있으면 건설자 본인이 몰라도 건물의 지식 요구 조건이 충족됩니다.</LL17SharedBuildKnowledgeDesc>
+  <LL17AutoSelfStudy>청사진 자동 자습</LL17AutoSelfStudy>
+  <LL17AutoSelfStudyDesc>플레이어 청사진에 정착지의 누구도 모르는 지식이 필요하면, 한가한 연구자가 필요할 경우 선행 지식을 거쳐 스스로 공부를 시작합니다. 이미 자습 중인 정착민은 선택을 유지합니다.</LL17AutoSelfStudyDesc>
+  <LL17SelfStudyButton>정착민 자습 버튼</LL17SelfStudyButton>
+  <LL17SelfStudyNone>자습: 없음</LL17SelfStudyNone>
+  <LL17SelfStudyLabel>자습: {0} {1}%</LL17SelfStudyLabel>
+  <LL17SelfStudyDesc>이 정착민이 연구 작업 중에 스스로 개척하는 지식입니다. 한 번에 하나만 가능합니다. 클릭하여 선택하거나 변경합니다.</LL17SelfStudyDesc>
+  <LL17SelfStudyStop>자습 중지</LL17SelfStudyStop>
+  <LL17AutoSelfStudyMessage>{0}: {2} 건설에 필요한 {1} 자습 시작.</LL17AutoSelfStudyMessage>
+</LanguageData>

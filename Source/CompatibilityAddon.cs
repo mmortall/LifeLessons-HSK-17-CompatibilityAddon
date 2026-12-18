@@ -65,6 +65,7 @@ public sealed class CompatibilityAddon : Mod
         ResearchGuards.Install(harmony);
         StudyGuards.Install(harmony);
         KnowledgeCompatibility.Install(harmony, dependency);
+        ColonyKnowledge.Install(harmony, dependency);
         Log.Message($"[LL-HSK] Original DLL unchanged; runtime methods patched={patched}; bridges={ApiBridges.Count}; unresolved={Failures.Count}");
     }
 }

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LL17SharedBuildKnowledge>共享建造知识</LL17SharedBuildKnowledge>
+  <LL17SharedBuildKnowledgeDesc>只要地图上的自由殖民者合起来掌握所需知识，建筑的知识要求即视为满足，而不只看建造者本人。</LL17SharedBuildKnowledgeDesc>
+  <LL17AutoSelfStudy>蓝图自动自学</LL17AutoSelfStudy>
+  <LL17AutoSelfStudyDesc>当玩家蓝图需要殖民地中无人掌握的知识时，空闲的研究者会开始自学该知识，必要时先学前置知识。已在自学的殖民者保持原有选择。</LL17AutoSelfStudyDesc>
+  <LL17SelfStudyButton>殖民者自学按钮</LL17SelfStudyButton>
+  <LL17SelfStudyNone>自学：无</LL17SelfStudyNone>
+  <LL17SelfStudyLabel>自学：{0} {1}%</LL17SelfStudyLabel>
+  <LL17SelfStudyDesc>该殖民者在研究工作中自行钻研的知识。一次只能一项。点击以选择或更换。</LL17SelfStudyDesc>
+  <LL17SelfStudyStop>停止自学</LL17SelfStudyStop>
+  <LL17AutoSelfStudyMessage>{0}：自学{1}，建造{2}需要它。</LL17AutoSelfStudyMessage>
+</LanguageData>

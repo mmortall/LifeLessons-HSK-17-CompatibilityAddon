@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LL17SharedBuildKnowledge>Общие строительные знания</LL17SharedBuildKnowledge>
+  <LL17SharedBuildKnowledgeDesc>Требования постройки к знаниям выполнены, если их вместе знают свободные колонисты на карте, а не только строитель.</LL17SharedBuildKnowledgeDesc>
+  <LL17AutoSelfStudy>Автосамообучение для чертежей</LL17AutoSelfStudy>
+  <LL17AutoSelfStudyDesc>Если для чертежа игрока нужны знания, которых нет ни у кого в колонии, свободный исследователь начинает изучать их сам, при необходимости через предварительное знание. Колонист, который уже занят самообучением, сохраняет свой выбор.</LL17AutoSelfStudyDesc>
+  <LL17SelfStudyButton>Кнопка самообучения у колонистов</LL17SelfStudyButton>
+  <LL17SelfStudyNone>Самообучение: нет</LL17SelfStudyNone>
+  <LL17SelfStudyLabel>Самообучение: {0} {1}%</LL17SelfStudyLabel>
+  <LL17SelfStudyDesc>Знание, которое колонист изучает сам в рамках работы «Исследование». Только одно за раз. Нажмите, чтобы выбрать или сменить.</LL17SelfStudyDesc>
+  <LL17SelfStudyStop>Прекратить самообучение</LL17SelfStudyStop>
+  <LL17AutoSelfStudyMessage>{0}: самообучение «{1}», это нужно для постройки «{2}».</LL17AutoSelfStudyMessage>
+</LanguageData>

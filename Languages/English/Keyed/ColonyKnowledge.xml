@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LL17SharedBuildKnowledge>Shared construction knowledge</LL17SharedBuildKnowledge>
+  <LL17SharedBuildKnowledgeDesc>A building's knowledge requirements are met when the free colonists on the map know them between them, not only the builder.</LL17SharedBuildKnowledgeDesc>
+  <LL17AutoSelfStudy>Auto self-study for blueprints</LL17AutoSelfStudy>
+  <LL17AutoSelfStudyDesc>When a player blueprint needs knowledge nobody in the colony has, an idle researcher starts self-studying it, through a prerequisite if needed. A colonist who already self-studies keeps its choice.</LL17AutoSelfStudyDesc>
+  <LL17SelfStudyButton>Self-study button on colonists</LL17SelfStudyButton>
+  <LL17SelfStudyNone>Self-study: none</LL17SelfStudyNone>
+  <LL17SelfStudyLabel>Self-study: {0} {1}%</LL17SelfStudyLabel>
+  <LL17SelfStudyDesc>The knowledge this colonist pioneers on its own during Research work. One at a time. Click to pick or change it.</LL17SelfStudyDesc>
+  <LL17SelfStudyStop>Stop self-study</LL17SelfStudyStop>
+  <LL17AutoSelfStudyMessage>{0}: self-study {1}, needed to build {2}.</LL17AutoSelfStudyMessage>
+</LanguageData>

@@ -14,6 +14,7 @@ public sealed class KnowledgeSettings : ModSettings
     internal int[] Levels = [5,10,15,20];
     internal int Intellectual = 5, Passion = 6, Ordinary = 10, Age = 18;
     internal bool Specialties=true, ShareResearch, Starts=true, Talents=true, Beliefs=true;
+    internal bool SharedBuildKnowledge=true, AutoSelfStudy=true, SelfStudyButton=true;
     internal bool Context => Preset==KnowledgePreset.Custom && !IgnoreStories;
     internal bool Skills => Preset == KnowledgePreset.Custom && SkillBasedKnowledge;
     internal bool IgnoreStories => Skills && Policy == SkillPolicy.Replace;
@@ -39,6 +40,9 @@ public sealed class KnowledgeSettings : ModSettings
         Scribe_Values.Look(ref Passion,"passion",6);
         Scribe_Values.Look(ref Ordinary,"ordinary",10);
         Scribe_Values.Look(ref Age,"age",18);
+        Scribe_Values.Look(ref SharedBuildKnowledge,"sharedBuildKnowledge",true);
+        Scribe_Values.Look(ref AutoSelfStudy,"autoSelfStudy",true);
+        Scribe_Values.Look(ref SelfStudyButton,"selfStudyButton",true);
         for(int i=0;i<4;i++)
         {
             Scribe_Values.Look(ref Levels[i],"tier"+i,5*(i+1));
@@ -89,6 +93,11 @@ public sealed class KnowledgeSettings : ModSettings
                 Scale("Age",ref Age,13,25);
             }
         }
+        list.GapLine();
+        list.CheckboxLabeled(T("SharedBuildKnowledge"),ref SharedBuildKnowledge,T("SharedBuildKnowledgeDesc"));
+        list.CheckboxLabeled(T("AutoSelfStudy"),ref AutoSelfStudy,T("AutoSelfStudyDesc"));
+        list.CheckboxLabeled(T("SelfStudyButton"),ref SelfStudyButton);
+        list.Gap();
         list.Label(T("Keep"));
         if(list.ButtonText(T("Reset")))
         {
@@ -96,6 +105,7 @@ public sealed class KnowledgeSettings : ModSettings
             Policy=SkillPolicy.Unlock;
             ShareResearch=false;
             Specialties=Original=Hsk=SkillBasedKnowledge=Starts=Talents=Beliefs=true;
+            SharedBuildKnowledge=AutoSelfStudy=SelfStudyButton=true;
             Levels=[5,10,15,20];
             Intellectual=5; Passion=6; Ordinary=10; Age=18;
         }

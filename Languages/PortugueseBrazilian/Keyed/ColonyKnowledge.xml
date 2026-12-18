@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LL17SharedBuildKnowledge>Conhecimento de construção compartilhado</LL17SharedBuildKnowledge>
+  <LL17SharedBuildKnowledgeDesc>Os requisitos de conhecimento de uma construção são cumpridos se os colonos livres do mapa os conhecem juntos, não só o construtor.</LL17SharedBuildKnowledgeDesc>
+  <LL17AutoSelfStudy>Autoestudo para plantas</LL17AutoSelfStudy>
+  <LL17AutoSelfStudyDesc>Se uma planta do jogador precisa de um conhecimento que ninguém na colônia tem, um pesquisador livre começa a estudá-lo sozinho, passando por um pré-requisito se necessário. Um colono que já faz autoestudo mantém a escolha.</LL17AutoSelfStudyDesc>
+  <LL17SelfStudyButton>Botão de autoestudo nos colonos</LL17SelfStudyButton>
+  <LL17SelfStudyNone>Autoestudo: nenhum</LL17SelfStudyNone>
+  <LL17SelfStudyLabel>Autoestudo: {0} {1}%</LL17SelfStudyLabel>
+  <LL17SelfStudyDesc>O conhecimento que este colono estuda sozinho durante o trabalho de Pesquisa. Um por vez. Clique para escolher ou trocar.</LL17SelfStudyDesc>
+  <LL17SelfStudyStop>Parar autoestudo</LL17SelfStudyStop>
+  <LL17AutoSelfStudyMessage>{0}: autoestudo de {1}, necessário para construir {2}.</LL17AutoSelfStudyMessage>
+</LanguageData>
