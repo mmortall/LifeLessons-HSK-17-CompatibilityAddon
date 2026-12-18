@@ -10,4 +10,24 @@
   <LL17SelfStudyDesc>The knowledge this colonist pioneers on its own during Research work. One at a time. Click to pick or change it.</LL17SelfStudyDesc>
   <LL17SelfStudyStop>Stop self-study</LL17SelfStudyStop>
   <LL17AutoSelfStudyMessage>{0}: self-study {1}, needed to build {2}.</LL17AutoSelfStudyMessage>
+  <LL17BankLockedXp>Keep xp without the basics</LL17BankLockedXp>
+  <LL17BankLockedXpDesc>Work xp for a knowledge whose basics a colonist has not finished is kept instead of lost. The knowledge opens once the basics are done.</LL17BankLockedXpDesc>
+  <LL17XpSourcesPanel>"Xp from work" panel</LL17XpSourcesPanel>
+  <LL17XpSourcesPanelDesc>The knowledge viewer lists, under the selected knowledge, the recipes and buildings the colony knows that give xp in it.</LL17XpSourcesPanelDesc>
+  <LL17XpHeader>Xp from work (known recipes):</LL17XpHeader>
+  <LL17XpNone>The colony does not know any such recipe yet.</LL17XpNone>
+  <LL17XpUnknown>{0} more after technologies not yet researched.</LL17XpUnknown>
+  <LL17XpBuild>Construction: {0}</LL17XpBuild>
+  <LL17XpClick>Click to open its info card.</LL17XpClick>
+  <LL17XpNeedsFirst>Needs first: {0}.</LL17XpNeedsFirst>
+  <LL17XpCanLearn>Can learn now: {0}.</LL17XpCanLearn>
+  <LL17XpNobody>No colonist can learn this now.</LL17XpNobody>
+  <LL17XpBanking>Colonists without the basics keep the xp; the knowledge opens after them.</LL17XpBanking>
+  <LL17ColonistTalks>Colonists teach each other</LL17ColonistTalks>
+  <LL17ColonistTalksDesc>In a chat a colonist sometimes tells another about a knowledge the other lacks. The listener gains theory (up to 2 times a day).</LL17ColonistTalksDesc>
+  <LL17XpPopups>Knowledge xp popups</LL17XpPopups>
+  <LL17XpPopupsDesc>Show "+N knowledge" over a colonist who gains knowledge xp.</LL17XpPopupsDesc>
+  <LL17TalkMessage>{0} told {1} about {2}: +{3} theory.</LL17TalkMessage>
+  <LL17XpPopup>+{0} {1}</LL17XpPopup>
+  <LL17XpPopupBanked>+{0} {1} (kept)</LL17XpPopupBanked>
 </LanguageData>

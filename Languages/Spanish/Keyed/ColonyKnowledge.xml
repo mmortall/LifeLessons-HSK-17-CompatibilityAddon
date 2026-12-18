@@ -10,4 +10,24 @@
   <LL17SelfStudyDesc>El conocimiento que este colono investiga por su cuenta durante el trabajo de Investigación. Uno a la vez. Pulsa para elegirlo o cambiarlo.</LL17SelfStudyDesc>
   <LL17SelfStudyStop>Detener autoaprendizaje</LL17SelfStudyStop>
   <LL17AutoSelfStudyMessage>{0}: autoaprendizaje de {1}, necesario para construir {2}.</LL17AutoSelfStudyMessage>
+  <LL17BankLockedXp>Guardar experiencia sin las bases</LL17BankLockedXp>
+  <LL17BankLockedXpDesc>La experiencia de trabajo en un conocimiento cuyas bases el colono no ha completado se guarda en lugar de perderse. El conocimiento se abre al completar las bases.</LL17BankLockedXpDesc>
+  <LL17XpSourcesPanel>Panel «Experiencia por trabajo»</LL17XpSourcesPanel>
+  <LL17XpSourcesPanelDesc>El visor de conocimientos muestra, bajo el conocimiento elegido, las recetas y construcciones conocidas por la colonia que dan experiencia en él.</LL17XpSourcesPanelDesc>
+  <LL17XpHeader>Experiencia por trabajo (recetas conocidas):</LL17XpHeader>
+  <LL17XpNone>La colonia aún no conoce ninguna receta así.</LL17XpNone>
+  <LL17XpUnknown>{0} más tras investigar tecnologías aún desconocidas.</LL17XpUnknown>
+  <LL17XpBuild>Construcción: {0}</LL17XpBuild>
+  <LL17XpClick>Pulsa para abrir su ficha.</LL17XpClick>
+  <LL17XpNeedsFirst>Requiere antes: {0}.</LL17XpNeedsFirst>
+  <LL17XpCanLearn>Pueden aprender ahora: {0}.</LL17XpCanLearn>
+  <LL17XpNobody>Ningún colono puede aprender esto ahora.</LL17XpNobody>
+  <LL17XpBanking>Quien no tiene las bases guarda la experiencia; el conocimiento se abre después.</LL17XpBanking>
+  <LL17ColonistTalks>Los colonos se enseñan entre sí</LL17ColonistTalks>
+  <LL17ColonistTalksDesc>En una charla, un colono a veces le cuenta a otro un conocimiento que este no tiene. El oyente gana teoría (hasta 2 veces al día).</LL17ColonistTalksDesc>
+  <LL17XpPopups>Experiencia de conocimiento flotante</LL17XpPopups>
+  <LL17XpPopupsDesc>Mostrar "+N conocimiento" sobre el colono que gana experiencia de conocimiento.</LL17XpPopupsDesc>
+  <LL17TalkMessage>{0} le habló a {1} de {2}: +{3} de teoría.</LL17TalkMessage>
+  <LL17XpPopup>+{0} {1}</LL17XpPopup>
+  <LL17XpPopupBanked>+{0} {1} (guardada)</LL17XpPopupBanked>
 </LanguageData>

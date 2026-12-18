@@ -14,7 +14,7 @@ public sealed class KnowledgeSettings : ModSettings
     internal int[] Levels = [5,10,15,20];
     internal int Intellectual = 5, Passion = 6, Ordinary = 10, Age = 18;
     internal bool Specialties=true, ShareResearch, Starts=true, Talents=true, Beliefs=true;
-    internal bool SharedBuildKnowledge=true, AutoSelfStudy=true, SelfStudyButton=true;
+    internal bool SharedBuildKnowledge=true, AutoSelfStudy=true, SelfStudyButton=true, BankLockedXp=true, XpSourcesPanel=true, ColonistTalks=true, XpPopups=true;
     internal bool Context => Preset==KnowledgePreset.Custom && !IgnoreStories;
     internal bool Skills => Preset == KnowledgePreset.Custom && SkillBasedKnowledge;
     internal bool IgnoreStories => Skills && Policy == SkillPolicy.Replace;
@@ -43,6 +43,10 @@ public sealed class KnowledgeSettings : ModSettings
         Scribe_Values.Look(ref SharedBuildKnowledge,"sharedBuildKnowledge",true);
         Scribe_Values.Look(ref AutoSelfStudy,"autoSelfStudy",true);
         Scribe_Values.Look(ref SelfStudyButton,"selfStudyButton",true);
+        Scribe_Values.Look(ref BankLockedXp,"bankLockedXp",true);
+        Scribe_Values.Look(ref XpSourcesPanel,"xpSourcesPanel",true);
+        Scribe_Values.Look(ref ColonistTalks,"colonistTalks",true);
+        Scribe_Values.Look(ref XpPopups,"xpPopups",true);
         for(int i=0;i<4;i++)
         {
             Scribe_Values.Look(ref Levels[i],"tier"+i,5*(i+1));
@@ -97,6 +101,10 @@ public sealed class KnowledgeSettings : ModSettings
         list.CheckboxLabeled(T("SharedBuildKnowledge"),ref SharedBuildKnowledge,T("SharedBuildKnowledgeDesc"));
         list.CheckboxLabeled(T("AutoSelfStudy"),ref AutoSelfStudy,T("AutoSelfStudyDesc"));
         list.CheckboxLabeled(T("SelfStudyButton"),ref SelfStudyButton);
+        list.CheckboxLabeled(T("BankLockedXp"),ref BankLockedXp,T("BankLockedXpDesc"));
+        list.CheckboxLabeled(T("XpSourcesPanel"),ref XpSourcesPanel,T("XpSourcesPanelDesc"));
+        list.CheckboxLabeled(T("ColonistTalks"),ref ColonistTalks,T("ColonistTalksDesc"));
+        list.CheckboxLabeled(T("XpPopups"),ref XpPopups,T("XpPopupsDesc"));
         list.Gap();
         list.Label(T("Keep"));
         if(list.ButtonText(T("Reset")))
@@ -105,7 +113,7 @@ public sealed class KnowledgeSettings : ModSettings
             Policy=SkillPolicy.Unlock;
             ShareResearch=false;
             Specialties=Original=Hsk=SkillBasedKnowledge=Starts=Talents=Beliefs=true;
-            SharedBuildKnowledge=AutoSelfStudy=SelfStudyButton=true;
+            SharedBuildKnowledge=AutoSelfStudy=SelfStudyButton=BankLockedXp=XpSourcesPanel=ColonistTalks=XpPopups=true;
             Levels=[5,10,15,20];
             Intellectual=5; Passion=6; Ordinary=10; Age=18;
         }

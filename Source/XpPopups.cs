@@ -1,0 +1,51 @@
+using System.Reflection;
+using HarmonyLib;
+using RimWorld;
+using UnityEngine;
+using Verse;
+
+namespace LifeLessonsHskAddon;
+
+// Floating "+12 Basic Chemistry" text over a pawn when knowledge xp comes in, like vanilla motes. Work gives xp
+// in tiny pieces every tick, so gains are summed per pawn and topic and shown at most every 600 ticks per pawn.
+// Banked xp (basics missing) is shown grey with a "kept" mark; a gain that finishes a topic is left to the letter.
+internal static class XpPopups
+{
+    private const float MinShown = 5f;
+    private const int Interval = 600;
+    private static readonly Dictionary<(int pawn, Def def), float> pending = [];
+    private static readonly Dictionary<int, int> lastShown = [];
+
+    internal static void Install(Harmony harmony, Assembly dependency)
+    {
+        var gain = AccessTools.Method(dependency.GetType("LifeLessons.ProficiencyComp"), "TryGainXp")
+            ?? throw new InvalidOperationException("Life Lessons xp API changed");
+        harmony.Patch(gain, prefix: new HarmonyMethod(typeof(XpPopups), nameof(Before)) { priority = Priority.First },
+            postfix: new HarmonyMethod(typeof(XpPopups), nameof(After)));
+    }
+
+    private static void Before(object __instance, object[] __args, out float __state) =>
+        __state = __args[1] is { } def ? LockedKnowledge.Earned(__instance, def) : 0f;
+
+    private static void After(object __instance, object[] __args, float __state)
+    {
+        if (!KnowledgeCompatibility.Options.XpPopups || __args[1] is not Def def || ((ThingComp)__instance).parent is not Pawn pawn
+            || !pawn.Spawned || pawn.Map == null || !pawn.IsColonist) return;
+        if (LockedKnowledge.RecordComplete(__instance, def)) { pending.Remove((pawn.thingIDNumber, def)); return; }
+        float gained = LockedKnowledge.Earned(__instance, def) - __state;
+        if (gained <= 0f) return;
+        var key = (pawn.thingIDNumber, def);
+        float sum = pending.TryGetValue(key, out float had) ? had + gained : gained;
+        int now = Find.TickManager.TicksGame;
+        if (sum < MinShown || lastShown.TryGetValue(pawn.thingIDNumber, out int last) && now - last < Interval && now >= last)
+        {
+            pending[key] = sum;
+            return;
+        }
+        pending.Remove(key);
+        lastShown[pawn.thingIDNumber] = now;
+        bool banked = !LockedKnowledge.CanLearn(__instance, def);
+        string text = (banked ? "LL17XpPopupBanked" : "LL17XpPopup").Translate(sum.ToString("0"), def.label);
+        MoteMaker.ThrowText(pawn.DrawPos + new Vector3(0f, 0f, 0.4f), pawn.Map, text, banked ? Color.gray : new Color(0.6f, 0.85f, 1f), 3.5f);
+    }
+}

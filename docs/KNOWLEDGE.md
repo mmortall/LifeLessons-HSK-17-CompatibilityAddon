@@ -44,6 +44,15 @@ An eligible racial specialty, positive skill aptitude or matching ideology adds 
 - The 151 additional rules cover 19 base game and DLC entries, 8 Core SK, 2 Skynet, 79 Childhood Backstories and 43 Elderhood entries. 118 award subjects. 33 deliberately grant none, including placeholders and specializations without a relevant subject. These count as covered. Elderhood uses its own pawn component.
 - A land steward gets PlantCare and Geology from managing both industries. A bookworm who stopped reading retains literacy. A tribal archer gets no medical qualification from archery. These are balance choices. Background grants follow Life Lessons prerequisites.
 
+## Learning in play
+
+Each option below is on by default and can be turned off in the addon settings.
+
+- **Keep xp without the basics.** Life Lessons drops all xp for a topic whose prerequisite is unfinished. The addon keeps it instead, in the topic's record, without opening the topic. Once the last prerequisite is done, a topic whose kept xp is full opens with the usual letter. The daily cap and learning modifiers still apply.
+- **Xp sources panel.** The knowledge viewer lists the recipes the colony can make now that give xp for the selected topic, with their benches. It also lists the buildings that teach the topic, the missing prerequisites and which colonists can learn the topic now. Recipes behind unfinished research are counted but not named.
+- **Colonists teach each other.** After a chitchat (20%) or a deep talk (35%), a colonist may tell another about a topic the speaker has finished and the listener has not. The listener gains 15–75 theory, scaled by the listener's Intellectual skill and the speaker's Social skill. Topics the listener can study now come first. With kept xp on, a topic the listener cannot study yet is kept. Each listener learns this way at most twice a day.
+- **Xp popups.** A floating "+N topic" text appears over a colonist who gains knowledge xp. Small work gains are summed and shown at most every 600 ticks for each colonist. Kept xp is shown grey. A gain that completes a topic is left to the letter.
+
 ## Profile audit
 
 An isolated alpha.5 run evaluated each of 1,482 backgrounds without skill grants or a second contributing story. 257 did not independently grant literacy. This alone is not evidence of illiteracy. For example, tracking animals and reading books are distinct skills. Later life or skill rules may grant literacy.

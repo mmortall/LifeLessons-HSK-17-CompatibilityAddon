@@ -10,4 +10,24 @@
   <LL17SelfStudyDesc>Знання, яке колоніст вивчає сам під час роботи «Дослідження». Лише одне за раз. Натисніть, щоб вибрати або змінити.</LL17SelfStudyDesc>
   <LL17SelfStudyStop>Припинити самонавчання</LL17SelfStudyStop>
   <LL17AutoSelfStudyMessage>{0}: самонавчання «{1}», це потрібно для споруди «{2}».</LL17AutoSelfStudyMessage>
+  <LL17BankLockedXp>Накопичувати досвід без основ</LL17BankLockedXp>
+  <LL17BankLockedXpDesc>Досвід за роботу за знанням, для якого колоніст ще не вивчив основи, не зникає, а накопичується. Знання відкриється, коли основи буде вивчено.</LL17BankLockedXpDesc>
+  <LL17XpSourcesPanel>Панель «Досвід за роботу»</LL17XpSourcesPanel>
+  <LL17XpSourcesPanelDesc>У вікні знань під вибраним знанням показано відомі колонії рецепти й будівлі, які дають за ним досвід.</LL17XpSourcesPanelDesc>
+  <LL17XpHeader>Досвід за роботу (відомі рецепти):</LL17XpHeader>
+  <LL17XpNone>Колонія поки не знає жодного такого рецепта.</LL17XpNone>
+  <LL17XpUnknown>Ще {0} — після вивчення поки невідомих технологій.</LL17XpUnknown>
+  <LL17XpBuild>Будівництво: {0}</LL17XpBuild>
+  <LL17XpClick>Натисніть, щоб відкрити картку.</LL17XpClick>
+  <LL17XpNeedsFirst>Спершу потрібно: {0}.</LL17XpNeedsFirst>
+  <LL17XpCanLearn>Можуть навчатися зараз: {0}.</LL17XpCanLearn>
+  <LL17XpNobody>Зараз жоден колоніст не може цього навчатися.</LL17XpNobody>
+  <LL17XpBanking>Хто не має основ, накопичує досвід, і знання відкриється після них.</LL17XpBanking>
+  <LL17ColonistTalks>Колоністи вчать одне одного</LL17ColonistTalks>
+  <LL17ColonistTalksDesc>У розмові колоніст іноді розповідає іншому про знання, якого той ще не має. Слухач отримує теорію (до 2 разів на день).</LL17ColonistTalksDesc>
+  <LL17XpPopups>Спливаючий досвід знань</LL17XpPopups>
+  <LL17XpPopupsDesc>Показувати над колоністом «+N знання», коли він отримує досвід знань.</LL17XpPopupsDesc>
+  <LL17TalkMessage>{0} розповів(ла) {1} про «{2}»: +{3} теорії.</LL17TalkMessage>
+  <LL17XpPopup>+{0} {1}</LL17XpPopup>
+  <LL17XpPopupBanked>+{0} {1} (накопичується)</LL17XpPopupBanked>
 </LanguageData>
