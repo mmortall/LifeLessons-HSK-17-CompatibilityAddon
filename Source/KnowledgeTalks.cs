@@ -14,6 +14,7 @@ internal static class KnowledgeTalks
     private const float BaseXp = 30f;
     private static readonly Dictionary<int, int> talksToday = [];
     private static int day = -1;
+    private static Game? game;
 
     internal static void Install(Harmony harmony) =>
         harmony.Patch(AccessTools.Method(typeof(Pawn_InteractionsTracker), nameof(Pawn_InteractionsTracker.TryInteractWith)),
@@ -32,9 +33,10 @@ internal static class KnowledgeTalks
     internal static bool TryTeach(Pawn speaker, Pawn listener)
     {
         if (LockedKnowledge.CompOf(speaker) is not { } sc || LockedKnowledge.CompOf(listener) is not { } lc) return false;
-        if (GenDate.DaysPassed != day) { day = GenDate.DaysPassed; talksToday.Clear(); }
+        if (GenDate.DaysPassed != day || Current.Game != game) { day = GenDate.DaysPassed; game = Current.Game; talksToday.Clear(); }
         if (talksToday.TryGetValue(listener.thingIDNumber, out int n) && n >= PerListenerPerDay) return false;
-        var topics = LockedKnowledge.Completed(sc).Where(d => !LockedKnowledge.Done(lc, d)).ToList();
+        // Talks give theory only, so a topic whose theory bar is already full has nothing to give.
+        var topics = LockedKnowledge.Completed(sc).Where(d => !LockedKnowledge.Done(lc, d) && LockedKnowledge.TheoryLeft(lc, d) > 0f).ToList();
         var open = topics.Where(d => LockedKnowledge.CanLearn(lc, d)).ToList();
         var pool = open.Count > 0 ? open
             : KnowledgeCompatibility.Options.BankLockedXp ? topics.Where(d => LockedKnowledge.Locked(lc, d)).ToList() : [];

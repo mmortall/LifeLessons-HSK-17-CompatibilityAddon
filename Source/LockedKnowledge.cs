@@ -65,6 +65,9 @@ internal static class LockedKnowledge
     internal static bool RecordComplete(object comp, object def) => IsComplete(comp, def);
     internal static void Gain(object comp, object def, float xp, string type) => gainXp.Invoke(comp, [xp, def, Enum.Parse(practicalType.GetType(), type)]);
     internal static IEnumerable<Def> Completed(object comp) => ((IList)completed.GetValue(comp)!).Cast<Def>();
+    // Theory still missing before the topic's theoretical bar is full.
+    internal static float TheoryLeft(object comp, object def) =>
+        (int)costTheoretical.GetValue(def)! - (record.Invoke(comp, [def]) is { } rec ? (float)theoretical.GetValue(rec)! : 0f);
 
     // Not finished, learnable by its conditions, but some prerequisite is missing.
     internal static bool Locked(object comp, object def)
@@ -95,11 +98,18 @@ internal static class LockedKnowledge
         float cost = (int)costPractical.GetValue(def)! + (int)costTheoretical.GetValue(def)!;
         float today = (float)earnedToday.GetValue(rec)!, total = (float)totalToday.GetValue(__instance)!;
         if (today >= cost * 0.2f || total >= 1000f) xp *= 0.2f;
-        earnedToday.SetValue(rec, today + xp);
-        totalToday.SetValue(__instance, total + xp);
+        float before = Earned(__instance, def);
         addXp.Invoke(rec, [xp, __args[2]]);
         completeField.SetValue(rec, false);
-        lastTick.SetValue(rec, Find.TickManager?.TicksGame ?? 0);
+        // Only what the capped bars really took counts toward the daily limits: a full banked topic must not
+        // eat the pawn's daily allowance while routine work keeps feeding it.
+        float gained = Earned(__instance, def) - before;
+        if (gained > 0f)
+        {
+            earnedToday.SetValue(rec, today + gained);
+            totalToday.SetValue(__instance, total + gained);
+            lastTick.SetValue(rec, Find.TickManager?.TicksGame ?? 0);
+        }
         return false;
     }
 

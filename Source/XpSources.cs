@@ -52,7 +52,8 @@ internal static class XpSources
         var allBuildings = (buildingsOf.Invoke(null, [def]) as IEnumerable)?.Cast<ThingDef>().ToList() ?? [];
         recipes = all.Where(IsKnown).OrderBy(r => r.label).ToList();
         buildings = allBuildings.Where(b => b.BuildableByPlayer && Researched(b)).OrderBy(b => b.label).ToList();
-        unknown = all.Count - recipes.Count + allBuildings.Count - buildings.Count;
+        // Only what research would open: not recipes without any user, not buildings the player can never build.
+        unknown = all.Count(r => !IsKnown(r) && r.AllRecipeUsers.Any()) + allBuildings.Count(b => b.BuildableByPlayer && !Researched(b));
     }
 
     private static object? CompOf(Pawn p) => p.AllComps?.FirstOrDefault(comp.IsInstanceOfType);
@@ -65,7 +66,7 @@ internal static class XpSources
         var colonists = PawnsFinder.AllMaps_FreeColonistsSpawned.Where(p => CompOf(p) != null).ToList();
         var pre = (prerequisites.GetValue(def) as IEnumerable)?.Cast<Def>().ToList() ?? [];
         var learners = colonists.Where(p => (bool)canLearn.Invoke(CompOf(p), [def])!).Select(p => p.LabelShort).ToList();
-        var lacking = colonists.Where(p => !((IList)completed.GetValue(CompOf(p))!).Contains(def) && pre.Any(d => !((IList)completed.GetValue(CompOf(p))!).Contains(d))).ToList();
+        var lacking = colonists.Where(p => LockedKnowledge.Locked(CompOf(p)!, def)).ToList();
         if (pre.Count > 0) Label(displayRect, ref y, T("XpNeedsFirst", string.Join(", ", pre.Select(d => d.label))));
         if (colonists.Count > 0) Label(displayRect, ref y, learners.Count > 0 ? T("XpCanLearn", string.Join(", ", learners)) : T("XpNobody"));
         if (lacking.Count > 0 && KnowledgeCompatibility.Options.BankLockedXp) Label(displayRect, ref y, T("XpBanking"));

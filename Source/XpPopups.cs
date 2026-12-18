@@ -15,6 +15,7 @@ internal static class XpPopups
     private const int Interval = 600;
     private static readonly Dictionary<(int pawn, Def def), float> pending = [];
     private static readonly Dictionary<int, int> lastShown = [];
+    private static Game? game;
 
     internal static void Install(Harmony harmony, Assembly dependency)
     {
@@ -34,6 +35,7 @@ internal static class XpPopups
         if (LockedKnowledge.RecordComplete(__instance, def)) { pending.Remove((pawn.thingIDNumber, def)); return; }
         float gained = LockedKnowledge.Earned(__instance, def) - __state;
         if (gained <= 0f) return;
+        if (Current.Game != game) { game = Current.Game; pending.Clear(); lastShown.Clear(); }
         var key = (pawn.thingIDNumber, def);
         float sum = pending.TryGetValue(key, out float had) ? had + gained : gained;
         int now = Find.TickManager.TicksGame;
