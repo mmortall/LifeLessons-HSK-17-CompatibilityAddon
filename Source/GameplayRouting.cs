@@ -47,7 +47,16 @@ internal static class GameplayRouting
     {
         if (delta <= 0) return amount;
         Original("ToilsRecipe_DoRecipeWork_Patch", "GainXp").Invoke(null, [pawn,delta]);
+        // Life Lessons' ModifyWorkSpeed reads the recipe's proficiency extension and its unqualified penalty without null checks.
+        // Recipes that have neither (cremation, carbonizing, many mod recipes) would throw every tick and never finish.
+        if (!HasWorkSpeedPenalty(pawn.jobs?.curJob?.RecipeDef)) return amount;
         return (float)Original("ToilsRecipe_DoRecipeWork_Patch", "ModifyWorkSpeed").Invoke(null, [amount, pawn])!;
+    }
+    private static bool HasWorkSpeedPenalty(RecipeDef? recipe)
+    {
+        if (recipe == null) return false;
+        var extension = AccessTools.Method(ApiBridges.Dependency.Assembly.GetType("LifeLessons.Util"), "GetExtensionFromRecipeDef")!.Invoke(null, [recipe]);
+        return extension != null && AccessTools.Property(extension.GetType(), "UnqualifiedPenalty")!.GetValue(extension) != null;
     }
     internal static IEnumerable<CodeInstruction> FinishRecipe(IEnumerable<CodeInstruction> instructions, MethodBase __originalMethod)
     {
