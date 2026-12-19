@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textbooks for Life Lessons subjects that have none of their own (Duncanois tree). Each is added only when
+     its subject exists, so another knowledge tree gets no broken book. They work like the others: on a classroom
+     shelf, students take them to boost lessons. -->
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/LifeLessons.ProficiencyDef[defName="Artisan"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs</xpath>
+      <value>
+          <ThingDef ParentName="LLTextbook_Base">
+            <defName>LLTextbook_Artisan</defName>
+            <label>textbook (artisan)</label>
+            <tradeTags><li>LLTextbooksBasic</li></tradeTags>
+            <graphicData><color>(184, 150, 96)</color></graphicData>
+            <statBases><MarketValue>350</MarketValue></statBases>
+            <comps>
+              <li Class="LifeLessons.CompProperties_ProficiencyLearningModifier">
+                <modifiers>
+                  <li><proficiency>Artisan</proficiency><ticksValid>20000</ticksValid><modifier>1.75</modifier><pioneeringLengthMult>0.5</pioneeringLengthMult><pioneeringModifierMult>2.0</pioneeringModifierMult></li>
+                </modifiers>
+              </li>
+            </comps>
+          </ThingDef>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/LifeLessons.ProficiencyDef[defName="Glassworking"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs</xpath>
+      <value>
+          <ThingDef ParentName="LLTextbook_Base">
+            <defName>LLTextbook_Glassworking</defName>
+            <label>textbook (glassworking)</label>
+            <tradeTags><li>LLTextbooksBasic</li></tradeTags>
+            <graphicData><color>(150, 220, 225)</color></graphicData>
+            <statBases><MarketValue>350</MarketValue></statBases>
+            <comps>
+              <li Class="LifeLessons.CompProperties_ProficiencyLearningModifier">
+                <modifiers>
+                  <li><proficiency>Glassworking</proficiency><ticksValid>20000</ticksValid><modifier>1.75</modifier><pioneeringLengthMult>0.5</pioneeringLengthMult><pioneeringModifierMult>2.0</pioneeringModifierMult></li>
+                </modifiers>
+              </li>
+            </comps>
+          </ThingDef>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/LifeLessons.ProficiencyDef[defName="Labourer"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs</xpath>
+      <value>
+          <ThingDef ParentName="LLTextbook_Base">
+            <defName>LLTextbook_Labourer</defName>
+            <label>textbook (manual labour)</label>
+            <tradeTags><li>LLTextbooksBasic</li></tradeTags>
+            <graphicData><color>(160, 110, 60)</color></graphicData>
+            <statBases><MarketValue>300</MarketValue></statBases>
+            <comps>
+              <li Class="LifeLessons.CompProperties_ProficiencyLearningModifier">
+                <modifiers>
+                  <li><proficiency>Labourer</proficiency><ticksValid>20000</ticksValid><modifier>1.75</modifier><pioneeringLengthMult>0.5</pioneeringLengthMult><pioneeringModifierMult>2.0</pioneeringModifierMult></li>
+                </modifiers>
+              </li>
+            </comps>
+          </ThingDef>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/LifeLessons.ProficiencyDef[defName="ArmorSmith"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs</xpath>
+      <value>
+          <ThingDef ParentName="LLTextbook_Base">
+            <defName>LLTextbook_ArmorSmith</defName>
+            <label>textbook (armorsmith)</label>
+            <tradeTags><li>LLTextbooksUncommon</li></tradeTags>
+            <graphicData><color>(96, 104, 120)</color></graphicData>
+            <statBases><MarketValue>600</MarketValue></statBases>
+            <comps>
+              <li Class="LifeLessons.CompProperties_ProficiencyLearningModifier">
+                <modifiers>
+                  <li><proficiency>ArmorSmith</proficiency><ticksValid>20000</ticksValid><modifier>1.75</modifier><pioneeringLengthMult>0.5</pioneeringLengthMult><pioneeringModifierMult>2.0</pioneeringModifierMult></li>
+                </modifiers>
+              </li>
+            </comps>
+          </ThingDef>
+      </value>
+    </match>
+  </Operation>
+</Patch>

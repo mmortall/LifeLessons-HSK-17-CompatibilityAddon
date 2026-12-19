@@ -53,6 +53,8 @@ Each option below is on by default and can be turned off in the addon settings.
 - **Colonists teach each other.** After a chitchat (20%) or a deep talk (35%), a colonist may tell another about a topic the speaker has finished and the listener has not. The listener gains about 8–113 theory before Life Lessons modifiers (base 30, ×0.5–2.5 for the listener's Intellectual skill, ×0.5–1.5 for the speaker's Social skill). Topics whose theory is already full are skipped; topics the listener can study now come first. With kept xp on, a topic the listener cannot study yet is kept. Each listener learns this way at most twice a day.
 - **Xp popups.** A floating "+N topic" text appears over a colonist who gains knowledge xp. Small work gains are summed and shown at most every 600 ticks for each colonist. Kept xp is shown grey with the missing basics. Once a kept bar is 20% full, an orange "learn the basics" line shows at most once a day per colonist and topic. A gain that completes a topic is left to the letter.
 
+- **Teachers, lessons and rumors.** Settlements and caravans sell teacher lessons (3 tiers) and textbooks; see [the README](../README.md#teachers-and-knowledge-trade). A lesson picks the pioneering topic first, then the least finished one, and follows the daily cap and kept-xp rules.
+
 ## Profile audit
 
 An isolated alpha.5 run evaluated each of 1,482 backgrounds without skill grants or a second contributing story. 257 did not independently grant literacy. This alone is not evidence of illiteracy. For example, tracking animals and reading books are distinct skills. Later life or skill rules may grant literacy.

@@ -57,6 +57,10 @@ Open **Mod settings → Life Lessons HSK 1.7 Compatibility Addon**. The default 
 
 Choose strict Life Lessons coverage, extended backstories alone, or a custom combination. Skill modes include missing-rule fallback, additive XP, full unlocks and skills alone. Four skill thresholds and literacy requirements are adjustable. Existing learned subjects and XP are retained. [Rules and skill table](docs/KNOWLEDGE.md) · [Настройки на русском](docs/INSTALL-RU.md).
 
+## Teachers and knowledge trade
+
+On by default; turn it off with **Teachers and knowledge trade** in the addon settings (needs a restart). Faction settlements and visiting caravans sell lessons from eight kinds of teachers (chemist, scholar, mechanic, craftsman, doctor, agronomist, cook, artist) in three tiers, plus textbooks, at a 30% markup. A lesson is used by one colonist: it gives theory and practice for the topic they need most (pioneering topic first, then the least finished one) and xp in the teacher's skill. Higher tiers reach deeper topics. Lessons respect the Life Lessons daily cap and kept-xp rules. Rumors (by radio, or from travelers) name a settlement that hosts a teacher for a while, and a dedicated teacher caravan visits from time to time. Reading a theory-only textbook at a lectern also gives theory. With the Duncanois tree, textbooks for Artisan, Glassworking, Labourer and ArmorSmith are added.
+
 ## Build and verification
 
 Use .NET SDK 10 and PowerShell 7:

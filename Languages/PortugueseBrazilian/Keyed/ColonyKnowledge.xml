@@ -33,4 +33,29 @@
   <LL17XpPopup>+{0} {1}</LL17XpPopup>
   <LL17XpPopupBanked>+{0} {1} (guardada, faltam: {2})</LL17XpPopupBanked>
   <LL17XpPopupStalled>{0}: a experiência acumula cada vez mais devagar. Aprenda as bases: {1}</LL17XpPopupStalled>
+  <LL17Teacher_chemist>químico</LL17Teacher_chemist>
+  <LL17Teacher_scholar>erudito</LL17Teacher_scholar>
+  <LL17Teacher_mechanic>mecânico</LL17Teacher_mechanic>
+  <LL17Teacher_craftsman>artesão</LL17Teacher_craftsman>
+  <LL17Teacher_doctor>médico</LL17Teacher_doctor>
+  <LL17Teacher_agronomist>agrônomo</LL17Teacher_agronomist>
+  <LL17Teacher_cook>cozinheiro</LL17Teacher_cook>
+  <LL17Teacher_artist>artista</LL17Teacher_artist>
+  <LL17TeacherTier1>adepto</LL17TeacherTier1>
+  <LL17TeacherTier2>mestre</LL17TeacherTier2>
+  <LL17TeacherTier3>sumidade</LL17TeacherTier3>
+  <LL17TeacherTitle>{0} {1}</LL17TeacherTitle>
+  <LL17LessonLearned>aprendido!</LL17LessonLearned>
+  <LL17LessonProgress>(agora {0})</LL17LessonProgress>
+  <LL17LessonDone>{0} estudou com um professor ({1}): {2} +{3} de teoria e +{4} de prática{5}; {6} +{7} de experiência.</LL17LessonDone>
+  <LL17CannotLearn>não pode aprender</LL17CannotLearn>
+  <LL17NothingToTeach>nada a ensinar: os temas já foram aprendidos ou faltam as bases</LL17NothingToTeach>
+  <LL17DailyCapTopic>hoje já aprendeu tudo o que podia sobre {0}; amanhã</LL17DailyCapTopic>
+  <LL17LessonInspect>Professor: {0} ({1}); habilidade: {2}</LL17LessonInspect>
+  <LL17RumorRadio>Uma transmissão de rádio diz</LL17RumorRadio>
+  <LL17RumorTravelers>Viajantes contam</LL17RumorTravelers>
+  <LL17RumorText>{0} que no assentamento {1} ({2}, a cerca de {3} quadrados de você) vive um {4} que aceita alunos pagantes.\n\nEnvie uma caravana para lá e compre as aulas: um colono estuda uma aula por cerca de uma hora e ganha conhecimento na área de {5}; quanto maior a habilidade de {5}, mais.\n\nO boato vale por cerca de mais 40 dias.</LL17RumorText>
+  <LL17RumorLabel>Boato: um {0} em {1}</LL17RumorLabel>
+  <LL17TeachersTrade>Professores e comércio de conhecimento (reiniciar)</LL17TeachersTrade>
+  <LL17TeachersTradeDesc>Assentamentos vendem livros didáticos e aulas, caravanas trazem professores, uma caravana de professores vem uma ou duas vezes por ano e boatos apontam sábios por perto. Uma aula dá teoria e prática em um tema da área do professor. Vale após reiniciar.</LL17TeachersTradeDesc>
 </LanguageData>

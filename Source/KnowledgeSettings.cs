@@ -16,7 +16,7 @@ public sealed class KnowledgeSettings : ModSettings
     // Share of banked xp kept while a topic is still locked, at an empty bar; it falls to zero as the bar fills.
     internal float BankedXpRate = 0.3f;
     internal bool Specialties=true, ShareResearch, Starts=true, Talents=true, Beliefs=true;
-    internal bool SharedBuildKnowledge=true, AutoSelfStudy=true, SelfStudyButton=true, BankLockedXp=true, XpSourcesPanel=true, ColonistTalks=true, XpPopups=true;
+    internal bool SharedBuildKnowledge=true, AutoSelfStudy=true, SelfStudyButton=true, BankLockedXp=true, XpSourcesPanel=true, ColonistTalks=true, XpPopups=true, TeachersTrade=true;
     internal bool Context => Preset==KnowledgePreset.Custom && !IgnoreStories;
     internal bool Skills => Preset == KnowledgePreset.Custom && SkillBasedKnowledge;
     internal bool IgnoreStories => Skills && Policy == SkillPolicy.Replace;
@@ -51,6 +51,7 @@ public sealed class KnowledgeSettings : ModSettings
         Scribe_Values.Look(ref XpSourcesPanel,"xpSourcesPanel",true);
         Scribe_Values.Look(ref ColonistTalks,"colonistTalks",true);
         Scribe_Values.Look(ref XpPopups,"xpPopups",true);
+        Scribe_Values.Look(ref TeachersTrade,"teachersTrade",true);
         for(int i=0;i<4;i++)
         {
             Scribe_Values.Look(ref Levels[i],"tier"+i,5*(i+1));
@@ -114,6 +115,7 @@ public sealed class KnowledgeSettings : ModSettings
         list.CheckboxLabeled(T("XpSourcesPanel"),ref XpSourcesPanel,T("XpSourcesPanelDesc"));
         list.CheckboxLabeled(T("ColonistTalks"),ref ColonistTalks,T("ColonistTalksDesc"));
         list.CheckboxLabeled(T("XpPopups"),ref XpPopups,T("XpPopupsDesc"));
+        list.CheckboxLabeled(T("TeachersTrade"),ref TeachersTrade,T("TeachersTradeDesc"));
         list.Gap();
         list.Label(T("Keep"));
         if(list.ButtonText(T("Reset")))
@@ -122,7 +124,7 @@ public sealed class KnowledgeSettings : ModSettings
             Policy=SkillPolicy.Unlock;
             ShareResearch=false;
             Specialties=Original=Hsk=SkillBasedKnowledge=Starts=Talents=Beliefs=true;
-            SharedBuildKnowledge=AutoSelfStudy=SelfStudyButton=BankLockedXp=XpSourcesPanel=ColonistTalks=XpPopups=true;
+            SharedBuildKnowledge=AutoSelfStudy=SelfStudyButton=BankLockedXp=XpSourcesPanel=ColonistTalks=XpPopups=TeachersTrade=true;
             BankedXpRate=0.3f;
             Levels=[5,10,15,20];
             Intellectual=5; Passion=6; Ordinary=10; Age=18;
