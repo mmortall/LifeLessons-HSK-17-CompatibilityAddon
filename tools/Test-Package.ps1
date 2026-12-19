@@ -4,7 +4,7 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $zip = [IO.Compression.ZipFile]::OpenRead([IO.Path]::GetFullPath($Archive))
 try {
-    $required = @('About/About.xml','Assemblies/LifeLessonsHskAddon.dll','README.md','LICENSE','docs/DISTRIBUTION.md','docs/INSTALL-RU.md','docs/KNOWLEDGE.md','docs/SCENARIOS.md')
+    $required = @('About/About.xml','Assemblies/LifeLessonsHskAddon.dll','Defs/Teachers.xml','Patches/Textbooks.xml','README.md','LICENSE','docs/DISTRIBUTION.md','docs/INSTALL-RU.md','docs/KNOWLEDGE.md','docs/SCENARIOS.md')
     $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
     $xmlCount = 0
     foreach ($entry in $zip.Entries) {
