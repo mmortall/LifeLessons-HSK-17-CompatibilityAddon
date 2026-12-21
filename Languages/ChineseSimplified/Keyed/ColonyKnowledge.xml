@@ -47,15 +47,17 @@
   <LL17TeacherTitle>{1}{0}</LL17TeacherTitle>
   <LL17LessonLearned>已学会！</LL17LessonLearned>
   <LL17LessonProgress>（现为 {0}）</LL17LessonProgress>
-  <LL17LessonDone>{0} 跟老师（{1}）上了一课：{2} 理论 +{3}，实践 +{4}{5}；{6} 经验 +{7}。</LL17LessonDone>
+  <LL17LessonDone>{0} 用学习套件（{1}）学习：{2} 理论 +{3}，实践 +{4}{5}；{6} 经验 +{7}。</LL17LessonDone>
+  <LL17StudyPlaceBonus>（学习场所 +{0}%）</LL17StudyPlaceBonus>
+  <LL17KitWornOut>{0} 用坏了{1}：它散架变成了垃圾。</LL17KitWornOut>
   <LL17CannotLearn>无法学习</LL17CannotLearn>
-  <LL17NothingToTeach>没有可教的：主题已学会或缺少基础</LL17NothingToTeach>
+  <LL17NothingToTeach>套件里没有新内容：主题已学会或缺少基础</LL17NothingToTeach>
   <LL17DailyCapTopic>今天关于 {0} 能学的都学了，明天再来</LL17DailyCapTopic>
-  <LL17LessonInspect>老师：{0}（{1}）；技能：{2}</LL17LessonInspect>
+  <LL17LessonInspect>编写者：{0}（{1}）；技能：{2}</LL17LessonInspect>
   <LL17RumorRadio>无线电广播说</LL17RumorRadio>
   <LL17RumorTravelers>旅人们说</LL17RumorTravelers>
   <LL17RumorText>{0}，定居点 {1}（{2}，距你约 {3} 格）住着一位{4}，收费授课。\n\n派商队去那里购买课程：殖民者学一课约需一小时，获得{5}领域的知识；{5}技能越高，学到越多。\n\n传闻还会有效约 40 天。</LL17RumorText>
   <LL17RumorLabel>传闻：{1} 有一位{0}</LL17RumorLabel>
   <LL17TeachersTrade>老师与知识交易（需重启）</LL17TeachersTrade>
-  <LL17TeachersTradeDesc>定居点出售课本和课程，商队带来老师，老师商队每年来一两次，传闻会指出附近的贤者。一节课给出老师领域中一个主题的理论和实践。重启后生效。</LL17TeachersTradeDesc>
+  <LL17TeachersTradeDesc>定居点出售课本和学习套件，商队带来老师，老师商队每年来一两次，传闻会指出附近的贤者。一套学习套件给出老师领域中一个主题的理论和实践。重启后生效。</LL17TeachersTradeDesc>
 </LanguageData>

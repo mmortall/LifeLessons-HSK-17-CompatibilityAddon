@@ -97,4 +97,46 @@
   <LL17Age>Возраст для проверки других навыков</LL17Age>
   <LL17Keep>Полученные знания и опыт сохраняются. После изменения настроек загрузите сохранение заново.</LL17Keep>
   <LL17Reset>Восстановить настройки по умолчанию</LL17Reset>
+  <UnqualifiedStatModLabel>Изменение «{0}» без подготовки</UnqualifiedStatModLabel>
+  <UnqualifiedStatModDesc>Если поселенцу не хватает хотя бы одной компетенции, он выполняет такую работу с указанным штрафом к характеристике.</UnqualifiedStatModDesc>
+  <RequiredStuffProficienciesLabel>Компетенции для «{0}»</RequiredStuffProficienciesLabel>
+  <RequiredStuffProficienciesDesc>Дополнительные требования, если предмет или постройка изготовлены из указанного материала. Например, для стола из металла может понадобиться опыт сварки.</RequiredStuffProficienciesDesc>
+  <LearningConditionsHeader>Условия изучения:</LearningConditionsHeader>
+  <LearningConditionHediff>Нужно состояние здоровья: {0}</LearningConditionHediff>
+  <UsedBy>Где применяется:</UsedBy>
+  <PioneerableLabel>Можно освоить самостоятельно.</PioneerableLabel>
+  <PioneerableDesc>Эту компетенцию можно получить с нуля через вкладку самообучения на странице обучения.</PioneerableDesc>
+  <GlobalStatModsUnmasteredLabel>Характеристики, пока не освоено:</GlobalStatModsUnmasteredLabel>
+  <GlobalStatModsUnmasteredDesc>Пока эта компетенция не освоена, к поселенцу применяются указанные изменения характеристик.</GlobalStatModsUnmasteredDesc>
+  <GlobalStatModsMasteredLabel>Характеристики после освоения:</GlobalStatModsMasteredLabel>
+  <GlobalStatModsMasteredDesc>После освоения этой компетенции указанные изменения характеристик действуют постоянно.</GlobalStatModsMasteredDesc>
+  <UnassignedSuffix>(не назначено)</UnassignedSuffix>
+  <SettingsXpPerTeacherLevel>Бонус опыта за уровень умственного труда</SettingsXpPerTeacherLevel>
+  <SettingsXpPerTeacherLevel_desc>Столько дополнительного опыта в час даёт каждый уровень умственного труда учителя. Столько же вычитается у неподготовленных учителей (начиная с уровня навыка 7).</SettingsXpPerTeacherLevel_desc>
+  <SettingsPauseOnUIOpen>Пауза при открытии окна</SettingsPauseOnUIOpen>
+  <TextbookItemDescriptionExtra>Этот учебник охватывает следующие предметы:</TextbookItemDescriptionExtra>
+  <PlanConfigMode>Режим выбора предмета</PlanConfigMode>
+  <PlanConfigMode_desc>Этот режим определяет, какой из предметов плана преподавать на очередном занятии.
+Самый простой: предмет с наименьшей общей стоимостью.
+Самый сложный: предмет с наибольшей общей стоимостью.
+Больше всего учеников: предмет, который соберёт на уроке больше всего участников.</PlanConfigMode_desc>
+  <LessonModeLeastComplex>Самый простой</LessonModeLeastComplex>
+  <LessonModeMostComplex>Самый сложный</LessonModeMostComplex>
+  <LessonModeMostQualified>Больше всего учеников</LessonModeMostQualified>
+  <AttendanceRules>Правила посещения</AttendanceRules>
+  <AttendIfInjured>Приходить с ранами</AttendIfInjured>
+  <AttendIfSick>Приходить больным</AttendIfSick>
+  <AttendIfDoingImportantJob>Приходить, бросив важную работу</AttendIfDoingImportantJob>
+  <AttendIfNeededDoctor>Приходить, даже если врач нужен раненым</AttendIfNeededDoctor>
+  <AttendIfInjured_desc>Ученик или учитель придёт на занятие даже с необработанными ранами.</AttendIfInjured_desc>
+  <AttendIfSick_desc>Ученик или учитель придёт на занятие даже с болезнью вроде малярии.</AttendIfSick_desc>
+  <AttendIfDoingImportantJob_desc>Ученик или учитель придёт на занятие, даже если ради этого придётся бросить тушение пожара, лечение или спасение раненого.</AttendIfDoingImportantJob_desc>
+  <AttendIfNeededDoctor_desc>Ученик или учитель придёт на занятие, даже если он врач, а раненым нужна помощь.</AttendIfNeededDoctor_desc>
+  <PlanConfig>Настройки плана</PlanConfig>
+  <CurrentlyTeachingProficiency>Сейчас преподаётся «{0}».</CurrentlyTeachingProficiency>
+  <Search>Поиск</Search>
+  <ViewerControlsTooltip>Стрелки влево/вправо: переключение между поселенцами при выборе.
+Прокрутка: вертикальная прокрутка.
+Alt + прокрутка: горизонтальная прокрутка.
+Shift + прокрутка: приближение и отдаление.</ViewerControlsTooltip>
 </LanguageData>

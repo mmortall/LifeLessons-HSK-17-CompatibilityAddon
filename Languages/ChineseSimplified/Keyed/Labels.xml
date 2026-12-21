@@ -97,4 +97,46 @@
   <LL17Age>其他技能生效的最低年龄</LL17Age>
   <LL17Keep>已有知识和经验会保留。更改设置后请重启游戏或重新读档。</LL17Keep>
   <LL17Reset>恢复默认设置</LL17Reset>
+  <UnqualifiedStatModLabel>未受训时“{0}”修正</UnqualifiedStatModLabel>
+  <UnqualifiedStatModDesc>若殖民者缺少任一必备专长，其相关工作将受到所列属性惩罚。</UnqualifiedStatModDesc>
+  <RequiredStuffProficienciesLabel>“{0}”的专长要求</RequiredStuffProficienciesLabel>
+  <RequiredStuffProficienciesDesc>若该物品或建筑使用指定材料制作，则需要额外的专长。例如，用金属材料制作桌子可能需要焊接经验。</RequiredStuffProficienciesDesc>
+  <LearningConditionsHeader>学习条件：</LearningConditionsHeader>
+  <LearningConditionHediff>需具备健康状态：{0}</LearningConditionHediff>
+  <UsedBy>应用于：</UsedBy>
+  <PioneerableLabel>可以自学掌握。</PioneerableLabel>
+  <PioneerableDesc>此专长可通过学习页面的自学栏目从零开始习得。</PioneerableDesc>
+  <GlobalStatModsUnmasteredLabel>未掌握时的属性修正：</GlobalStatModsUnmasteredLabel>
+  <GlobalStatModsUnmasteredDesc>在掌握此专长之前，下列属性修正会一直作用于该人物。</GlobalStatModsUnmasteredDesc>
+  <GlobalStatModsMasteredLabel>掌握后的属性修正：</GlobalStatModsMasteredLabel>
+  <GlobalStatModsMasteredDesc>掌握此专长后，下列属性修正将长期作用于该人物。</GlobalStatModsMasteredDesc>
+  <UnassignedSuffix>（未指派）</UnassignedSuffix>
+  <SettingsXpPerTeacherLevel>每级智识的经验加成</SettingsXpPerTeacherLevel>
+  <SettingsXpPerTeacherLevel_desc>教师智识技能每提升一级，每小时额外提供这些经验。未达标的教师也按同样数值扣减经验（从技能等级 7 起算）。</SettingsXpPerTeacherLevel_desc>
+  <SettingsPauseOnUIOpen>打开界面时暂停</SettingsPauseOnUIOpen>
+  <TextbookItemDescriptionExtra>本教材涵盖以下科目：</TextbookItemDescriptionExtra>
+  <PlanConfigMode>科目选择模式</PlanConfigMode>
+  <PlanConfigMode_desc>该模式决定每节课从计划中选择哪一门科目授课。
+最简单：选择总成本最低的科目。
+最复杂：选择总成本最高的科目。
+合格学生最多：选择能让最多人参与课程的科目。</PlanConfigMode_desc>
+  <LessonModeLeastComplex>最简单</LessonModeLeastComplex>
+  <LessonModeMostComplex>最复杂</LessonModeMostComplex>
+  <LessonModeMostQualified>合格学生最多</LessonModeMostQualified>
+  <AttendanceRules>出勤规则</AttendanceRules>
+  <AttendIfInjured>受伤仍上课</AttendIfInjured>
+  <AttendIfSick>患病仍上课</AttendIfSick>
+  <AttendIfDoingImportantJob>放下要务仍上课</AttendIfDoingImportantJob>
+  <AttendIfNeededDoctor>有伤员需要医生时仍上课</AttendIfNeededDoctor>
+  <AttendIfInjured_desc>即便有未处理的伤势，学生或教师也会前来上课。</AttendIfInjured_desc>
+  <AttendIfSick_desc>即便患有疟疾之类的疾病，学生或教师也会前来上课。</AttendIfSick_desc>
+  <AttendIfDoingImportantJob_desc>即便要中断灭火、救治病人或搬运倒地人物，学生或教师也会前来上课。</AttendIfDoingImportantJob_desc>
+  <AttendIfNeededDoctor_desc>即便身为医生且有伤员等待救治，学生或教师也会前来上课。</AttendIfNeededDoctor_desc>
+  <PlanConfig>计划设置</PlanConfig>
+  <CurrentlyTeachingProficiency>当前正在讲授“{0}”。</CurrentlyTeachingProficiency>
+  <Search>搜索</Search>
+  <ViewerControlsTooltip>左右方向键：选中殖民者时切换殖民者。
+滚轮：垂直滚动。
+Alt + 滚轮：水平滚动。
+Shift + 滚轮：放大或缩小。</ViewerControlsTooltip>
 </LanguageData>

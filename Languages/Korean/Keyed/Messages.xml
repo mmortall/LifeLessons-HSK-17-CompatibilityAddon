@@ -25,4 +25,11 @@
   <UnavailableSick>{0}이(가) 휴식이 필요해 수업에 불참합니다.</UnavailableSick>
   <StudentLacksPrereqs>{0}은(는) 이 수업 계획의 과목 중 하나 이상을 아직 배울 수 없습니다. 기초 지식이 부족합니다.</StudentLacksPrereqs>
   <MissingQualifiedPilot>'조종' 역량을 갖춘 조종사가 없습니다.</MissingQualifiedPilot>
+  <MissingStuffProficiency>재료에 필요한 역량이 부족합니다: {0} </MissingStuffProficiency>
+  <ProficienciesUsed>사용하는 역량: {0}</ProficienciesUsed>
+  <PrerequisiteRequirements>작업 최소 조건: {0} </PrerequisiteRequirements>
+  <RequiredStuffProficiencies>'{0}'에 필요한 역량: {1} </RequiredStuffProficiencies>
+  <QualifiedPawns>자격을 갖춘 정착민: 
+{0}</QualifiedPawns>
+  <UnavailableInjured>{0}이(가) 치료받지 못한 부상 때문에 수업에 불참합니다.</UnavailableInjured>
 </LanguageData>

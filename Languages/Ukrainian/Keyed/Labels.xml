@@ -97,4 +97,46 @@
   <LL17Age>Мінімальний вік для інших навичок</LL17Age>
   <LL17Keep>Здобуті знання й досвід збережуться. Після змін перезапустіть гру або завантажте збереження знову.</LL17Keep>
   <LL17Reset>Відновити типові налаштування</LL17Reset>
+  <UnqualifiedStatModLabel>Зміна «{0}» без підготовки</UnqualifiedStatModLabel>
+  <UnqualifiedStatModDesc>Якщо поселенцю бракує хоча б однієї компетенції, він виконує таку роботу з указаним штрафом до характеристики.</UnqualifiedStatModDesc>
+  <RequiredStuffProficienciesLabel>Компетенції для «{0}»</RequiredStuffProficienciesLabel>
+  <RequiredStuffProficienciesDesc>Додаткові вимоги, якщо предмет або споруду виготовлено з указаного матеріалу. Наприклад, для столу з металу може знадобитися досвід зварювання.</RequiredStuffProficienciesDesc>
+  <LearningConditionsHeader>Умови вивчення:</LearningConditionsHeader>
+  <LearningConditionHediff>Потрібен стан здоров'я: {0}</LearningConditionHediff>
+  <UsedBy>Де застосовується:</UsedBy>
+  <PioneerableLabel>Можна опанувати самостійно.</PioneerableLabel>
+  <PioneerableDesc>Цю компетенцію можна здобути з нуля через вкладку самонавчання на сторінці навчання.</PioneerableDesc>
+  <GlobalStatModsUnmasteredLabel>Характеристики, доки не опановано:</GlobalStatModsUnmasteredLabel>
+  <GlobalStatModsUnmasteredDesc>Доки цю компетенцію не опановано, до поселенця застосовуються вказані зміни характеристик.</GlobalStatModsUnmasteredDesc>
+  <GlobalStatModsMasteredLabel>Характеристики після опанування:</GlobalStatModsMasteredLabel>
+  <GlobalStatModsMasteredDesc>Після опанування цієї компетенції вказані зміни характеристик діють постійно.</GlobalStatModsMasteredDesc>
+  <UnassignedSuffix>(не призначено)</UnassignedSuffix>
+  <SettingsXpPerTeacherLevel>Бонус досвіду за рівень розумової праці</SettingsXpPerTeacherLevel>
+  <SettingsXpPerTeacherLevel_desc>Стільки додаткового досвіду за годину дає кожен рівень розумової праці вчителя. Стільки ж віднімається в непідготовлених учителів (починаючи з рівня навички 7).</SettingsXpPerTeacherLevel_desc>
+  <SettingsPauseOnUIOpen>Пауза під час відкриття вікна</SettingsPauseOnUIOpen>
+  <TextbookItemDescriptionExtra>Цей підручник охоплює такі предмети:</TextbookItemDescriptionExtra>
+  <PlanConfigMode>Режим вибору предмета</PlanConfigMode>
+  <PlanConfigMode_desc>Цей режим визначає, який із предметів плану викладати на черговому занятті.
+Найпростіший: предмет із найменшою загальною вартістю.
+Найскладніший: предмет із найбільшою загальною вартістю.
+Найбільше учнів: предмет, який збере на уроці найбільше учасників.</PlanConfigMode_desc>
+  <LessonModeLeastComplex>Найпростіший</LessonModeLeastComplex>
+  <LessonModeMostComplex>Найскладніший</LessonModeMostComplex>
+  <LessonModeMostQualified>Найбільше учнів</LessonModeMostQualified>
+  <AttendanceRules>Правила відвідування</AttendanceRules>
+  <AttendIfInjured>Приходити з ранами</AttendIfInjured>
+  <AttendIfSick>Приходити хворим</AttendIfSick>
+  <AttendIfDoingImportantJob>Приходити, покинувши важливу роботу</AttendIfDoingImportantJob>
+  <AttendIfNeededDoctor>Приходити, навіть якщо лікар потрібен пораненим</AttendIfNeededDoctor>
+  <AttendIfInjured_desc>Учень або вчитель прийде на заняття навіть з необробленими ранами.</AttendIfInjured_desc>
+  <AttendIfSick_desc>Учень або вчитель прийде на заняття навіть із хворобою на кшталт малярії.</AttendIfSick_desc>
+  <AttendIfDoingImportantJob_desc>Учень або вчитель прийде на заняття, навіть якщо заради цього доведеться покинути гасіння пожежі, лікування чи порятунок пораненого.</AttendIfDoingImportantJob_desc>
+  <AttendIfNeededDoctor_desc>Учень або вчитель прийде на заняття, навіть якщо він лікар, а пораненим потрібна допомога.</AttendIfNeededDoctor_desc>
+  <PlanConfig>Налаштування плану</PlanConfig>
+  <CurrentlyTeachingProficiency>Зараз викладається «{0}».</CurrentlyTeachingProficiency>
+  <Search>Пошук</Search>
+  <ViewerControlsTooltip>Стрілки вліво/вправо: перемикання між поселенцями під час вибору.
+Прокручування: вертикальне прокручування.
+Alt + прокручування: горизонтальне прокручування.
+Shift + прокручування: наближення та віддалення.</ViewerControlsTooltip>
 </LanguageData>

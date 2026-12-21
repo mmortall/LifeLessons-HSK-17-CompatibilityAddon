@@ -82,4 +82,48 @@
   <LL-ApplyTemplate>적용</LL-ApplyTemplate>
   <LL-ReportActivityXp>연습 경험치</LL-ReportActivityXp>
   <LL-ReportsLabel>보고서</LL-ReportsLabel>
+  <LL-PatcherControls>위/아래 방향키: 목록에서 다음 또는 이전 패치 대상 선택.\n
+숫자패드 +/-: 다음 또는 이전 모드 선택.\n
+Ctrl + C: 현재 선택한 패치 복사.\n
+Ctrl + V: 복사한 패치 붙여넣기.</LL-PatcherControls>
+  <LL-LabelControls>편집기 조작</LL-LabelControls>
+  <LL-DesignationCategory>지정 분류: </LL-DesignationCategory>
+  <LL-Tree>트리</LL-Tree>
+  <LL-PreviewBackstory>배경 미리 보기</LL-PreviewBackstory>
+  <LL-ResearchTree>연구 트리</LL-ResearchTree>
+  <LL-ButtonCopyPackageId>ID</LL-ButtonCopyPackageId>
+  <LL-ButtonCopyPackageIdDesc>선택한 모드의 packageId를 클립보드에 복사합니다.</LL-ButtonCopyPackageIdDesc>
+  <LL-ButtonAddStuffRequirements>재료 요구 조건 추가</LL-ButtonAddStuffRequirements>
+  <LL-ButtonGenerateTemplates>템플릿 생성</LL-ButtonGenerateTemplates>
+  <LL-StuffRequirements>재료 요구 조건</LL-StuffRequirements>
+  <LL-ReportStuffCategories>재료 카테고리 목록</LL-ReportStuffCategories>
+  <LL-ReportSpawnCategories>등장 카테고리 목록</LL-ReportSpawnCategories>
+  <LL-ReportProficiencyCost>역량 비용 목록</LL-ReportProficiencyCost>
+  <LL-ReportProficiencyFrequency>배경 이야기의 역량 배정</LL-ReportProficiencyFrequency>
+  <LL-ReportProficiencyPatchFrequency>패치의 역량 배정</LL-ReportProficiencyPatchFrequency>
+  <LL-ReportTemplateFrequency>배경 이야기의 템플릿 배정</LL-ReportTemplateFrequency>
+  <LL-ReportsCostLabel>{0}: {1} (실습: {2}, 이론: {3})</LL-ReportsCostLabel>
+  <LL-ReportFrequencyHeader>아래는 역량이 배경 이야기에 직접, 템플릿을 통해, 또는 조건 판정으로 등장한 횟수를 집계한 것입니다.</LL-ReportFrequencyHeader>
+  <LL-ReportFrequencyItem>{0} (직접: {1}, 템플릿 내 직접: {2}, 조건부: {3})</LL-ReportFrequencyItem>
+  <LL-ReportFrequencyTemplate>{0} (직접: {1}, 조건부: {2})</LL-ReportFrequencyTemplate>
+  <LL-ReportPatchFrequencyItem>{0} (경험치: {1}, 필수: {2}, 연구: {3})</LL-ReportPatchFrequencyItem>
+  <LL-Auto>자동</LL-Auto>
+  <LL-AppliedTemplates>적용된 템플릿</LL-AppliedTemplates>
+  <LL-AppliedTemplatesDesc>이 인물에게 적용된 역량 템플릿입니다. 직접 패치한 배경 이야기에서 가져오거나, 패치되지 않은 배경 이야기에 자동으로 배정되거나, 다른 규칙에 따라 선택될 수 있습니다. \n\n
+  {0}</LL-AppliedTemplatesDesc>
+  <LL-UnqualifiedStatMods>자격 미달 능력치 보정</LL-UnqualifiedStatMods>
+  <LL-UnqualifiedSkillCap>자격 미달 기술 상한</LL-UnqualifiedSkillCap>
+  <LL-UnqualifiedSkillCapDesc>인물에게 기술 상한이 적용되면 해당 기술과 관련된 능력치가 그 상한값 기준으로 계산됩니다. 이 제한은 관련 능력치를 쓸 때마다 항상 적용됩니다.</LL-UnqualifiedSkillCapDesc>
+  <LL-RequiredFamiliarity>필요 친숙도</LL-RequiredFamiliarity>
+  <LL-BlankPatch>빈 패치</LL-BlankPatch>
+  <LL-BlankPatchDesc>요구 조건이 없는 패치를 강제로 추가합니다. 친숙도만 요구하는 장비에 사용합니다.</LL-BlankPatchDesc>
+  <LL-XPTypeNone>없음</LL-XPTypeNone>
+  <LL-XPTypeBoth>둘 다</LL-XPTypeBoth>
+  <LL-XPTypePractical>실습</LL-XPTypePractical>
+  <LL-XPTypeTheoretical>이론</LL-XPTypeTheoretical>
+  <LL-XPTypePracticalHalfTheoretical>1*실습 0.5*이론</LL-XPTypePracticalHalfTheoretical>
+  <LL-XPTypeTheoreticalHalfPractical>1*이론 0.5*실습</LL-XPTypeTheoreticalHalfPractical>
+  <LL-WorkspeedStat>작업 속도 능력치</LL-WorkspeedStat>
+  <LL-EfficiencyStat>효율 능력치</LL-EfficiencyStat>
+  <LL-FilterByBackstoryDesc>배경 설명 기준</LL-FilterByBackstoryDesc>
 </LanguageData>

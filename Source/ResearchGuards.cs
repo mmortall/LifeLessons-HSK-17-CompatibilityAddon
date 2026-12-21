@@ -62,6 +62,9 @@ internal static class ResearchGuards
     {
         if(StateGuards.Read(node,"Research") is not ResearchProjectDef project) return;
         var data = ApiBridges.Dependency.Assembly.GetType("LifeLessons.LifeLessonsData")!;
-        if(AccessTools.Field(data,"qualifiedResearchCache").GetValue(null) is IDictionary cache) cache.Remove(project.defName);
+        // Node_Draw_Patch adds to both caches when the first lacks the key; clearing only one makes the
+        // second Add throw a duplicate key every frame (ResearchTreeSK, e.g. PsychoidBrewing).
+        foreach(var name in new[]{"qualifiedResearchCache","qualifiedResearcherCache"})
+            if(AccessTools.Field(data,name)?.GetValue(null) is IDictionary cache) cache.Remove(project.defName);
     }
 }

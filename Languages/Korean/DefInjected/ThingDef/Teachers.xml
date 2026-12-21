@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <HSK_Lesson_chemist_1.label>화학자 수업 (숙련자)</HSK_Lesson_chemist_1.label>
-  <HSK_Lesson_chemist_1.description>숙련자 화학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 화학의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_chemist_1.description>
-  <HSK_Lesson_chemist_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_chemist_1.comps.1.useLabel>
-  <HSK_Lesson_chemist_2.label>화학자 수업 (대가)</HSK_Lesson_chemist_2.label>
-  <HSK_Lesson_chemist_2.description>대가 화학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 화학의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_chemist_2.description>
-  <HSK_Lesson_chemist_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_chemist_2.comps.1.useLabel>
-  <HSK_Lesson_chemist_3.label>화학자 수업 (거장)</HSK_Lesson_chemist_3.label>
-  <HSK_Lesson_chemist_3.description>거장 화학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 화학의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_chemist_3.description>
-  <HSK_Lesson_chemist_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_chemist_3.comps.1.useLabel>
-  <HSK_Lesson_scholar_1.label>학자 수업 (숙련자)</HSK_Lesson_scholar_1.label>
-  <HSK_Lesson_scholar_1.description>숙련자 학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 과학(수학, 지질학, 물리학, 글쓰기, 컴퓨터)의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_scholar_1.description>
-  <HSK_Lesson_scholar_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_scholar_1.comps.1.useLabel>
-  <HSK_Lesson_scholar_2.label>학자 수업 (대가)</HSK_Lesson_scholar_2.label>
-  <HSK_Lesson_scholar_2.description>대가 학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 과학(수학, 지질학, 물리학, 글쓰기, 컴퓨터)의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_scholar_2.description>
-  <HSK_Lesson_scholar_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_scholar_2.comps.1.useLabel>
-  <HSK_Lesson_scholar_3.label>학자 수업 (거장)</HSK_Lesson_scholar_3.label>
-  <HSK_Lesson_scholar_3.description>거장 학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 과학(수학, 지질학, 물리학, 글쓰기, 컴퓨터)의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_scholar_3.description>
-  <HSK_Lesson_scholar_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_scholar_3.comps.1.useLabel>
-  <HSK_Lesson_mechanic_1.label>기계공 수업 (숙련자)</HSK_Lesson_mechanic_1.label>
-  <HSK_Lesson_mechanic_1.description>숙련자 기계공와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 건설과 기계의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 건설 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_mechanic_1.description>
-  <HSK_Lesson_mechanic_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_mechanic_1.comps.1.useLabel>
-  <HSK_Lesson_mechanic_2.label>기계공 수업 (대가)</HSK_Lesson_mechanic_2.label>
-  <HSK_Lesson_mechanic_2.description>대가 기계공와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 건설과 기계의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 건설 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_mechanic_2.description>
-  <HSK_Lesson_mechanic_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_mechanic_2.comps.1.useLabel>
-  <HSK_Lesson_mechanic_3.label>기계공 수업 (거장)</HSK_Lesson_mechanic_3.label>
-  <HSK_Lesson_mechanic_3.description>거장 기계공와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 건설과 기계의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 건설 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_mechanic_3.description>
-  <HSK_Lesson_mechanic_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_mechanic_3.comps.1.useLabel>
-  <HSK_Lesson_craftsman_1.label>장인 수업 (숙련자)</HSK_Lesson_craftsman_1.label>
-  <HSK_Lesson_craftsman_1.description>숙련자 장인와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 공예(대장일, 재봉, 제작)의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 제작 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_craftsman_1.description>
-  <HSK_Lesson_craftsman_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_craftsman_1.comps.1.useLabel>
-  <HSK_Lesson_craftsman_2.label>장인 수업 (대가)</HSK_Lesson_craftsman_2.label>
-  <HSK_Lesson_craftsman_2.description>대가 장인와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 공예(대장일, 재봉, 제작)의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 제작 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_craftsman_2.description>
-  <HSK_Lesson_craftsman_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_craftsman_2.comps.1.useLabel>
-  <HSK_Lesson_craftsman_3.label>장인 수업 (거장)</HSK_Lesson_craftsman_3.label>
-  <HSK_Lesson_craftsman_3.description>거장 장인와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 공예(대장일, 재봉, 제작)의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 제작 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_craftsman_3.description>
-  <HSK_Lesson_craftsman_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_craftsman_3.comps.1.useLabel>
-  <HSK_Lesson_doctor_1.label>의사 수업 (숙련자)</HSK_Lesson_doctor_1.label>
-  <HSK_Lesson_doctor_1.description>숙련자 의사와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 의학의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 의학 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_doctor_1.description>
-  <HSK_Lesson_doctor_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_doctor_1.comps.1.useLabel>
-  <HSK_Lesson_doctor_2.label>의사 수업 (대가)</HSK_Lesson_doctor_2.label>
-  <HSK_Lesson_doctor_2.description>대가 의사와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 의학의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 의학 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_doctor_2.description>
-  <HSK_Lesson_doctor_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_doctor_2.comps.1.useLabel>
-  <HSK_Lesson_doctor_3.label>의사 수업 (거장)</HSK_Lesson_doctor_3.label>
-  <HSK_Lesson_doctor_3.description>거장 의사와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 의학의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 의학 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_doctor_3.description>
-  <HSK_Lesson_doctor_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_doctor_3.comps.1.useLabel>
-  <HSK_Lesson_agronomist_1.label>농학자 수업 (숙련자)</HSK_Lesson_agronomist_1.label>
-  <HSK_Lesson_agronomist_1.description>숙련자 농학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 재배의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 재배 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_agronomist_1.description>
-  <HSK_Lesson_agronomist_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_agronomist_1.comps.1.useLabel>
-  <HSK_Lesson_agronomist_2.label>농학자 수업 (대가)</HSK_Lesson_agronomist_2.label>
-  <HSK_Lesson_agronomist_2.description>대가 농학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 재배의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 재배 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_agronomist_2.description>
-  <HSK_Lesson_agronomist_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_agronomist_2.comps.1.useLabel>
-  <HSK_Lesson_agronomist_3.label>농학자 수업 (거장)</HSK_Lesson_agronomist_3.label>
-  <HSK_Lesson_agronomist_3.description>거장 농학자와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 재배의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 재배 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_agronomist_3.description>
-  <HSK_Lesson_agronomist_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_agronomist_3.comps.1.useLabel>
-  <HSK_Lesson_cook_1.label>요리사 수업 (숙련자)</HSK_Lesson_cook_1.label>
-  <HSK_Lesson_cook_1.description>숙련자 요리사와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 요리의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 요리 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_cook_1.description>
-  <HSK_Lesson_cook_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_cook_1.comps.1.useLabel>
-  <HSK_Lesson_cook_2.label>요리사 수업 (대가)</HSK_Lesson_cook_2.label>
-  <HSK_Lesson_cook_2.description>대가 요리사와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 요리의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 요리 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_cook_2.description>
-  <HSK_Lesson_cook_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_cook_2.comps.1.useLabel>
-  <HSK_Lesson_cook_3.label>요리사 수업 (거장)</HSK_Lesson_cook_3.label>
-  <HSK_Lesson_cook_3.description>거장 요리사와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 요리의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 요리 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_cook_3.description>
-  <HSK_Lesson_cook_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_cook_3.comps.1.useLabel>
-  <HSK_Lesson_artist_1.label>예술가 수업 (숙련자)</HSK_Lesson_artist_1.label>
-  <HSK_Lesson_artist_1.description>숙련자 예술가와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 예술(유리 공예, 조각, 재봉)의 이론과 실습을 얻습니다. 범위: 기초 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 예술 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_artist_1.description>
-  <HSK_Lesson_artist_1.comps.1.useLabel>교사와 공부하기</HSK_Lesson_artist_1.comps.1.useLabel>
-  <HSK_Lesson_artist_2.label>예술가 수업 (대가)</HSK_Lesson_artist_2.label>
-  <HSK_Lesson_artist_2.description>대가 예술가와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 예술(유리 공예, 조각, 재봉)의 이론과 실습을 얻습니다. 범위: 중급 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 예술 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_artist_2.description>
-  <HSK_Lesson_artist_2.comps.1.useLabel>교사와 공부하기</HSK_Lesson_artist_2.comps.1.useLabel>
-  <HSK_Lesson_artist_3.label>예술가 수업 (거장)</HSK_Lesson_artist_3.label>
-  <HSK_Lesson_artist_3.description>거장 예술가와(과) 함께하는 유료 수업입니다. 정착민은 약 한 시간 공부하고 예술(유리 공예, 조각, 재봉)의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 교사가 주제를 고릅니다: 정착민이 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 예술 기술이 높을수록 더 많이 배우고, 기술 자체도 오릅니다. 교사는 주제별 일일 한도를 넘겨 가르치지 않습니다.</HSK_Lesson_artist_3.description>
-  <HSK_Lesson_artist_3.comps.1.useLabel>교사와 공부하기</HSK_Lesson_artist_3.comps.1.useLabel>
+  <HSK_Lesson_chemist_1.label>화학자 학습 키트 (숙련자)</HSK_Lesson_chemist_1.label>
+  <HSK_Lesson_chemist_1.description>숙련자 화학자이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 화학의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_chemist_1.description>
+  <HSK_Lesson_chemist_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_chemist_1.comps.1.useLabel>
+  <HSK_Lesson_chemist_2.label>화학자 학습 키트 (대가)</HSK_Lesson_chemist_2.label>
+  <HSK_Lesson_chemist_2.description>대가 화학자이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 화학의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_chemist_2.description>
+  <HSK_Lesson_chemist_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_chemist_2.comps.1.useLabel>
+  <HSK_Lesson_chemist_3.label>화학자 학습 키트 (거장)</HSK_Lesson_chemist_3.label>
+  <HSK_Lesson_chemist_3.description>거장 화학자이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 화학의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_chemist_3.description>
+  <HSK_Lesson_chemist_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_chemist_3.comps.1.useLabel>
+  <HSK_Lesson_scholar_1.label>학자 학습 키트 (숙련자)</HSK_Lesson_scholar_1.label>
+  <HSK_Lesson_scholar_1.description>숙련자 학자이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 과학(수학, 지질학, 물리학, 글쓰기, 컴퓨터)의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_scholar_1.description>
+  <HSK_Lesson_scholar_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_scholar_1.comps.1.useLabel>
+  <HSK_Lesson_scholar_2.label>학자 학습 키트 (대가)</HSK_Lesson_scholar_2.label>
+  <HSK_Lesson_scholar_2.description>대가 학자이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 과학(수학, 지질학, 물리학, 글쓰기, 컴퓨터)의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_scholar_2.description>
+  <HSK_Lesson_scholar_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_scholar_2.comps.1.useLabel>
+  <HSK_Lesson_scholar_3.label>학자 학습 키트 (거장)</HSK_Lesson_scholar_3.label>
+  <HSK_Lesson_scholar_3.description>거장 학자이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 과학(수학, 지질학, 물리학, 글쓰기, 컴퓨터)의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 지능 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_scholar_3.description>
+  <HSK_Lesson_scholar_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_scholar_3.comps.1.useLabel>
+  <HSK_Lesson_mechanic_1.label>기계공 학습 키트 (숙련자)</HSK_Lesson_mechanic_1.label>
+  <HSK_Lesson_mechanic_1.description>숙련자 기계공이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 건설과 기계의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 건설 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_mechanic_1.description>
+  <HSK_Lesson_mechanic_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_mechanic_1.comps.1.useLabel>
+  <HSK_Lesson_mechanic_2.label>기계공 학습 키트 (대가)</HSK_Lesson_mechanic_2.label>
+  <HSK_Lesson_mechanic_2.description>대가 기계공이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 건설과 기계의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 건설 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_mechanic_2.description>
+  <HSK_Lesson_mechanic_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_mechanic_2.comps.1.useLabel>
+  <HSK_Lesson_mechanic_3.label>기계공 학습 키트 (거장)</HSK_Lesson_mechanic_3.label>
+  <HSK_Lesson_mechanic_3.description>거장 기계공이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 건설과 기계의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 건설 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_mechanic_3.description>
+  <HSK_Lesson_mechanic_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_mechanic_3.comps.1.useLabel>
+  <HSK_Lesson_craftsman_1.label>장인 학습 키트 (숙련자)</HSK_Lesson_craftsman_1.label>
+  <HSK_Lesson_craftsman_1.description>숙련자 장인이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 공예(대장일, 재봉, 제작)의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 제작 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_craftsman_1.description>
+  <HSK_Lesson_craftsman_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_craftsman_1.comps.1.useLabel>
+  <HSK_Lesson_craftsman_2.label>장인 학습 키트 (대가)</HSK_Lesson_craftsman_2.label>
+  <HSK_Lesson_craftsman_2.description>대가 장인이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 공예(대장일, 재봉, 제작)의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 제작 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_craftsman_2.description>
+  <HSK_Lesson_craftsman_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_craftsman_2.comps.1.useLabel>
+  <HSK_Lesson_craftsman_3.label>장인 학습 키트 (거장)</HSK_Lesson_craftsman_3.label>
+  <HSK_Lesson_craftsman_3.description>거장 장인이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 공예(대장일, 재봉, 제작)의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 제작 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_craftsman_3.description>
+  <HSK_Lesson_craftsman_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_craftsman_3.comps.1.useLabel>
+  <HSK_Lesson_doctor_1.label>의사 학습 키트 (숙련자)</HSK_Lesson_doctor_1.label>
+  <HSK_Lesson_doctor_1.description>숙련자 의사이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 의학의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 의학 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_doctor_1.description>
+  <HSK_Lesson_doctor_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_doctor_1.comps.1.useLabel>
+  <HSK_Lesson_doctor_2.label>의사 학습 키트 (대가)</HSK_Lesson_doctor_2.label>
+  <HSK_Lesson_doctor_2.description>대가 의사이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 의학의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 의학 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_doctor_2.description>
+  <HSK_Lesson_doctor_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_doctor_2.comps.1.useLabel>
+  <HSK_Lesson_doctor_3.label>의사 학습 키트 (거장)</HSK_Lesson_doctor_3.label>
+  <HSK_Lesson_doctor_3.description>거장 의사이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 의학의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 의학 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_doctor_3.description>
+  <HSK_Lesson_doctor_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_doctor_3.comps.1.useLabel>
+  <HSK_Lesson_agronomist_1.label>농학자 학습 키트 (숙련자)</HSK_Lesson_agronomist_1.label>
+  <HSK_Lesson_agronomist_1.description>숙련자 농학자이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 재배의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 재배 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_agronomist_1.description>
+  <HSK_Lesson_agronomist_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_agronomist_1.comps.1.useLabel>
+  <HSK_Lesson_agronomist_2.label>농학자 학습 키트 (대가)</HSK_Lesson_agronomist_2.label>
+  <HSK_Lesson_agronomist_2.description>대가 농학자이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 재배의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 재배 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_agronomist_2.description>
+  <HSK_Lesson_agronomist_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_agronomist_2.comps.1.useLabel>
+  <HSK_Lesson_agronomist_3.label>농학자 학습 키트 (거장)</HSK_Lesson_agronomist_3.label>
+  <HSK_Lesson_agronomist_3.description>거장 농학자이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 재배의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 재배 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_agronomist_3.description>
+  <HSK_Lesson_agronomist_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_agronomist_3.comps.1.useLabel>
+  <HSK_Lesson_cook_1.label>요리사 학습 키트 (숙련자)</HSK_Lesson_cook_1.label>
+  <HSK_Lesson_cook_1.description>숙련자 요리사이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 요리의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 요리 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_cook_1.description>
+  <HSK_Lesson_cook_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_cook_1.comps.1.useLabel>
+  <HSK_Lesson_cook_2.label>요리사 학습 키트 (대가)</HSK_Lesson_cook_2.label>
+  <HSK_Lesson_cook_2.description>대가 요리사이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 요리의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 요리 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_cook_2.description>
+  <HSK_Lesson_cook_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_cook_2.comps.1.useLabel>
+  <HSK_Lesson_cook_3.label>요리사 학습 키트 (거장)</HSK_Lesson_cook_3.label>
+  <HSK_Lesson_cook_3.description>거장 요리사이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 요리의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 요리 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_cook_3.description>
+  <HSK_Lesson_cook_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_cook_3.comps.1.useLabel>
+  <HSK_Lesson_artist_1.label>예술가 학습 키트 (숙련자)</HSK_Lesson_artist_1.label>
+  <HSK_Lesson_artist_1.description>숙련자 예술가이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 예술(유리 공예, 조각, 재봉)의 이론과 실습을 얻습니다. 범위: 기초 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 예술 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_artist_1.description>
+  <HSK_Lesson_artist_1.comps.1.useLabel>키트로 공부하기</HSK_Lesson_artist_1.comps.1.useLabel>
+  <HSK_Lesson_artist_2.label>예술가 학습 키트 (대가)</HSK_Lesson_artist_2.label>
+  <HSK_Lesson_artist_2.description>대가 예술가이(가) 엮은 학습 키트입니다: 지도서, 연습장, 간단한 연습과 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 예술(유리 공예, 조각, 재봉)의 이론과 실습을 얻습니다. 범위: 중급 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 예술 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_artist_2.description>
+  <HSK_Lesson_artist_2.comps.1.useLabel>키트로 공부하기</HSK_Lesson_artist_2.comps.1.useLabel>
+  <HSK_Lesson_artist_3.label>예술가 학습 키트 (거장)</HSK_Lesson_artist_3.label>
+  <HSK_Lesson_artist_3.description>거장 예술가이(가) 엮은 학습 키트입니다: 강의와 시뮬레이션이 담긴 전자 태블릿, 연습장, 실험 재료로 이론과 실습을 혼자 공부할 수 있습니다. 정착민은 약 한 시간 공부하고 예술(유리 공예, 조각, 재봉)의 이론과 실습을 얻습니다. 범위: 가장 어려운 것까지 모든 주제. 키트는 정착민에게 맞춰져 있습니다: 지금 공부하는 주제나 완료에 가장 가까운 주제. 정착민의 예술 기술이 높을수록 더 많이 배우고, 기술 자체도 실제 작업의 절반 정도 속도로 천천히 오릅니다. 주제별 일일 한도가 키트 효과를 깎지는 않지만, 공부량은 한도에 포함됩니다. 정착민은 앉아서 공부합니다: 좌석 +5%, 옆에 탁자가 있으면 +5% 추가, 학습실(연구대, 학교 책상, 칠판, 책장 또는 서류 캐비닛) +15% 추가. 여러 정착민이 키트를 돌려 쓸 수 있습니다: 공부할 때마다 무작위로 닳고, 3-5번 공부하면 부서져 쓰레기가 됩니다.</HSK_Lesson_artist_3.description>
+  <HSK_Lesson_artist_3.comps.1.useLabel>키트로 공부하기</HSK_Lesson_artist_3.comps.1.useLabel>
 </LanguageData>

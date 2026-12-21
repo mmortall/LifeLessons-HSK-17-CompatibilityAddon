@@ -82,4 +82,48 @@
   <LL-ApplyTemplate>Aplicar</LL-ApplyTemplate>
   <LL-ReportActivityXp>Experiência por exercícios</LL-ReportActivityXp>
   <LL-ReportsLabel>Relatórios</LL-ReportsLabel>
+  <LL-PatcherControls>Setas para cima/baixo: selecionar o próximo objeto da lista ou o anterior.\n
+Numpad +/-: selecionar o próximo mod ou o anterior.\n
+Ctrl + C: copiar o patch atual.\n
+Ctrl + V: colar o patch copiado.</LL-PatcherControls>
+  <LL-LabelControls>Controles do editor</LL-LabelControls>
+  <LL-DesignationCategory>Categoria: </LL-DesignationCategory>
+  <LL-Tree>Árvore</LL-Tree>
+  <LL-PreviewBackstory>Visualizar histórico</LL-PreviewBackstory>
+  <LL-ResearchTree>Árvore de pesquisa</LL-ResearchTree>
+  <LL-ButtonCopyPackageId>ID</LL-ButtonCopyPackageId>
+  <LL-ButtonCopyPackageIdDesc>Copiar o packageId do mod selecionado para a área de transferência.</LL-ButtonCopyPackageIdDesc>
+  <LL-ButtonAddStuffRequirements>Adicionar requisitos de material</LL-ButtonAddStuffRequirements>
+  <LL-ButtonGenerateTemplates>Ger. modelos</LL-ButtonGenerateTemplates>
+  <LL-StuffRequirements>Requisitos de material</LL-StuffRequirements>
+  <LL-ReportStuffCategories>Lista de categorias de material</LL-ReportStuffCategories>
+  <LL-ReportSpawnCategories>Lista de categorias de surgimento</LL-ReportSpawnCategories>
+  <LL-ReportProficiencyCost>Lista de custos de competências</LL-ReportProficiencyCost>
+  <LL-ReportProficiencyFrequency>Competências nos históricos</LL-ReportProficiencyFrequency>
+  <LL-ReportProficiencyPatchFrequency>Competências nos patches</LL-ReportProficiencyPatchFrequency>
+  <LL-ReportTemplateFrequency>Modelos nos históricos</LL-ReportTemplateFrequency>
+  <LL-ReportsCostLabel>{0}: {1} (prática: {2}, teórica: {3})</LL-ReportsCostLabel>
+  <LL-ReportFrequencyHeader>Abaixo está a contagem de quantas vezes as competências aparecem nos históricos diretamente, por modelo ou por rolagem condicional.</LL-ReportFrequencyHeader>
+  <LL-ReportFrequencyItem>{0} (diretas: {1}, diretas em modelo: {2}, condicionais: {3})</LL-ReportFrequencyItem>
+  <LL-ReportFrequencyTemplate>{0} (diretas: {1}, condicionais: {2})</LL-ReportFrequencyTemplate>
+  <LL-ReportPatchFrequencyItem>{0} (experiência: {1}, requisito: {2}, pesquisa: {3})</LL-ReportPatchFrequencyItem>
+  <LL-Auto>Auto</LL-Auto>
+  <LL-AppliedTemplates>Modelos aplicados</LL-AppliedTemplates>
+  <LL-AppliedTemplatesDesc>Modelos de competências aplicados a este personagem. Eles podem vir de históricos corrigidos à mão, ser atribuídos automaticamente a históricos sem patch ou ser escolhidos por outras regras. \n\n
+  {0}</LL-AppliedTemplatesDesc>
+  <LL-UnqualifiedStatMods>Atributos sem qualificação</LL-UnqualifiedStatMods>
+  <LL-UnqualifiedSkillCap>Limite de habilidade sem qualificação</LL-UnqualifiedSkillCap>
+  <LL-UnqualifiedSkillCapDesc>Se um limite de habilidade for aplicado a um personagem, os atributos ligados a essa habilidade passam a ser calculados pelo valor desse limite. A restrição vale sempre que esses atributos forem usados.</LL-UnqualifiedSkillCapDesc>
+  <LL-RequiredFamiliarity>Familiaridade necessária</LL-RequiredFamiliarity>
+  <LL-BlankPatch>Patch vazio</LL-BlankPatch>
+  <LL-BlankPatchDesc>Adiciona à força um patch sem requisitos. Serve para equipamentos que exigem apenas familiaridade.</LL-BlankPatchDesc>
+  <LL-XPTypeNone>Nenhum</LL-XPTypeNone>
+  <LL-XPTypeBoth>Ambos</LL-XPTypeBoth>
+  <LL-XPTypePractical>Prática</LL-XPTypePractical>
+  <LL-XPTypeTheoretical>Teoria</LL-XPTypeTheoretical>
+  <LL-XPTypePracticalHalfTheoretical>1*prática 0.5*teoria</LL-XPTypePracticalHalfTheoretical>
+  <LL-XPTypeTheoreticalHalfPractical>1*teoria 0.5*prática</LL-XPTypeTheoreticalHalfPractical>
+  <LL-WorkspeedStat>Atributo de velocidade</LL-WorkspeedStat>
+  <LL-EfficiencyStat>Atributo de eficiência</LL-EfficiencyStat>
+  <LL-FilterByBackstoryDesc>por descrição do histórico</LL-FilterByBackstoryDesc>
 </LanguageData>

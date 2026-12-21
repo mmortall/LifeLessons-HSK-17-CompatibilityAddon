@@ -25,4 +25,11 @@
   <UnavailableSick>{0} пропускає урок через потребу відпочити.</UnavailableSick>
   <StudentLacksPrereqs>{0} поки що не може вивчати один або кілька предметів цього плану. Бракує базових знань.</StudentLacksPrereqs>
   <MissingQualifiedPilot>Немає пілотів із компетенцією «Пілотування».</MissingQualifiedPilot>
+  <MissingStuffProficiency>Для матеріалів бракує компетенцій: {0} </MissingStuffProficiency>
+  <ProficienciesUsed>Використовувані компетенції: {0}</ProficienciesUsed>
+  <PrerequisiteRequirements>Мінімум для роботи: {0} </PrerequisiteRequirements>
+  <RequiredStuffProficiencies>Компетенції для «{0}»: {1} </RequiredStuffProficiencies>
+  <QualifiedPawns>Відповідні поселенці: 
+{0}</QualifiedPawns>
+  <UnavailableInjured>{0} пропускає урок через необроблені рани.</UnavailableInjured>
 </LanguageData>

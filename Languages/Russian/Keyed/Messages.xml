@@ -25,4 +25,11 @@
   <UnavailableSick>{0} пропускает урок из-за необходимости отдохнуть.</UnavailableSick>
   <StudentLacksPrereqs>{0} пока не может изучать один или несколько предметов этого плана. Не хватает базовых знаний.</StudentLacksPrereqs>
   <MissingQualifiedPilot>Нет пилотов с компетенцией «Пилотирование».</MissingQualifiedPilot>
+  <MissingStuffProficiency>Для материалов не хватает компетенций: {0} </MissingStuffProficiency>
+  <ProficienciesUsed>Используемые компетенции: {0}</ProficienciesUsed>
+  <PrerequisiteRequirements>Минимум для работы: {0} </PrerequisiteRequirements>
+  <RequiredStuffProficiencies>Компетенции для «{0}»: {1} </RequiredStuffProficiencies>
+  <QualifiedPawns>Подходящие поселенцы: 
+{0}</QualifiedPawns>
+  <UnavailableInjured>{0} пропускает урок из-за необработанных ран.</UnavailableInjured>
 </LanguageData>

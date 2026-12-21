@@ -1,5 +1,7 @@
 [CmdletBinding()]
-param([string]$Root = (Join-Path (Split-Path $PSScriptRoot) 'Languages'))
+param([string]$Root)
+# $PSScriptRoot is empty in a param default under powershell -File on Windows PowerShell 5.1.
+if (-not $Root) { $Root = Join-Path (Split-Path $PSScriptRoot) 'Languages' }
 $ErrorActionPreference = 'Stop'
 function Get-Translations([string]$Language) {
     $items = @{}

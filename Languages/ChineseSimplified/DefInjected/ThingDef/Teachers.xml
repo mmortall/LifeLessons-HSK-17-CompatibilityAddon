@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <HSK_Lesson_chemist_1.label>化学家课程（能手）</HSK_Lesson_chemist_1.label>
-  <HSK_Lesson_chemist_1.description>与一位能手化学家的付费课程。殖民者学习约一小时，获得化学方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_chemist_1.description>
-  <HSK_Lesson_chemist_1.comps.1.useLabel>跟老师学习</HSK_Lesson_chemist_1.comps.1.useLabel>
-  <HSK_Lesson_chemist_2.label>化学家课程（大师）</HSK_Lesson_chemist_2.label>
-  <HSK_Lesson_chemist_2.description>与一位大师化学家的付费课程。殖民者学习约一小时，获得化学方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_chemist_2.description>
-  <HSK_Lesson_chemist_2.comps.1.useLabel>跟老师学习</HSK_Lesson_chemist_2.comps.1.useLabel>
-  <HSK_Lesson_chemist_3.label>化学家课程（泰斗）</HSK_Lesson_chemist_3.label>
-  <HSK_Lesson_chemist_3.description>与一位泰斗化学家的付费课程。殖民者学习约一小时，获得化学方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_chemist_3.description>
-  <HSK_Lesson_chemist_3.comps.1.useLabel>跟老师学习</HSK_Lesson_chemist_3.comps.1.useLabel>
-  <HSK_Lesson_scholar_1.label>学者课程（能手）</HSK_Lesson_scholar_1.label>
-  <HSK_Lesson_scholar_1.description>与一位能手学者的付费课程。殖民者学习约一小时，获得科学（数学、地质、物理、写作、计算机）方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_scholar_1.description>
-  <HSK_Lesson_scholar_1.comps.1.useLabel>跟老师学习</HSK_Lesson_scholar_1.comps.1.useLabel>
-  <HSK_Lesson_scholar_2.label>学者课程（大师）</HSK_Lesson_scholar_2.label>
-  <HSK_Lesson_scholar_2.description>与一位大师学者的付费课程。殖民者学习约一小时，获得科学（数学、地质、物理、写作、计算机）方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_scholar_2.description>
-  <HSK_Lesson_scholar_2.comps.1.useLabel>跟老师学习</HSK_Lesson_scholar_2.comps.1.useLabel>
-  <HSK_Lesson_scholar_3.label>学者课程（泰斗）</HSK_Lesson_scholar_3.label>
-  <HSK_Lesson_scholar_3.description>与一位泰斗学者的付费课程。殖民者学习约一小时，获得科学（数学、地质、物理、写作、计算机）方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_scholar_3.description>
-  <HSK_Lesson_scholar_3.comps.1.useLabel>跟老师学习</HSK_Lesson_scholar_3.comps.1.useLabel>
-  <HSK_Lesson_mechanic_1.label>机械师课程（能手）</HSK_Lesson_mechanic_1.label>
-  <HSK_Lesson_mechanic_1.description>与一位能手机械师的付费课程。殖民者学习约一小时，获得建造与机械方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的建造技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_mechanic_1.description>
-  <HSK_Lesson_mechanic_1.comps.1.useLabel>跟老师学习</HSK_Lesson_mechanic_1.comps.1.useLabel>
-  <HSK_Lesson_mechanic_2.label>机械师课程（大师）</HSK_Lesson_mechanic_2.label>
-  <HSK_Lesson_mechanic_2.description>与一位大师机械师的付费课程。殖民者学习约一小时，获得建造与机械方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的建造技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_mechanic_2.description>
-  <HSK_Lesson_mechanic_2.comps.1.useLabel>跟老师学习</HSK_Lesson_mechanic_2.comps.1.useLabel>
-  <HSK_Lesson_mechanic_3.label>机械师课程（泰斗）</HSK_Lesson_mechanic_3.label>
-  <HSK_Lesson_mechanic_3.description>与一位泰斗机械师的付费课程。殖民者学习约一小时，获得建造与机械方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的建造技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_mechanic_3.description>
-  <HSK_Lesson_mechanic_3.comps.1.useLabel>跟老师学习</HSK_Lesson_mechanic_3.comps.1.useLabel>
-  <HSK_Lesson_craftsman_1.label>工匠课程（能手）</HSK_Lesson_craftsman_1.label>
-  <HSK_Lesson_craftsman_1.description>与一位能手工匠的付费课程。殖民者学习约一小时，获得手艺（锻造、缝纫、制造）方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的手工技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_craftsman_1.description>
-  <HSK_Lesson_craftsman_1.comps.1.useLabel>跟老师学习</HSK_Lesson_craftsman_1.comps.1.useLabel>
-  <HSK_Lesson_craftsman_2.label>工匠课程（大师）</HSK_Lesson_craftsman_2.label>
-  <HSK_Lesson_craftsman_2.description>与一位大师工匠的付费课程。殖民者学习约一小时，获得手艺（锻造、缝纫、制造）方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的手工技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_craftsman_2.description>
-  <HSK_Lesson_craftsman_2.comps.1.useLabel>跟老师学习</HSK_Lesson_craftsman_2.comps.1.useLabel>
-  <HSK_Lesson_craftsman_3.label>工匠课程（泰斗）</HSK_Lesson_craftsman_3.label>
-  <HSK_Lesson_craftsman_3.description>与一位泰斗工匠的付费课程。殖民者学习约一小时，获得手艺（锻造、缝纫、制造）方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的手工技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_craftsman_3.description>
-  <HSK_Lesson_craftsman_3.comps.1.useLabel>跟老师学习</HSK_Lesson_craftsman_3.comps.1.useLabel>
-  <HSK_Lesson_doctor_1.label>医生课程（能手）</HSK_Lesson_doctor_1.label>
-  <HSK_Lesson_doctor_1.description>与一位能手医生的付费课程。殖民者学习约一小时，获得医学方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的医疗技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_doctor_1.description>
-  <HSK_Lesson_doctor_1.comps.1.useLabel>跟老师学习</HSK_Lesson_doctor_1.comps.1.useLabel>
-  <HSK_Lesson_doctor_2.label>医生课程（大师）</HSK_Lesson_doctor_2.label>
-  <HSK_Lesson_doctor_2.description>与一位大师医生的付费课程。殖民者学习约一小时，获得医学方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的医疗技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_doctor_2.description>
-  <HSK_Lesson_doctor_2.comps.1.useLabel>跟老师学习</HSK_Lesson_doctor_2.comps.1.useLabel>
-  <HSK_Lesson_doctor_3.label>医生课程（泰斗）</HSK_Lesson_doctor_3.label>
-  <HSK_Lesson_doctor_3.description>与一位泰斗医生的付费课程。殖民者学习约一小时，获得医学方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的医疗技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_doctor_3.description>
-  <HSK_Lesson_doctor_3.comps.1.useLabel>跟老师学习</HSK_Lesson_doctor_3.comps.1.useLabel>
-  <HSK_Lesson_agronomist_1.label>农学家课程（能手）</HSK_Lesson_agronomist_1.label>
-  <HSK_Lesson_agronomist_1.description>与一位能手农学家的付费课程。殖民者学习约一小时，获得种植方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的种植技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_agronomist_1.description>
-  <HSK_Lesson_agronomist_1.comps.1.useLabel>跟老师学习</HSK_Lesson_agronomist_1.comps.1.useLabel>
-  <HSK_Lesson_agronomist_2.label>农学家课程（大师）</HSK_Lesson_agronomist_2.label>
-  <HSK_Lesson_agronomist_2.description>与一位大师农学家的付费课程。殖民者学习约一小时，获得种植方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的种植技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_agronomist_2.description>
-  <HSK_Lesson_agronomist_2.comps.1.useLabel>跟老师学习</HSK_Lesson_agronomist_2.comps.1.useLabel>
-  <HSK_Lesson_agronomist_3.label>农学家课程（泰斗）</HSK_Lesson_agronomist_3.label>
-  <HSK_Lesson_agronomist_3.description>与一位泰斗农学家的付费课程。殖民者学习约一小时，获得种植方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的种植技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_agronomist_3.description>
-  <HSK_Lesson_agronomist_3.comps.1.useLabel>跟老师学习</HSK_Lesson_agronomist_3.comps.1.useLabel>
-  <HSK_Lesson_cook_1.label>厨师课程（能手）</HSK_Lesson_cook_1.label>
-  <HSK_Lesson_cook_1.description>与一位能手厨师的付费课程。殖民者学习约一小时，获得烹饪方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的烹饪技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_cook_1.description>
-  <HSK_Lesson_cook_1.comps.1.useLabel>跟老师学习</HSK_Lesson_cook_1.comps.1.useLabel>
-  <HSK_Lesson_cook_2.label>厨师课程（大师）</HSK_Lesson_cook_2.label>
-  <HSK_Lesson_cook_2.description>与一位大师厨师的付费课程。殖民者学习约一小时，获得烹饪方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的烹饪技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_cook_2.description>
-  <HSK_Lesson_cook_2.comps.1.useLabel>跟老师学习</HSK_Lesson_cook_2.comps.1.useLabel>
-  <HSK_Lesson_cook_3.label>厨师课程（泰斗）</HSK_Lesson_cook_3.label>
-  <HSK_Lesson_cook_3.description>与一位泰斗厨师的付费课程。殖民者学习约一小时，获得烹饪方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的烹饪技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_cook_3.description>
-  <HSK_Lesson_cook_3.comps.1.useLabel>跟老师学习</HSK_Lesson_cook_3.comps.1.useLabel>
-  <HSK_Lesson_artist_1.label>艺术家课程（能手）</HSK_Lesson_artist_1.label>
-  <HSK_Lesson_artist_1.description>与一位能手艺术家的付费课程。殖民者学习约一小时，获得艺术（吹玻璃、雕刻、缝纫）方面的理论和实践，范围：基础主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的艺术技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_artist_1.description>
-  <HSK_Lesson_artist_1.comps.1.useLabel>跟老师学习</HSK_Lesson_artist_1.comps.1.useLabel>
-  <HSK_Lesson_artist_2.label>艺术家课程（大师）</HSK_Lesson_artist_2.label>
-  <HSK_Lesson_artist_2.description>与一位大师艺术家的付费课程。殖民者学习约一小时，获得艺术（吹玻璃、雕刻、缝纫）方面的理论和实践，范围：中级主题。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的艺术技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_artist_2.description>
-  <HSK_Lesson_artist_2.comps.1.useLabel>跟老师学习</HSK_Lesson_artist_2.comps.1.useLabel>
-  <HSK_Lesson_artist_3.label>艺术家课程（泰斗）</HSK_Lesson_artist_3.label>
-  <HSK_Lesson_artist_3.description>与一位泰斗艺术家的付费课程。殖民者学习约一小时，获得艺术（吹玻璃、雕刻、缝纫）方面的理论和实践，范围：任何主题，直至最难的。老师自己选题：殖民者正在钻研的，或最接近完成的。殖民者的艺术技能越高，学到越多；技能本身也会增长。老师每个主题不会超过每日上限。</HSK_Lesson_artist_3.description>
-  <HSK_Lesson_artist_3.comps.1.useLabel>跟老师学习</HSK_Lesson_artist_3.comps.1.useLabel>
+  <HSK_Lesson_chemist_1.label>化学家学习套件（能手）</HSK_Lesson_chemist_1.label>
+  <HSK_Lesson_chemist_1.description>由一位能手化学家编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得化学方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_chemist_1.description>
+  <HSK_Lesson_chemist_1.comps.1.useLabel>用套件学习</HSK_Lesson_chemist_1.comps.1.useLabel>
+  <HSK_Lesson_chemist_2.label>化学家学习套件（大师）</HSK_Lesson_chemist_2.label>
+  <HSK_Lesson_chemist_2.description>由一位大师化学家编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得化学方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_chemist_2.description>
+  <HSK_Lesson_chemist_2.comps.1.useLabel>用套件学习</HSK_Lesson_chemist_2.comps.1.useLabel>
+  <HSK_Lesson_chemist_3.label>化学家学习套件（泰斗）</HSK_Lesson_chemist_3.label>
+  <HSK_Lesson_chemist_3.description>由一位泰斗化学家编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得化学方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_chemist_3.description>
+  <HSK_Lesson_chemist_3.comps.1.useLabel>用套件学习</HSK_Lesson_chemist_3.comps.1.useLabel>
+  <HSK_Lesson_scholar_1.label>学者学习套件（能手）</HSK_Lesson_scholar_1.label>
+  <HSK_Lesson_scholar_1.description>由一位能手学者编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得科学（数学、地质、物理、写作、计算机）方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_scholar_1.description>
+  <HSK_Lesson_scholar_1.comps.1.useLabel>用套件学习</HSK_Lesson_scholar_1.comps.1.useLabel>
+  <HSK_Lesson_scholar_2.label>学者学习套件（大师）</HSK_Lesson_scholar_2.label>
+  <HSK_Lesson_scholar_2.description>由一位大师学者编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得科学（数学、地质、物理、写作、计算机）方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_scholar_2.description>
+  <HSK_Lesson_scholar_2.comps.1.useLabel>用套件学习</HSK_Lesson_scholar_2.comps.1.useLabel>
+  <HSK_Lesson_scholar_3.label>学者学习套件（泰斗）</HSK_Lesson_scholar_3.label>
+  <HSK_Lesson_scholar_3.description>由一位泰斗学者编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得科学（数学、地质、物理、写作、计算机）方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的智识技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_scholar_3.description>
+  <HSK_Lesson_scholar_3.comps.1.useLabel>用套件学习</HSK_Lesson_scholar_3.comps.1.useLabel>
+  <HSK_Lesson_mechanic_1.label>机械师学习套件（能手）</HSK_Lesson_mechanic_1.label>
+  <HSK_Lesson_mechanic_1.description>由一位能手机械师编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得建造与机械方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的建造技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_mechanic_1.description>
+  <HSK_Lesson_mechanic_1.comps.1.useLabel>用套件学习</HSK_Lesson_mechanic_1.comps.1.useLabel>
+  <HSK_Lesson_mechanic_2.label>机械师学习套件（大师）</HSK_Lesson_mechanic_2.label>
+  <HSK_Lesson_mechanic_2.description>由一位大师机械师编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得建造与机械方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的建造技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_mechanic_2.description>
+  <HSK_Lesson_mechanic_2.comps.1.useLabel>用套件学习</HSK_Lesson_mechanic_2.comps.1.useLabel>
+  <HSK_Lesson_mechanic_3.label>机械师学习套件（泰斗）</HSK_Lesson_mechanic_3.label>
+  <HSK_Lesson_mechanic_3.description>由一位泰斗机械师编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得建造与机械方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的建造技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_mechanic_3.description>
+  <HSK_Lesson_mechanic_3.comps.1.useLabel>用套件学习</HSK_Lesson_mechanic_3.comps.1.useLabel>
+  <HSK_Lesson_craftsman_1.label>工匠学习套件（能手）</HSK_Lesson_craftsman_1.label>
+  <HSK_Lesson_craftsman_1.description>由一位能手工匠编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得手艺（锻造、缝纫、制造）方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的手工技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_craftsman_1.description>
+  <HSK_Lesson_craftsman_1.comps.1.useLabel>用套件学习</HSK_Lesson_craftsman_1.comps.1.useLabel>
+  <HSK_Lesson_craftsman_2.label>工匠学习套件（大师）</HSK_Lesson_craftsman_2.label>
+  <HSK_Lesson_craftsman_2.description>由一位大师工匠编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得手艺（锻造、缝纫、制造）方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的手工技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_craftsman_2.description>
+  <HSK_Lesson_craftsman_2.comps.1.useLabel>用套件学习</HSK_Lesson_craftsman_2.comps.1.useLabel>
+  <HSK_Lesson_craftsman_3.label>工匠学习套件（泰斗）</HSK_Lesson_craftsman_3.label>
+  <HSK_Lesson_craftsman_3.description>由一位泰斗工匠编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得手艺（锻造、缝纫、制造）方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的手工技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_craftsman_3.description>
+  <HSK_Lesson_craftsman_3.comps.1.useLabel>用套件学习</HSK_Lesson_craftsman_3.comps.1.useLabel>
+  <HSK_Lesson_doctor_1.label>医生学习套件（能手）</HSK_Lesson_doctor_1.label>
+  <HSK_Lesson_doctor_1.description>由一位能手医生编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得医学方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的医疗技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_doctor_1.description>
+  <HSK_Lesson_doctor_1.comps.1.useLabel>用套件学习</HSK_Lesson_doctor_1.comps.1.useLabel>
+  <HSK_Lesson_doctor_2.label>医生学习套件（大师）</HSK_Lesson_doctor_2.label>
+  <HSK_Lesson_doctor_2.description>由一位大师医生编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得医学方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的医疗技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_doctor_2.description>
+  <HSK_Lesson_doctor_2.comps.1.useLabel>用套件学习</HSK_Lesson_doctor_2.comps.1.useLabel>
+  <HSK_Lesson_doctor_3.label>医生学习套件（泰斗）</HSK_Lesson_doctor_3.label>
+  <HSK_Lesson_doctor_3.description>由一位泰斗医生编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得医学方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的医疗技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_doctor_3.description>
+  <HSK_Lesson_doctor_3.comps.1.useLabel>用套件学习</HSK_Lesson_doctor_3.comps.1.useLabel>
+  <HSK_Lesson_agronomist_1.label>农学家学习套件（能手）</HSK_Lesson_agronomist_1.label>
+  <HSK_Lesson_agronomist_1.description>由一位能手农学家编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得种植方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的种植技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_agronomist_1.description>
+  <HSK_Lesson_agronomist_1.comps.1.useLabel>用套件学习</HSK_Lesson_agronomist_1.comps.1.useLabel>
+  <HSK_Lesson_agronomist_2.label>农学家学习套件（大师）</HSK_Lesson_agronomist_2.label>
+  <HSK_Lesson_agronomist_2.description>由一位大师农学家编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得种植方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的种植技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_agronomist_2.description>
+  <HSK_Lesson_agronomist_2.comps.1.useLabel>用套件学习</HSK_Lesson_agronomist_2.comps.1.useLabel>
+  <HSK_Lesson_agronomist_3.label>农学家学习套件（泰斗）</HSK_Lesson_agronomist_3.label>
+  <HSK_Lesson_agronomist_3.description>由一位泰斗农学家编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得种植方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的种植技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_agronomist_3.description>
+  <HSK_Lesson_agronomist_3.comps.1.useLabel>用套件学习</HSK_Lesson_agronomist_3.comps.1.useLabel>
+  <HSK_Lesson_cook_1.label>厨师学习套件（能手）</HSK_Lesson_cook_1.label>
+  <HSK_Lesson_cook_1.description>由一位能手厨师编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得烹饪方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的烹饪技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_cook_1.description>
+  <HSK_Lesson_cook_1.comps.1.useLabel>用套件学习</HSK_Lesson_cook_1.comps.1.useLabel>
+  <HSK_Lesson_cook_2.label>厨师学习套件（大师）</HSK_Lesson_cook_2.label>
+  <HSK_Lesson_cook_2.description>由一位大师厨师编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得烹饪方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的烹饪技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_cook_2.description>
+  <HSK_Lesson_cook_2.comps.1.useLabel>用套件学习</HSK_Lesson_cook_2.comps.1.useLabel>
+  <HSK_Lesson_cook_3.label>厨师学习套件（泰斗）</HSK_Lesson_cook_3.label>
+  <HSK_Lesson_cook_3.description>由一位泰斗厨师编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得烹饪方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的烹饪技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_cook_3.description>
+  <HSK_Lesson_cook_3.comps.1.useLabel>用套件学习</HSK_Lesson_cook_3.comps.1.useLabel>
+  <HSK_Lesson_artist_1.label>艺术家学习套件（能手）</HSK_Lesson_artist_1.label>
+  <HSK_Lesson_artist_1.description>由一位能手艺术家编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得艺术（吹玻璃、雕刻、缝纫）方面的理论和实践，范围：基础主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的艺术技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_artist_1.description>
+  <HSK_Lesson_artist_1.comps.1.useLabel>用套件学习</HSK_Lesson_artist_1.comps.1.useLabel>
+  <HSK_Lesson_artist_2.label>艺术家学习套件（大师）</HSK_Lesson_artist_2.label>
+  <HSK_Lesson_artist_2.description>由一位大师艺术家编写的学习套件：教学指导书、练习册和简单练习与实验材料，用于自学理论和实践。殖民者学习约一小时，获得艺术（吹玻璃、雕刻、缝纫）方面的理论和实践，范围：中级主题。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的艺术技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_artist_2.description>
+  <HSK_Lesson_artist_2.comps.1.useLabel>用套件学习</HSK_Lesson_artist_2.comps.1.useLabel>
+  <HSK_Lesson_artist_3.label>艺术家学习套件（泰斗）</HSK_Lesson_artist_3.label>
+  <HSK_Lesson_artist_3.description>由一位泰斗艺术家编写的学习套件：含讲座与模拟的电子平板、练习册和实验材料，用于自学理论和实践。殖民者学习约一小时，获得艺术（吹玻璃、雕刻、缝纫）方面的理论和实践，范围：任何主题，直至最难的。套件按殖民者挑选主题：正在钻研的，或最接近完成的。殖民者的艺术技能越高，学到越多；技能本身也会慢慢增长，约为实际工作的一半速度。每日主题上限不会削减套件效果，但学习量会计入上限。 殖民者会坐下学习：座位 +5%，旁边有桌子再 +5%，学习室（研究台、课桌、黑板、书架或文件柜）再 +15%。 套件可以在殖民者之间传用：每次学习都会随机磨损，学习3-5次后会散架变成垃圾。</HSK_Lesson_artist_3.description>
+  <HSK_Lesson_artist_3.comps.1.useLabel>用套件学习</HSK_Lesson_artist_3.comps.1.useLabel>
 </LanguageData>

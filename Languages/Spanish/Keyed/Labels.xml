@@ -97,4 +97,46 @@
   <LL17Age>Edad mínima para usar otras habilidades</LL17Age>
   <LL17Keep>Se conservan los conocimientos y la experiencia. Reinicia el juego o vuelve a cargar la partida tras los cambios.</LL17Keep>
   <LL17Reset>Restablecer valores</LL17Reset>
+  <UnqualifiedStatModLabel>Modificador de «{0}» sin preparación</UnqualifiedStatModLabel>
+  <UnqualifiedStatModDesc>Si al colono le falta al menos una competencia, realizará el trabajo correspondiente con la penalización indicada a esa característica.</UnqualifiedStatModDesc>
+  <RequiredStuffProficienciesLabel>Competencias para «{0}»</RequiredStuffProficienciesLabel>
+  <RequiredStuffProficienciesDesc>Requisitos adicionales si el objeto o la construcción se fabrica con el material indicado. Por ejemplo, una mesa de metal puede requerir experiencia en soldadura.</RequiredStuffProficienciesDesc>
+  <LearningConditionsHeader>Condiciones para aprender:</LearningConditionsHeader>
+  <LearningConditionHediff>Requiere el estado de salud: {0}</LearningConditionHediff>
+  <UsedBy>Se usa en:</UsedBy>
+  <PioneerableLabel>Se puede dominar por cuenta propia.</PioneerableLabel>
+  <PioneerableDesc>Esta competencia se puede adquirir desde cero mediante la pestaña de autoaprendizaje de la página de aprendizaje.</PioneerableDesc>
+  <GlobalStatModsUnmasteredLabel>Características mientras no se domine:</GlobalStatModsUnmasteredLabel>
+  <GlobalStatModsUnmasteredDesc>Mientras esta competencia no esté dominada, se aplican al colono los cambios de características indicados.</GlobalStatModsUnmasteredDesc>
+  <GlobalStatModsMasteredLabel>Características al dominarla:</GlobalStatModsMasteredLabel>
+  <GlobalStatModsMasteredDesc>Una vez dominada esta competencia, los cambios de características indicados se aplican de forma permanente.</GlobalStatModsMasteredDesc>
+  <UnassignedSuffix>(sin asignar)</UnassignedSuffix>
+  <SettingsXpPerTeacherLevel>Bonificación de experiencia por nivel intelectual</SettingsXpPerTeacherLevel>
+  <SettingsXpPerTeacherLevel_desc>Cada nivel de intelectualidad del profesor aporta esta experiencia extra por hora. La misma cantidad se descuenta a los profesores sin preparación (a partir del nivel de habilidad 7).</SettingsXpPerTeacherLevel_desc>
+  <SettingsPauseOnUIOpen>Pausar al abrir la ventana</SettingsPauseOnUIOpen>
+  <TextbookItemDescriptionExtra>Este libro de texto abarca las siguientes materias:</TextbookItemDescriptionExtra>
+  <PlanConfigMode>Modo de selección de materia</PlanConfigMode>
+  <PlanConfigMode_desc>Este modo determina cuál de las materias del plan se enseña en cada clase.
+Menos compleja: la materia con el menor coste total.
+Más compleja: la materia con el mayor coste total.
+Más alumnos aptos: la materia que reúna a más participantes en clase.</PlanConfigMode_desc>
+  <LessonModeLeastComplex>Menos compleja</LessonModeLeastComplex>
+  <LessonModeMostComplex>Más compleja</LessonModeMostComplex>
+  <LessonModeMostQualified>Más alumnos aptos</LessonModeMostQualified>
+  <AttendanceRules>Reglas de asistencia</AttendanceRules>
+  <AttendIfInjured>Asistir con heridas</AttendIfInjured>
+  <AttendIfSick>Asistir estando enfermo</AttendIfSick>
+  <AttendIfDoingImportantJob>Asistir dejando un trabajo importante</AttendIfDoingImportantJob>
+  <AttendIfNeededDoctor>Asistir aunque haga falta como médico</AttendIfNeededDoctor>
+  <AttendIfInjured_desc>El alumno o el profesor asistirá a clase incluso con heridas sin tratar.</AttendIfInjured_desc>
+  <AttendIfSick_desc>El alumno o el profesor asistirá a clase incluso con una enfermedad como la malaria.</AttendIfSick_desc>
+  <AttendIfDoingImportantJob_desc>El alumno o el profesor asistirá a clase aunque tenga que dejar de apagar un incendio, atender a pacientes o rescatar a un colono caído.</AttendIfDoingImportantJob_desc>
+  <AttendIfNeededDoctor_desc>El alumno o el profesor asistirá a clase aunque sea médico y haya colonos heridos que necesiten atención.</AttendIfNeededDoctor_desc>
+  <PlanConfig>Ajustes del plan</PlanConfig>
+  <CurrentlyTeachingProficiency>Ahora se enseña «{0}».</CurrentlyTeachingProficiency>
+  <Search>Buscar</Search>
+  <ViewerControlsTooltip>Flechas izquierda/derecha: cambiar de colono cuando hay uno seleccionado.
+Rueda: desplazamiento vertical.
+Alt + rueda: desplazamiento horizontal.
+Shift + rueda: acercar y alejar.</ViewerControlsTooltip>
 </LanguageData>

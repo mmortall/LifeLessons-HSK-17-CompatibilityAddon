@@ -86,6 +86,16 @@ internal static class LocalizationPatches
             book.description=Text("TextbookItemDescription");
             book.ClearCachedData();
         }
+        // LL builds neurotrainers from the English subject labels before this runs: rename them with the translated ones.
+        foreach(var trainer in DefDatabase<ThingDef>.AllDefs.Where(d=>d.defName.StartsWith("LLNeurotrainer_")))
+        {
+            var subject=subjects.GetValueOrDefault(trainer.defName.Substring("LLNeurotrainer_".Length));
+            if(subject==null || !Translator.CanTranslate("ProficiencyNeurotrainerLabel")) continue;
+            trainer.label="ProficiencyNeurotrainerLabel".Translate(subject.label);
+            var usable=trainer.comps?.OfType<RimWorld.CompProperties_Usable>().FirstOrDefault();
+            if(usable!=null && Translator.CanTranslate("ProficiencyNeurotrainerUseLabel")) usable.useLabel="ProficiencyNeurotrainerUseLabel".Translate(subject.label);
+            trainer.ClearCachedData();
+        }
     }
     private static string Subject(object proficiency) => Translated ? ((Def)proficiency).label : (string)StateGuards.Read(proficiency,"proficiencyAdjective")!;
     private static string Label(object properties) => "LL17Classroom".Translate().ToString();

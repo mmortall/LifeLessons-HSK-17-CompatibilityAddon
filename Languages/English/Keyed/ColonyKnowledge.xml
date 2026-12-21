@@ -47,15 +47,17 @@
   <LL17TeacherTitle>{1} {0}</LL17TeacherTitle>
   <LL17LessonLearned>learned!</LL17LessonLearned>
   <LL17LessonProgress>(now {0})</LL17LessonProgress>
-  <LL17LessonDone>{0} studied with a teacher ({1}): {2} +{3} theory and +{4} practice{5}; {6} +{7} xp.</LL17LessonDone>
+  <LL17LessonDone>{0} worked through a study kit ({1}): {2} +{3} theory and +{4} practice{5}; {6} +{7} xp.</LL17LessonDone>
+  <LL17StudyPlaceBonus>(study place +{0}%)</LL17StudyPlaceBonus>
+  <LL17KitWornOut>{0} has worn the {1} out: it fell apart into trash.</LL17KitWornOut>
   <LL17CannotLearn>cannot learn</LL17CannotLearn>
-  <LL17NothingToTeach>nothing to teach: topics are learned or the basics are missing</LL17NothingToTeach>
+  <LL17NothingToTeach>the kit has nothing new: topics are learned or the basics are missing</LL17NothingToTeach>
   <LL17DailyCapTopic>already learned all they could about {0} today; try tomorrow</LL17DailyCapTopic>
-  <LL17LessonInspect>Teacher: {0} ({1}); skill: {2}</LL17LessonInspect>
+  <LL17LessonInspect>Compiled by: {0} ({1}); skill: {2}</LL17LessonInspect>
   <LL17RumorRadio>A radio broadcast says</LL17RumorRadio>
   <LL17RumorTravelers>Travelers say</LL17RumorTravelers>
   <LL17RumorText>{0} that a {4} lives in the settlement {1} ({2}, about {3} tiles from you) and takes students for pay.\n\nSend a caravan there and buy their lessons: a colonist studies one lesson for about an hour and gains knowledge in the {5} field; the higher their {5} skill, the more.\n\nThe rumor holds for about 40 more days.</LL17RumorText>
   <LL17RumorLabel>Rumor: a {0} in {1}</LL17RumorLabel>
   <LL17TeachersTrade>Teachers and knowledge trade (restart)</LL17TeachersTrade>
-  <LL17TeachersTradeDesc>Settlements sell textbooks and lessons, caravans bring teachers, a teachers' caravan comes once or twice a year, and rumors name nearby sages. A lesson gives theory and practice in one topic of the teacher's field. Takes effect after a restart.</LL17TeachersTradeDesc>
+  <LL17TeachersTradeDesc>Settlements sell textbooks and study kits, caravans bring teachers, a teachers' caravan comes once or twice a year, and rumors name nearby sages. A study kit gives theory and practice in one topic of the teacher's field. Takes effect after a restart.</LL17TeachersTradeDesc>
 </LanguageData>

@@ -97,4 +97,46 @@
   <LL17Age>다른 기술의 최소 적용 나이</LL17Age>
   <LL17Keep>기존 지식과 경험치는 유지됩니다. 설정 변경 후 게임을 다시 시작하거나 저장 파일을 다시 불러오세요.</LL17Keep>
   <LL17Reset>기본값 복원</LL17Reset>
+  <UnqualifiedStatModLabel>자격 미달 시 '{0}' 보정</UnqualifiedStatModLabel>
+  <UnqualifiedStatModDesc>정착민에게 필요한 역량이 하나라도 부족하면 해당 작업에 명시된 능력치 패널티가 적용됩니다.</UnqualifiedStatModDesc>
+  <RequiredStuffProficienciesLabel>'{0}' 역량 요구 조건</RequiredStuffProficienciesLabel>
+  <RequiredStuffProficienciesDesc>아이템이나 건축물을 지정된 재료로 만들 때 추가로 필요한 역량입니다. 예를 들어 금속 재료로 탁자를 만들려면 용접 경험이 필요할 수 있습니다.</RequiredStuffProficienciesDesc>
+  <LearningConditionsHeader>학습 조건:</LearningConditionsHeader>
+  <LearningConditionHediff>필요한 건강 상태: {0}</LearningConditionHediff>
+  <UsedBy>사용처:</UsedBy>
+  <PioneerableLabel>독학으로 습득할 수 있습니다.</PioneerableLabel>
+  <PioneerableDesc>이 역량은 학습 화면의 독학 탭에서 처음부터 스스로 익힐 수 있습니다.</PioneerableDesc>
+  <GlobalStatModsUnmasteredLabel>미습득 시 능력치 보정:</GlobalStatModsUnmasteredLabel>
+  <GlobalStatModsUnmasteredDesc>이 역량을 습득하기 전까지 아래 능력치 보정이 해당 인물에게 계속 적용됩니다.</GlobalStatModsUnmasteredDesc>
+  <GlobalStatModsMasteredLabel>습득 시 능력치 보정:</GlobalStatModsMasteredLabel>
+  <GlobalStatModsMasteredDesc>이 역량을 습득하면 아래 능력치 보정이 해당 인물에게 항상 적용됩니다.</GlobalStatModsMasteredDesc>
+  <UnassignedSuffix>(미지정)</UnassignedSuffix>
+  <SettingsXpPerTeacherLevel>지성 레벨당 경험치 보너스</SettingsXpPerTeacherLevel>
+  <SettingsXpPerTeacherLevel_desc>교사의 지성 기술 레벨 한 단계마다 시간당 이만큼의 추가 경험치가 발생합니다. 자격이 부족한 교사에게는 같은 값만큼 경험치가 차감됩니다(기술 레벨 7부터).</SettingsXpPerTeacherLevel_desc>
+  <SettingsPauseOnUIOpen>창을 열 때 일시정지</SettingsPauseOnUIOpen>
+  <TextbookItemDescriptionExtra>이 교재가 다루는 과목은 다음과 같습니다:</TextbookItemDescriptionExtra>
+  <PlanConfigMode>과목 선택 방식</PlanConfigMode>
+  <PlanConfigMode_desc>이 방식은 수업마다 계획의 어떤 과목을 가르칠지 결정합니다.
+가장 쉬운 과목: 전체 비용이 가장 적은 과목을 고릅니다.
+가장 어려운 과목: 전체 비용이 가장 많은 과목을 고릅니다.
+수강 가능 학생 최다: 수업에 가장 많은 인원이 참여할 수 있는 과목을 고릅니다.</PlanConfigMode_desc>
+  <LessonModeLeastComplex>가장 쉬운 과목</LessonModeLeastComplex>
+  <LessonModeMostComplex>가장 어려운 과목</LessonModeMostComplex>
+  <LessonModeMostQualified>수강 가능 학생 최다</LessonModeMostQualified>
+  <AttendanceRules>출석 규칙</AttendanceRules>
+  <AttendIfInjured>부상 중에도 출석</AttendIfInjured>
+  <AttendIfSick>아파도 출석</AttendIfSick>
+  <AttendIfDoingImportantJob>중요한 일을 두고도 출석</AttendIfDoingImportantJob>
+  <AttendIfNeededDoctor>부상자를 맡은 의사도 출석</AttendIfNeededDoctor>
+  <AttendIfInjured_desc>학생이나 교사가 치료받지 못한 부상이 있어도 수업에 참석합니다.</AttendIfInjured_desc>
+  <AttendIfSick_desc>학생이나 교사가 말라리아 같은 질병에 걸려도 수업에 참석합니다.</AttendIfSick_desc>
+  <AttendIfDoingImportantJob_desc>학생이나 교사가 불을 끄거나 환자를 치료하거나 쓰러진 사람을 구조하던 중이어도 수업에 참석합니다.</AttendIfDoingImportantJob_desc>
+  <AttendIfNeededDoctor_desc>학생이나 교사가 의사이고 치료가 필요한 부상자가 있어도 수업에 참석합니다.</AttendIfNeededDoctor_desc>
+  <PlanConfig>계획 설정</PlanConfig>
+  <CurrentlyTeachingProficiency>현재 '{0}'을(를) 가르치는 중입니다.</CurrentlyTeachingProficiency>
+  <Search>검색</Search>
+  <ViewerControlsTooltip>좌우 방향키: 정착민을 선택한 상태에서 정착민 전환.
+스크롤: 세로 스크롤.
+Alt + 스크롤: 가로 스크롤.
+Shift + 스크롤: 확대 및 축소.</ViewerControlsTooltip>
 </LanguageData>

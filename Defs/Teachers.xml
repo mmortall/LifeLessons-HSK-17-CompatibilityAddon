@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <JobDef>
+    <defName>HSK_StudyLesson</defName>
+    <driverClass>LifeLessonsHskAddon.JobDriver_HSKStudyLesson</driverClass>
+    <reportString>studying a study kit.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
   <ThingDef Name="HSK_LessonBase" Abstract="True">
     <thingClass>ThingWithComps</thingClass>
     <category>Item</category>
@@ -10,206 +16,205 @@
     <alwaysHaulable>true</alwaysHaulable>
     <rotatable>false</rotatable>
     <pathCost>14</pathCost>
-    <stackLimit>10</stackLimit>
+    <stackLimit>1</stackLimit>
     <tradeability>All</tradeability>
     <thingCategories><li>ItemsMisc</li></thingCategories>
     <resourceReadoutPriority>Middle</resourceReadoutPriority>
     <statBases><MaxHitPoints>40</MaxHitPoints><Mass>0.05</Mass><Flammability>1</Flammability><DeteriorationRate>2</DeteriorationRate></statBases>
     <comps>
       <li Class="CompProperties_Forbiddable"/>
-      <li Class="CompProperties_Usable"><useJob>UseItem</useJob><useLabel>Study with the teacher</useLabel><useDuration>2500</useDuration><showUseGizmo>true</showUseGizmo></li>
+      <li Class="CompProperties_Usable"><useJob>HSK_StudyLesson</useJob><useLabel>Study the kit</useLabel><useDuration>2500</useDuration><showUseGizmo>true</showUseGizmo></li>
       <li Class="CompProperties_UseEffect"><compClass>LifeLessonsHskAddon.CompUseEffect_HSKLesson</compClass></li>
-      <li Class="CompProperties_UseEffectDestroySelf"/>
     </comps>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_chemist_1</defName>
-    <label>chemist lesson (adept)</label>
-    <description>A paid lesson with an adept chemist. The colonist studies for about an hour and gains theory and practice in chemistry, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>chemist study kit (adept)</label>
+    <description>A study kit put together by an adept chemist: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in chemistry, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.55,0.85,0.45)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>chemist</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_chemist_2</defName>
-    <label>chemist lesson (master)</label>
-    <description>A paid lesson with a master chemist. The colonist studies for about an hour and gains theory and practice in chemistry, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>chemist study kit (master)</label>
+    <description>A study kit put together by a master chemist: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in chemistry, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.55,0.85,0.45)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>chemist</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_chemist_3</defName>
-    <label>chemist lesson (luminary)</label>
-    <description>A paid lesson with a luminary chemist. The colonist studies for about an hour and gains theory and practice in chemistry, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>chemist study kit (luminary)</label>
+    <description>A study kit put together by a luminary chemist: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in chemistry, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.55,0.85,0.45)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>chemist</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_scholar_1</defName>
-    <label>scholar lesson (adept)</label>
-    <description>A paid lesson with an adept scholar. The colonist studies for about an hour and gains theory and practice in the sciences: mathematics, geology, physics, writing, computers, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>scholar study kit (adept)</label>
+    <description>A study kit put together by an adept scholar: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in the sciences: mathematics, geology, physics, writing, computers, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.45,0.6,0.95)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>scholar</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_scholar_2</defName>
-    <label>scholar lesson (master)</label>
-    <description>A paid lesson with a master scholar. The colonist studies for about an hour and gains theory and practice in the sciences: mathematics, geology, physics, writing, computers, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>scholar study kit (master)</label>
+    <description>A study kit put together by a master scholar: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in the sciences: mathematics, geology, physics, writing, computers, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.45,0.6,0.95)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>scholar</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_scholar_3</defName>
-    <label>scholar lesson (luminary)</label>
-    <description>A paid lesson with a luminary scholar. The colonist studies for about an hour and gains theory and practice in the sciences: mathematics, geology, physics, writing, computers, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>scholar study kit (luminary)</label>
+    <description>A study kit put together by a luminary scholar: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in the sciences: mathematics, geology, physics, writing, computers, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Intellectual skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.45,0.6,0.95)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>scholar</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_mechanic_1</defName>
-    <label>mechanic lesson (adept)</label>
-    <description>A paid lesson with an adept mechanic. The colonist studies for about an hour and gains theory and practice in construction and mechanics, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Construction skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>mechanic study kit (adept)</label>
+    <description>A study kit put together by an adept mechanic: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in construction and mechanics, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Construction skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.75,0.6,0.4)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>mechanic</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_mechanic_2</defName>
-    <label>mechanic lesson (master)</label>
-    <description>A paid lesson with a master mechanic. The colonist studies for about an hour and gains theory and practice in construction and mechanics, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Construction skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>mechanic study kit (master)</label>
+    <description>A study kit put together by a master mechanic: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in construction and mechanics, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Construction skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.75,0.6,0.4)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>mechanic</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_mechanic_3</defName>
-    <label>mechanic lesson (luminary)</label>
-    <description>A paid lesson with a luminary mechanic. The colonist studies for about an hour and gains theory and practice in construction and mechanics, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Construction skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>mechanic study kit (luminary)</label>
+    <description>A study kit put together by a luminary mechanic: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in construction and mechanics, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Construction skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.75,0.6,0.4)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>mechanic</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_craftsman_1</defName>
-    <label>craftsman lesson (adept)</label>
-    <description>A paid lesson with an adept craftsman. The colonist studies for about an hour and gains theory and practice in crafts: smithing, tailoring, fabrication, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Crafting skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>craftsman study kit (adept)</label>
+    <description>A study kit put together by an adept craftsman: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in crafts: smithing, tailoring, fabrication, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Crafting skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.6,0.45,0.3)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>craftsman</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_craftsman_2</defName>
-    <label>craftsman lesson (master)</label>
-    <description>A paid lesson with a master craftsman. The colonist studies for about an hour and gains theory and practice in crafts: smithing, tailoring, fabrication, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Crafting skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>craftsman study kit (master)</label>
+    <description>A study kit put together by a master craftsman: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in crafts: smithing, tailoring, fabrication, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Crafting skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.6,0.45,0.3)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>craftsman</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_craftsman_3</defName>
-    <label>craftsman lesson (luminary)</label>
-    <description>A paid lesson with a luminary craftsman. The colonist studies for about an hour and gains theory and practice in crafts: smithing, tailoring, fabrication, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Crafting skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>craftsman study kit (luminary)</label>
+    <description>A study kit put together by a luminary craftsman: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in crafts: smithing, tailoring, fabrication, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Crafting skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.6,0.45,0.3)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>craftsman</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_doctor_1</defName>
-    <label>doctor lesson (adept)</label>
-    <description>A paid lesson with an adept doctor. The colonist studies for about an hour and gains theory and practice in medicine, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Medicine skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>doctor study kit (adept)</label>
+    <description>A study kit put together by an adept doctor: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in medicine, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Medicine skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.95,0.95,0.95)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>doctor</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_doctor_2</defName>
-    <label>doctor lesson (master)</label>
-    <description>A paid lesson with a master doctor. The colonist studies for about an hour and gains theory and practice in medicine, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Medicine skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>doctor study kit (master)</label>
+    <description>A study kit put together by a master doctor: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in medicine, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Medicine skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.95,0.95,0.95)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>doctor</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_doctor_3</defName>
-    <label>doctor lesson (luminary)</label>
-    <description>A paid lesson with a luminary doctor. The colonist studies for about an hour and gains theory and practice in medicine, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Medicine skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>doctor study kit (luminary)</label>
+    <description>A study kit put together by a luminary doctor: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in medicine, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Medicine skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.95,0.95,0.95)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>doctor</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_agronomist_1</defName>
-    <label>agronomist lesson (adept)</label>
-    <description>A paid lesson with an adept agronomist. The colonist studies for about an hour and gains theory and practice in plant growing, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Plants skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>agronomist study kit (adept)</label>
+    <description>A study kit put together by an adept agronomist: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in plant growing, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Plants skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.4,0.75,0.3)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>agronomist</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_agronomist_2</defName>
-    <label>agronomist lesson (master)</label>
-    <description>A paid lesson with a master agronomist. The colonist studies for about an hour and gains theory and practice in plant growing, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Plants skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>agronomist study kit (master)</label>
+    <description>A study kit put together by a master agronomist: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in plant growing, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Plants skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.4,0.75,0.3)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>agronomist</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_agronomist_3</defName>
-    <label>agronomist lesson (luminary)</label>
-    <description>A paid lesson with a luminary agronomist. The colonist studies for about an hour and gains theory and practice in plant growing, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Plants skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>agronomist study kit (luminary)</label>
+    <description>A study kit put together by a luminary agronomist: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in plant growing, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Plants skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.4,0.75,0.3)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>agronomist</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_cook_1</defName>
-    <label>cook lesson (adept)</label>
-    <description>A paid lesson with an adept cook. The colonist studies for about an hour and gains theory and practice in cooking, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Cooking skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>cook study kit (adept)</label>
+    <description>A study kit put together by an adept cook: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in cooking, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Cooking skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.95,0.7,0.35)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>cook</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_cook_2</defName>
-    <label>cook lesson (master)</label>
-    <description>A paid lesson with a master cook. The colonist studies for about an hour and gains theory and practice in cooking, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Cooking skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>cook study kit (master)</label>
+    <description>A study kit put together by a master cook: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in cooking, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Cooking skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.95,0.7,0.35)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>cook</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_cook_3</defName>
-    <label>cook lesson (luminary)</label>
-    <description>A paid lesson with a luminary cook. The colonist studies for about an hour and gains theory and practice in cooking, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Cooking skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>cook study kit (luminary)</label>
+    <description>A study kit put together by a luminary cook: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in cooking, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Cooking skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.95,0.7,0.35)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>cook</teacher><tier>3</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_artist_1</defName>
-    <label>artist lesson (adept)</label>
-    <description>A paid lesson with an adept artist. The colonist studies for about an hour and gains theory and practice in the arts: glassblowing, carving, sewing, on basic topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Artistic skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>artist study kit (adept)</label>
+    <description>A study kit put together by an adept artist: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in the arts: glassblowing, carving, sewing, on basic topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Artistic skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.85,0.45,0.85)</color></graphicData>
     <statBases><MarketValue>250</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>artist</teacher><tier>1</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_artist_2</defName>
-    <label>artist lesson (master)</label>
-    <description>A paid lesson with a master artist. The colonist studies for about an hour and gains theory and practice in the arts: glassblowing, carving, sewing, on mid-level topics. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Artistic skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>artist study kit (master)</label>
+    <description>A study kit put together by a master artist: a methodical guide, a workbook and materials for simple exercises and experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in the arts: glassblowing, carving, sewing, on mid-level topics. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Artistic skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.85,0.45,0.85)</color></graphicData>
     <statBases><MarketValue>500</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>artist</teacher><tier>2</tier></li></modExtensions>
   </ThingDef>
   <ThingDef ParentName="HSK_LessonBase">
     <defName>HSK_Lesson_artist_3</defName>
-    <label>artist lesson (luminary)</label>
-    <description>A paid lesson with a luminary artist. The colonist studies for about an hour and gains theory and practice in the arts: glassblowing, carving, sewing, on any topic, up to the hardest. The teacher picks the topic: the one the colonist is working on now, or the one closest to completion. The higher the colonist's Artistic skill, the more they take in; the skill itself grows too. The teacher does not teach beyond the daily cap for a topic.</description>
+    <label>artist study kit (luminary)</label>
+    <description>A study kit put together by a luminary artist: an electronic tablet with lectures and simulations, a workbook and materials for experiments, for self-study of theory and practice. The colonist studies for about an hour and gains theory and practice in the arts: glassblowing, carving, sewing, on any topic, up to the hardest. The kit fits the colonist: it covers the topic they are working on now, or the one closest to completion. The higher the colonist's Artistic skill, the more they take in; the skill itself grows too, slowly, about half as fast as in real work. The daily cap for a topic does not cut what the kit gives, but the study counts toward it. The colonist sits down to study: a seat gives +5%, a table beside it +5% more, a study room (research bench, school desk, blackboard, bookcase or file cabinet) +15% more. The kit can be passed between colonists: each study wears it by a random amount, and after 3-5 studies it falls apart into trash.</description>
     <graphicData><color>(0.85,0.45,0.85)</color></graphicData>
     <statBases><MarketValue>1000</MarketValue></statBases>
     <modExtensions><li Class="LifeLessonsHskAddon.LessonExtension"><teacher>artist</teacher><tier>3</tier></li></modExtensions>

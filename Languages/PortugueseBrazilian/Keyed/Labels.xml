@@ -97,4 +97,46 @@
   <LL17Age>Idade mínima para usar outras habilidades</LL17Age>
   <LL17Keep>O conhecimento e a experiência são mantidos. Reinicie o jogo ou recarregue a partida após as alterações.</LL17Keep>
   <LL17Reset>Restaurar padrões</LL17Reset>
+  <UnqualifiedStatModLabel>Modificador de "{0}" sem qualificação</UnqualifiedStatModLabel>
+  <UnqualifiedStatModDesc>Se faltar pelo menos uma competência ao colono, ele realizará o trabalho correspondente com a penalidade indicada nesse atributo.</UnqualifiedStatModDesc>
+  <RequiredStuffProficienciesLabel>Competências para "{0}"</RequiredStuffProficienciesLabel>
+  <RequiredStuffProficienciesDesc>Requisitos adicionais se o item ou a construção for feito com o material indicado. Por exemplo, uma mesa de metal pode exigir experiência em soldagem.</RequiredStuffProficienciesDesc>
+  <LearningConditionsHeader>Condições para aprender:</LearningConditionsHeader>
+  <LearningConditionHediff>Exige a condição de saúde: {0}</LearningConditionHediff>
+  <UsedBy>Onde é usada:</UsedBy>
+  <PioneerableLabel>Pode ser dominada por conta própria.</PioneerableLabel>
+  <PioneerableDesc>Esta competência pode ser adquirida do zero pela aba de autoaprendizado da página de aprendizado.</PioneerableDesc>
+  <GlobalStatModsUnmasteredLabel>Atributos enquanto não dominada:</GlobalStatModsUnmasteredLabel>
+  <GlobalStatModsUnmasteredDesc>Enquanto esta competência não for dominada, as alterações de atributos indicadas se aplicam ao colono.</GlobalStatModsUnmasteredDesc>
+  <GlobalStatModsMasteredLabel>Atributos após o domínio:</GlobalStatModsMasteredLabel>
+  <GlobalStatModsMasteredDesc>Depois que esta competência for dominada, as alterações de atributos indicadas valem permanentemente.</GlobalStatModsMasteredDesc>
+  <UnassignedSuffix>(não atribuído)</UnassignedSuffix>
+  <SettingsXpPerTeacherLevel>Bônus de experiência por nível intelectual</SettingsXpPerTeacherLevel>
+  <SettingsXpPerTeacherLevel_desc>Cada nível de intelectualidade do professor rende esta experiência extra por hora. A mesma quantia é descontada de professores sem qualificação (a partir do nível de habilidade 7).</SettingsXpPerTeacherLevel_desc>
+  <SettingsPauseOnUIOpen>Pausar ao abrir a janela</SettingsPauseOnUIOpen>
+  <TextbookItemDescriptionExtra>Este livro didático abrange as seguintes matérias:</TextbookItemDescriptionExtra>
+  <PlanConfigMode>Modo de seleção de matéria</PlanConfigMode>
+  <PlanConfigMode_desc>Este modo define qual das matérias do plano será ensinada em cada aula.
+Menos complexa: a matéria com o menor custo total.
+Mais complexa: a matéria com o maior custo total.
+Mais alunos aptos: a matéria que reunirá mais participantes na aula.</PlanConfigMode_desc>
+  <LessonModeLeastComplex>Menos complexa</LessonModeLeastComplex>
+  <LessonModeMostComplex>Mais complexa</LessonModeMostComplex>
+  <LessonModeMostQualified>Mais alunos aptos</LessonModeMostQualified>
+  <AttendanceRules>Regras de presença</AttendanceRules>
+  <AttendIfInjured>Comparecer ferido</AttendIfInjured>
+  <AttendIfSick>Comparecer doente</AttendIfSick>
+  <AttendIfDoingImportantJob>Comparecer largando trabalho importante</AttendIfDoingImportantJob>
+  <AttendIfNeededDoctor>Comparecer mesmo sendo médico necessário</AttendIfNeededDoctor>
+  <AttendIfInjured_desc>O aluno ou professor comparecerá à aula mesmo com ferimentos não tratados.</AttendIfInjured_desc>
+  <AttendIfSick_desc>O aluno ou professor comparecerá à aula mesmo com uma doença como malária.</AttendIfSick_desc>
+  <AttendIfDoingImportantJob_desc>O aluno ou professor comparecerá à aula mesmo que precise parar de apagar incêndio, tratar pacientes ou resgatar um colono caído.</AttendIfDoingImportantJob_desc>
+  <AttendIfNeededDoctor_desc>O aluno ou professor comparecerá à aula mesmo sendo médico e havendo colonos feridos à espera de tratamento.</AttendIfNeededDoctor_desc>
+  <PlanConfig>Configurações do plano</PlanConfig>
+  <CurrentlyTeachingProficiency>No momento ensina "{0}".</CurrentlyTeachingProficiency>
+  <Search>Pesquisar</Search>
+  <ViewerControlsTooltip>Setas esquerda/direita: alternar entre colonos quando um está selecionado.
+Rolagem: rolagem vertical.
+Alt + rolagem: rolagem horizontal.
+Shift + rolagem: aproximar e afastar.</ViewerControlsTooltip>
 </LanguageData>

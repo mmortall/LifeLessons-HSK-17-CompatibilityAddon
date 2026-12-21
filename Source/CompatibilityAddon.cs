@@ -63,6 +63,7 @@ public sealed class CompatibilityAddon : Mod
         DefinitionGuards.Install(harmony, originalContent.RootDir);
         StateGuards.Install(harmony);
         ResearchGuards.Install(harmony);
+        UiGuards.Install(harmony);
         StudyGuards.Install(harmony);
         KnowledgeCompatibility.Install(harmony, dependency);
         ColonyKnowledge.Install(harmony, dependency);

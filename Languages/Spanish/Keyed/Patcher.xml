@@ -82,4 +82,48 @@
   <LL-ApplyTemplate>Aplicar</LL-ApplyTemplate>
   <LL-ReportActivityXp>Experiencia por ejercicios</LL-ReportActivityXp>
   <LL-ReportsLabel>Informes</LL-ReportsLabel>
+  <LL-PatcherControls>Flechas arriba/abajo: seleccionar el objeto siguiente o anterior de la lista.\n
+Numpad +/-: seleccionar el mod siguiente o anterior.\n
+Ctrl + C: copiar el parche actual.\n
+Ctrl + V: pegar el parche copiado.</LL-PatcherControls>
+  <LL-LabelControls>Controles del editor</LL-LabelControls>
+  <LL-DesignationCategory>Categoría: </LL-DesignationCategory>
+  <LL-Tree>Árbol</LL-Tree>
+  <LL-PreviewBackstory>Vista previa del trasfondo</LL-PreviewBackstory>
+  <LL-ResearchTree>Árbol de investigación</LL-ResearchTree>
+  <LL-ButtonCopyPackageId>ID</LL-ButtonCopyPackageId>
+  <LL-ButtonCopyPackageIdDesc>Copiar el packageId del mod seleccionado al portapapeles.</LL-ButtonCopyPackageIdDesc>
+  <LL-ButtonAddStuffRequirements>Añadir requisitos de material</LL-ButtonAddStuffRequirements>
+  <LL-ButtonGenerateTemplates>Gen. plantillas</LL-ButtonGenerateTemplates>
+  <LL-StuffRequirements>Requisitos de material</LL-StuffRequirements>
+  <LL-ReportStuffCategories>Lista de categorías de material</LL-ReportStuffCategories>
+  <LL-ReportSpawnCategories>Lista de categorías de aparición</LL-ReportSpawnCategories>
+  <LL-ReportProficiencyCost>Lista de costes de competencias</LL-ReportProficiencyCost>
+  <LL-ReportProficiencyFrequency>Competencias en los trasfondos</LL-ReportProficiencyFrequency>
+  <LL-ReportProficiencyPatchFrequency>Competencias en los parches</LL-ReportProficiencyPatchFrequency>
+  <LL-ReportTemplateFrequency>Plantillas en los trasfondos</LL-ReportTemplateFrequency>
+  <LL-ReportsCostLabel>{0}: {1} (práctica: {2}, teórica: {3})</LL-ReportsCostLabel>
+  <LL-ReportFrequencyHeader>A continuación se cuenta cuántas veces aparecen las competencias en los trasfondos de forma directa, a través de una plantilla o por tirada condicional.</LL-ReportFrequencyHeader>
+  <LL-ReportFrequencyItem>{0} (directas: {1}, directas en plantilla: {2}, condicionales: {3})</LL-ReportFrequencyItem>
+  <LL-ReportFrequencyTemplate>{0} (directas: {1}, condicionales: {2})</LL-ReportFrequencyTemplate>
+  <LL-ReportPatchFrequencyItem>{0} (experiencia: {1}, requisito: {2}, investigación: {3})</LL-ReportPatchFrequencyItem>
+  <LL-Auto>Auto</LL-Auto>
+  <LL-AppliedTemplates>Plantillas aplicadas</LL-AppliedTemplates>
+  <LL-AppliedTemplatesDesc>Plantillas de competencias aplicadas a este personaje. Pueden provenir de trasfondos parcheados a mano, asignarse automáticamente a trasfondos sin parchear o elegirse según otras reglas. \n\n
+  {0}</LL-AppliedTemplatesDesc>
+  <LL-UnqualifiedStatMods>Características sin preparación</LL-UnqualifiedStatMods>
+  <LL-UnqualifiedSkillCap>Límite de habilidad sin preparación</LL-UnqualifiedSkillCap>
+  <LL-UnqualifiedSkillCapDesc>Si se aplica un límite de habilidad a un personaje, las características relacionadas con esa habilidad se calculan según el valor de ese límite. La restricción actúa siempre que se usen dichas características.</LL-UnqualifiedSkillCapDesc>
+  <LL-RequiredFamiliarity>Familiaridad necesaria</LL-RequiredFamiliarity>
+  <LL-BlankPatch>Parche vacío</LL-BlankPatch>
+  <LL-BlankPatchDesc>Añade a la fuerza un parche sin requisitos. Sirve para equipo que solo exige familiaridad.</LL-BlankPatchDesc>
+  <LL-XPTypeNone>Ninguno</LL-XPTypeNone>
+  <LL-XPTypeBoth>Ambos</LL-XPTypeBoth>
+  <LL-XPTypePractical>Práctica</LL-XPTypePractical>
+  <LL-XPTypeTheoretical>Teoría</LL-XPTypeTheoretical>
+  <LL-XPTypePracticalHalfTheoretical>1*práctica 0.5*teoría</LL-XPTypePracticalHalfTheoretical>
+  <LL-XPTypeTheoreticalHalfPractical>1*teoría 0.5*práctica</LL-XPTypeTheoreticalHalfPractical>
+  <LL-WorkspeedStat>Característica de velocidad</LL-WorkspeedStat>
+  <LL-EfficiencyStat>Característica de eficiencia</LL-EfficiencyStat>
+  <LL-FilterByBackstoryDesc>por descripción del trasfondo</LL-FilterByBackstoryDesc>
 </LanguageData>

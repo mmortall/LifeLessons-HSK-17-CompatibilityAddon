@@ -82,4 +82,48 @@
   <LL-ApplyTemplate>Застосувати</LL-ApplyTemplate>
   <LL-ReportActivityXp>Досвід за вправи</LL-ReportActivityXp>
   <LL-ReportsLabel>Звіти</LL-ReportsLabel>
+  <LL-PatcherControls>Стрілки вгору/вниз: вибрати наступний або попередній об'єкт зі списку.\n
+Numpad +/-: вибрати наступний або попередній мод.\n
+Ctrl + C: скопіювати поточний патч.\n
+Ctrl + V: вставити скопійований патч.</LL-PatcherControls>
+  <LL-LabelControls>Керування редактором</LL-LabelControls>
+  <LL-DesignationCategory>Категорія: </LL-DesignationCategory>
+  <LL-Tree>Дерево</LL-Tree>
+  <LL-PreviewBackstory>Перегляд передісторії</LL-PreviewBackstory>
+  <LL-ResearchTree>Дерево досліджень</LL-ResearchTree>
+  <LL-ButtonCopyPackageId>ID</LL-ButtonCopyPackageId>
+  <LL-ButtonCopyPackageIdDesc>Скопіювати packageId обраного мода в буфер обміну.</LL-ButtonCopyPackageIdDesc>
+  <LL-ButtonAddStuffRequirements>Додати вимоги до матеріалу</LL-ButtonAddStuffRequirements>
+  <LL-ButtonGenerateTemplates>Ств. шаблони</LL-ButtonGenerateTemplates>
+  <LL-StuffRequirements>Вимоги до матеріалу</LL-StuffRequirements>
+  <LL-ReportStuffCategories>Список категорій матеріалів</LL-ReportStuffCategories>
+  <LL-ReportSpawnCategories>Список категорій появи</LL-ReportSpawnCategories>
+  <LL-ReportProficiencyCost>Список вартості компетенцій</LL-ReportProficiencyCost>
+  <LL-ReportProficiencyFrequency>Компетенції в передісторіях</LL-ReportProficiencyFrequency>
+  <LL-ReportProficiencyPatchFrequency>Компетенції в патчах</LL-ReportProficiencyPatchFrequency>
+  <LL-ReportTemplateFrequency>Шаблони в передісторіях</LL-ReportTemplateFrequency>
+  <LL-ReportsCostLabel>{0}: {1} (практика: {2}, теорія: {3})</LL-ReportsCostLabel>
+  <LL-ReportFrequencyHeader>Нижче підраховано, скільки разів компетенції трапляються в передісторіях напряму, через шаблон або за умовою.</LL-ReportFrequencyHeader>
+  <LL-ReportFrequencyItem>{0} (напряму: {1}, напряму в шаблоні: {2}, за умовою: {3})</LL-ReportFrequencyItem>
+  <LL-ReportFrequencyTemplate>{0} (напряму: {1}, за умовою: {2})</LL-ReportFrequencyTemplate>
+  <LL-ReportPatchFrequencyItem>{0} (досвід: {1}, вимога: {2}, дослідження: {3})</LL-ReportPatchFrequencyItem>
+  <LL-Auto>Авто</LL-Auto>
+  <LL-AppliedTemplates>Застосовані шаблони</LL-AppliedTemplates>
+  <LL-AppliedTemplatesDesc>Шаблони компетенцій, застосовані до цього персонажа. Вони можуть братися з описаних вручну передісторій, призначатися автоматично для неописаних передісторій або добиратися за іншими правилами. \n\n
+  {0}</LL-AppliedTemplatesDesc>
+  <LL-UnqualifiedStatMods>Характеристики без підготовки</LL-UnqualifiedStatMods>
+  <LL-UnqualifiedSkillCap>Межа навички без підготовки</LL-UnqualifiedSkillCap>
+  <LL-UnqualifiedSkillCapDesc>Якщо для персонажа задано межу навички, усі пов'язані з цією навичкою характеристики рахуються за значенням цієї межі. Обмеження діє завжди, коли використовуються такі характеристики.</LL-UnqualifiedSkillCapDesc>
+  <LL-RequiredFamiliarity>Необхідне знайомство</LL-RequiredFamiliarity>
+  <LL-BlankPatch>Порожній патч</LL-BlankPatch>
+  <LL-BlankPatchDesc>Примусово додає патч без вимог. Потрібен для спорядження, де вимагається лише знайомство.</LL-BlankPatchDesc>
+  <LL-XPTypeNone>Немає</LL-XPTypeNone>
+  <LL-XPTypeBoth>Обидва</LL-XPTypeBoth>
+  <LL-XPTypePractical>Практика</LL-XPTypePractical>
+  <LL-XPTypeTheoretical>Теорія</LL-XPTypeTheoretical>
+  <LL-XPTypePracticalHalfTheoretical>1*практика 0.5*теорія</LL-XPTypePracticalHalfTheoretical>
+  <LL-XPTypeTheoreticalHalfPractical>1*теорія 0.5*практика</LL-XPTypeTheoreticalHalfPractical>
+  <LL-WorkspeedStat>Характеристика швидкості</LL-WorkspeedStat>
+  <LL-EfficiencyStat>Характеристика ефективності</LL-EfficiencyStat>
+  <LL-FilterByBackstoryDesc>за описом передісторії</LL-FilterByBackstoryDesc>
 </LanguageData>

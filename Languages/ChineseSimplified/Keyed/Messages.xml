@@ -25,4 +25,11 @@
   <UnavailableSick>{0}因需要休息而缺席课程。</UnavailableSick>
   <StudentLacksPrereqs>{0}目前还无法学习该计划中的一个或多个科目：缺少基础知识。</StudentLacksPrereqs>
   <MissingQualifiedPilot>没有具备“驾驶”专长的飞行员。</MissingQualifiedPilot>
+  <MissingStuffProficiency>缺少材料所需的专长：{0} </MissingStuffProficiency>
+  <ProficienciesUsed>使用的专长：{0}</ProficienciesUsed>
+  <PrerequisiteRequirements>工作所需的最低条件：{0} </PrerequisiteRequirements>
+  <RequiredStuffProficiencies>“{0}”所需的专长：{1} </RequiredStuffProficiencies>
+  <QualifiedPawns>合格的殖民者：
+{0}</QualifiedPawns>
+  <UnavailableInjured>{0}因有未处理的伤势而缺席课程。</UnavailableInjured>
 </LanguageData>

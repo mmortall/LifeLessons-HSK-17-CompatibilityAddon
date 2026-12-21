@@ -25,4 +25,11 @@
   <UnavailableSick>{0} falta à aula por precisar descansar.</UnavailableSick>
   <StudentLacksPrereqs>{0} ainda não pode estudar uma ou mais disciplinas deste plano. Faltam conhecimentos básicos.</StudentLacksPrereqs>
   <MissingQualifiedPilot>Não há pilotos com a competência "Pilotagem".</MissingQualifiedPilot>
+  <MissingStuffProficiency>Faltam competências para os materiais: {0} </MissingStuffProficiency>
+  <ProficienciesUsed>Competências utilizadas: {0}</ProficienciesUsed>
+  <PrerequisiteRequirements>Mínimo para trabalhar: {0} </PrerequisiteRequirements>
+  <RequiredStuffProficiencies>Competências necessárias para "{0}": {1} </RequiredStuffProficiencies>
+  <QualifiedPawns>Colonos aptos: 
+{0}</QualifiedPawns>
+  <UnavailableInjured>{0} falta à aula por ter ferimentos não tratados.</UnavailableInjured>
 </LanguageData>

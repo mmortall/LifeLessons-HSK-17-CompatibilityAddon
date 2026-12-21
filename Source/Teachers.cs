@@ -45,7 +45,8 @@ public static class Teachers
     public static string Title(Teacher t, int tier) => "LL17TeacherTitle".Translate(t.noun, TierName(tier)).Resolve();
     static readonly int[] MaxDepth = [0, 2, 4, 99];
     static readonly float[] BaseXp = [0, 120, 200, 320];
-    static readonly float[] SkillXp = [0, 1500, 3000, 5000];
+    // Skill xp per kit, before passion and learning factor: about half of what an hour of real work gives (~250).
+    static readonly float[] SkillXp = [0, 100, 140, 180];
     static readonly Dictionary<Def, int> depth = [];
     static readonly Dictionary<Def, Teacher> owner = [];
 
@@ -103,7 +104,32 @@ public static class Teachers
         var harmony = new Harmony("mmortall.lifelessons.hsk17.teachers");
         harmony.Patch(AccessTools.Method(typeof(Settlement_TraderTracker), "RegenerateStock"), postfix: new HarmonyMethod(typeof(Teachers), nameof(AfterRegenerate)));
         harmony.Patch(AccessTools.Method(typeof(TradeUtility), nameof(TradeUtility.GetPricePlayerBuy)), postfix: new HarmonyMethod(typeof(Teachers), nameof(TeacherMarkup)));
+        harmony.Patch(AccessTools.Method(typeof(Thing), nameof(Thing.SpawnSetup)), prefix: new HarmonyMethod(typeof(Teachers), nameof(SplitOldKitStack)));
+        harmony.Patch(AccessTools.Method(typeof(ThingWithComps), nameof(ThingWithComps.SpawnSetup)), postfix: new HarmonyMethod(typeof(Teachers), nameof(PlaceSplitKits)));
         TextbookTheory.Install(harmony, asm);
+    }
+
+    // Kits stacked up to 10 before they started to wear (stack limit now 1). Vanilla truncates an over-limit
+    // stack when it spawns, so an old save would lose them: keep one in the stack and put the rest down
+    // beside it as single kits (after the map has loaded, when loading).
+    static readonly Dictionary<Thing, int> splitKits = new();
+
+    static void SplitOldKitStack(Thing __instance)
+    {
+        if (__instance.stackCount <= __instance.def.stackLimit || !__instance.def.defName.StartsWith("HSK_Lesson_")) return;
+        splitKits[__instance] = __instance.stackCount - __instance.def.stackLimit;
+        __instance.stackCount = __instance.def.stackLimit;
+    }
+
+    static void PlaceSplitKits(ThingWithComps __instance, Map map)
+    {
+        if (!splitKits.TryGetValue(__instance, out int extra)) return;
+        splitKits.Remove(__instance);
+        ThingDef def = __instance.def;
+        IntVec3 at = __instance.Position;
+        void Place() { for (int i = 0; i < extra; i++) GenPlace.TryPlaceThing(ThingMaker.MakeThing(def), at, map, ThingPlaceMode.Near); }
+        if (Current.ProgramState == ProgramState.Playing) Place();
+        else LongEventHandler.ExecuteWhenFinished(Place);
     }
 
     // Runs the static constructor once the defs are loaded.
@@ -182,6 +208,47 @@ public static class Teachers
         return cands.OrderByDescending(d => RecFloat(Record(comp, d), "PercentComplete")).ThenBy(Depth).ThenBy(d => d.defName).First();
     }
 
+    // Gives xp to a topic as theory and practice, half each, but only into what the topic still lacks: a topic
+    // with no theory (First Aid) or with its theory done takes it all as practice, and the other way round.
+    // Life Lessons cuts any gain to a fifth once the topic's daily xp passes 20% of its cost; a paid lesson
+    // (paid) is not cut, though it still counts toward that daily xp. Returns the xp actually given.
+    public static float GainSplit(object comp, Def topic, float total, bool paid)
+    {
+        if (total <= 0f) return 0f;
+        object? rec = Record(comp, topic);
+        if (rec == null) { LockedKnowledge.Gain(comp, topic, 0f, "Practical"); rec = Record(comp, topic); }
+        if (rec == null || Member(rec, "Complete") is true) return 0f;
+        float needT = Mathf.Max(0f, (int)costTheoretical!.GetValue(topic)! - RecFloat(rec, "TheoreticalXpEarned"));
+        float needP = Mathf.Max(0f, (int)costPractical!.GetValue(topic)! - RecFloat(rec, "PracticalXpEarned"));
+        float th = needT <= 0f ? 0f : needP <= 0f ? total : total / 2f;
+        if (th > needT) th = needT;
+        float pr = total - th;
+        if (pr > needP && needT > th) { float more = Mathf.Min(pr - needP, needT - th); th += more; pr -= more; }
+        FieldInfo? recToday = AccessTools.Field(rec.GetType(), "xpEarnedToday"), compToday = AccessTools.Field(comp.GetType(), "totalXpEarnedToday");
+        float oldRec = 0f, oldComp = 0f;
+        if (paid && recToday != null && compToday != null)
+        {
+            oldRec = (float)recToday.GetValue(rec)!; oldComp = (float)compToday.GetValue(comp)!;
+            recToday.SetValue(rec, 0f); compToday.SetValue(comp, 0f);
+        }
+        float t0 = RecFloat(rec, "TheoreticalXpEarned"), p0 = RecFloat(rec, "PracticalXpEarned");
+        try
+        {
+            if (th > 0f) LockedKnowledge.Gain(comp, topic, th, "Theoretical");
+            if (pr > 0f) LockedKnowledge.Gain(comp, topic, pr, "Practical");
+        }
+        finally
+        {
+            if (paid && recToday != null && compToday != null)
+            {
+                recToday.SetValue(rec, oldRec + (float)recToday.GetValue(rec)!);
+                compToday.SetValue(comp, oldComp + (float)compToday.GetValue(comp)!);
+            }
+        }
+        object? after = Record(comp, topic);
+        return RecFloat(after, "TheoreticalXpEarned") - t0 + RecFloat(after, "PracticalXpEarned") - p0;
+    }
+
     public static bool AtDailyCap(Pawn p, Def topic)
     {
         if (LockedKnowledge.CompOf(p) is not { } comp) return true;
@@ -191,6 +258,9 @@ public static class Teachers
 
     public static float Mult(Pawn p, Teacher t) => Mathf.Clamp(0.5f + 0.1f * (p.skills?.GetSkill(t.skill)?.Level ?? 0), 0.5f, 2.5f);
 
+    // Set by JobDriver_HSKStudyLesson while the lesson takes effect: the study place's bonus, 0.25 = +25%.
+    public static float StudyBonus;
+
     public static void Teach(Pawn p, LessonExtension? e)
     {
         Teacher? t = Get(e?.teacher);
@@ -198,14 +268,22 @@ public static class Teachers
         if (t == null || topic == null || LockedKnowledge.CompOf(p) is not { } comp) return;
         object? old = Record(comp, topic);
         float t0 = RecFloat(old, "TheoreticalXpEarned"), p0 = RecFloat(old, "PracticalXpEarned");
-        float xp = BaseXp[Tier(e!.tier)] * Mult(p, t);
-        LockedKnowledge.Gain(comp, topic, xp, "Theoretical");
-        LockedKnowledge.Gain(comp, topic, xp, "Practical");
-        float skillXp = SkillXp[Tier(e.tier)];
-        p.skills?.GetSkill(t.skill)?.Learn(skillXp, direct: true);
+        float place = Mathf.Max(0f, StudyBonus);
+        float xp = BaseXp[Tier(e!.tier)] * Mult(p, t) * (1f + place);
+        GainSplit(comp, topic, 2f * xp, paid: true);
+        float skillXp = SkillXp[Tier(e.tier)] * (1f + place);
+        SkillRecord? sk = p.skills?.GetSkill(t.skill);
+        if (sk != null && !sk.TotallyDisabled)
+        {
+            float rate = sk.LearnRateFactor();
+            sk.Learn(skillXp);
+            skillXp *= rate;
+        }
+        else skillXp = 0f;
         object? rec = Record(comp, topic);
         string state = rec == null ? "" : Member(rec, "Complete") is true ? " - " + "LL17LessonLearned".Translate().Resolve()
             : " " + "LL17LessonProgress".Translate(RecFloat(rec, "PercentComplete").ToString("P0")).Resolve();
+        if (place > 0f) state += " " + "LL17StudyPlaceBonus".Translate(Mathf.RoundToInt(place * 100f)).Resolve();
         float dt = rec == null ? xp : RecFloat(rec, "TheoreticalXpEarned") - t0, dp = rec == null ? xp : RecFloat(rec, "PracticalXpEarned") - p0;
         Messages.Message("LL17LessonDone".Translate(p.LabelShort, t.noun, topic.LabelCap, dt.ToString("0"), dp.ToString("0"), state, t.skill.LabelCap, skillXp.ToString("0")).Resolve(), p, MessageTypeDefOf.PositiveEvent);
     }
@@ -274,6 +352,26 @@ public class CompUseEffect_HSKLesson : CompUseEffect
     {
         base.DoEffect(usedBy);
         Teachers.Teach(usedBy, Ext);
+        Wear(usedBy);
+    }
+
+    // Each study wears the kit by a random 20-33% of its hit points, so it lasts 3-5 studies
+    // (fewer if it already decayed), then falls apart into trash.
+    void Wear(Pawn by)
+    {
+        parent.HitPoints -= Mathf.CeilToInt(parent.MaxHitPoints * Rand.Range(0.2f, 0.334f));
+        if (parent.HitPoints > 0) return;
+        Map? map = by.MapHeld;
+        IntVec3 at = by.PositionHeld;
+        string label = parent.LabelNoCount;
+        parent.Destroy();
+        // Trash wants a cell whose terrain takes it (bare soil does not); use the nearest such cell,
+        // else put it under the colonist anyway, so the kit always leaves trash behind.
+        if (map != null && DefDatabase<ThingDef>.GetNamedSilentFail("Filth_Trash") is { } trash
+            && !GenRadial.RadialCellsAround(at, 2.9f, true).Any(c => c.InBounds(map) && FilthMaker.TryMakeFilth(c, map, trash, 2))
+            && at.InBounds(map) && at.Walkable(map))
+            GenSpawn.Spawn(ThingMaker.MakeThing(trash), at, map);
+        Messages.Message("LL17KitWornOut".Translate(by.LabelShort, label).Resolve(), new LookTargets(at, map), MessageTypeDefOf.NeutralEvent);
     }
 
     public override string? CompInspectStringExtra()

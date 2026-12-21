@@ -82,4 +82,48 @@
   <LL-ApplyTemplate>应用</LL-ApplyTemplate>
   <LL-ReportActivityXp>练习经验</LL-ReportActivityXp>
   <LL-ReportsLabel>报告</LL-ReportsLabel>
+  <LL-PatcherControls>上下方向键：选择列表中的下一个或上一个可修补对象。\n
+小键盘 +/-：选择下一个或上一个可修补的模组。\n
+Ctrl + C：复制当前补丁。\n
+Ctrl + V：粘贴已复制的补丁。</LL-PatcherControls>
+  <LL-LabelControls>编辑器操作</LL-LabelControls>
+  <LL-DesignationCategory>指令分类： </LL-DesignationCategory>
+  <LL-Tree>树状图</LL-Tree>
+  <LL-PreviewBackstory>预览背景故事</LL-PreviewBackstory>
+  <LL-ResearchTree>科技树</LL-ResearchTree>
+  <LL-ButtonCopyPackageId>ID</LL-ButtonCopyPackageId>
+  <LL-ButtonCopyPackageIdDesc>将所选模组的 packageId 复制到剪贴板。</LL-ButtonCopyPackageIdDesc>
+  <LL-ButtonAddStuffRequirements>添加材料要求</LL-ButtonAddStuffRequirements>
+  <LL-ButtonGenerateTemplates>生成模板</LL-ButtonGenerateTemplates>
+  <LL-StuffRequirements>材料要求</LL-StuffRequirements>
+  <LL-ReportStuffCategories>列出材料类别</LL-ReportStuffCategories>
+  <LL-ReportSpawnCategories>列出生成类别</LL-ReportSpawnCategories>
+  <LL-ReportProficiencyCost>列出专长成本</LL-ReportProficiencyCost>
+  <LL-ReportProficiencyFrequency>背景故事中的专长分配</LL-ReportProficiencyFrequency>
+  <LL-ReportProficiencyPatchFrequency>补丁中的专长分配</LL-ReportProficiencyPatchFrequency>
+  <LL-ReportTemplateFrequency>背景故事中的模板分配</LL-ReportTemplateFrequency>
+  <LL-ReportsCostLabel>{0}：{1}（实践：{2}，理论：{3}）</LL-ReportsCostLabel>
+  <LL-ReportFrequencyHeader>以下统计了专长在背景故事中直接出现、通过模板出现或由条件判定出现的次数。</LL-ReportFrequencyHeader>
+  <LL-ReportFrequencyItem>{0}（直接：{1}，模板内直接：{2}，条件：{3}）</LL-ReportFrequencyItem>
+  <LL-ReportFrequencyTemplate>{0}（直接：{1}，条件：{2}）</LL-ReportFrequencyTemplate>
+  <LL-ReportPatchFrequencyItem>{0}（奖励：{1}，必备：{2}，研究：{3}）</LL-ReportPatchFrequencyItem>
+  <LL-Auto>自动</LL-Auto>
+  <LL-AppliedTemplates>已应用模板</LL-AppliedTemplates>
+  <LL-AppliedTemplatesDesc>这些是已应用于该人物的专长模板。模板可能来自手动修补的背景故事，也可能因背景故事未修补而自动指派，或依据其他规则选用。 \n\n
+  {0}</LL-AppliedTemplatesDesc>
+  <LL-UnqualifiedStatMods>未受训属性修正</LL-UnqualifiedStatMods>
+  <LL-UnqualifiedSkillCap>未受训技能上限</LL-UnqualifiedSkillCap>
+  <LL-UnqualifiedSkillCapDesc>为人物设定技能上限后，与该技能相关的属性都会按此上限对应的数值计算。只要用到这些属性，该限制就始终生效。</LL-UnqualifiedSkillCapDesc>
+  <LL-RequiredFamiliarity>所需熟悉度</LL-RequiredFamiliarity>
+  <LL-BlankPatch>空白补丁</LL-BlankPatch>
+  <LL-BlankPatchDesc>强制添加一个没有要求的补丁。用于仅需熟悉度的装备。</LL-BlankPatchDesc>
+  <LL-XPTypeNone>无</LL-XPTypeNone>
+  <LL-XPTypeBoth>两者</LL-XPTypeBoth>
+  <LL-XPTypePractical>实践</LL-XPTypePractical>
+  <LL-XPTypeTheoretical>理论</LL-XPTypeTheoretical>
+  <LL-XPTypePracticalHalfTheoretical>1*实践 0.5*理论</LL-XPTypePracticalHalfTheoretical>
+  <LL-XPTypeTheoreticalHalfPractical>1*理论 0.5*实践</LL-XPTypeTheoreticalHalfPractical>
+  <LL-WorkspeedStat>工作速度属性</LL-WorkspeedStat>
+  <LL-EfficiencyStat>效率属性</LL-EfficiencyStat>
+  <LL-FilterByBackstoryDesc>按背景故事描述</LL-FilterByBackstoryDesc>
 </LanguageData>
