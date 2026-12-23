@@ -3,6 +3,7 @@
   <LL17SharedBuildKnowledge>Общие строительные знания</LL17SharedBuildKnowledge>
   <LL17SharedBuildKnowledgeDesc>Требования постройки к знаниям выполнены, если их вместе знают свободные колонисты на карте, а не только строитель. В панели постройки видны только знания, которых нет ни у кого.</LL17SharedBuildKnowledgeDesc>
   <LL17MissingKnowledge>Колонии не хватает знаний: {0}</LL17MissingKnowledge>
+  <LL17PawnMissingKnowledge>Не хватает знаний: {0}</LL17PawnMissingKnowledge>
   <LL17AutoSelfStudy>Автосамообучение для чертежей</LL17AutoSelfStudy>
   <LL17AutoSelfStudyDesc>Если для чертежа игрока нужны знания, которых нет ни у кого в колонии, свободный исследователь начинает изучать их сам, при необходимости через предварительное знание. Колонист, который уже занят самообучением, сохраняет свой выбор.</LL17AutoSelfStudyDesc>
   <LL17SelfStudyButton>Кнопка самообучения у колонистов</LL17SelfStudyButton>

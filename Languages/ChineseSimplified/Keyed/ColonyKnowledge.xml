@@ -3,6 +3,7 @@
   <LL17SharedBuildKnowledge>共享建造知识</LL17SharedBuildKnowledge>
   <LL17SharedBuildKnowledgeDesc>只要地图上的自由殖民者合起来掌握所需知识，建筑的知识要求即视为满足，而不只看建造者本人。建造面板只列出无人掌握的知识。</LL17SharedBuildKnowledgeDesc>
   <LL17MissingKnowledge>殖民地缺少的知识：{0}</LL17MissingKnowledge>
+  <LL17PawnMissingKnowledge>缺少的知识：{0}</LL17PawnMissingKnowledge>
   <LL17AutoSelfStudy>蓝图自动自学</LL17AutoSelfStudy>
   <LL17AutoSelfStudyDesc>当玩家蓝图需要殖民地中无人掌握的知识时，空闲的研究者会开始自学该知识，必要时先学前置知识。已在自学的殖民者保持原有选择。</LL17AutoSelfStudyDesc>
   <LL17SelfStudyButton>殖民者自学按钮</LL17SelfStudyButton>

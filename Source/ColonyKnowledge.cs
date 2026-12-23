@@ -52,6 +52,8 @@ internal static class ColonyKnowledge
         harmony.Patch(AccessTools.Method(Need("LifeLessons.Patches.UIPatches+DesignatorBuild_DrawPanelReadout_Patch"), "AddRenderingSteps"),
             prefix: new HarmonyMethod(typeof(ColonyKnowledge), nameof(AnythingMissing)),
             transpiler: new HarmonyMethod(typeof(ColonyKnowledge), nameof(ListMissingOnly)));
+        harmony.Patch(AccessTools.Method(comp, "UnqualifiedJobMessage") ?? throw new InvalidOperationException("Life Lessons method missing: UnqualifiedJobMessage"),
+            prefix: new HarmonyMethod(typeof(ColonyKnowledge), nameof(NameMissingOnly)));
         harmony.Patch(AccessTools.Method(typeof(Pawn), nameof(Pawn.GetGizmos)), postfix: new HarmonyMethod(typeof(ColonyKnowledge), nameof(SelfStudyButton)));
     }
 
@@ -112,6 +114,24 @@ internal static class ColonyKnowledge
 
     private static object? MissingHere(object? requirements) =>
         KnowledgeCompatibility.Options.SharedBuildKnowledge && requirements is IList { Count: > 0 } list && Find.CurrentMap is { } map ? Unknown(map, list) : requirements;
+
+    // "Cannot build/make X: ..." in the right-click menu: Life Lessons lists every requirement, known or not.
+    // Name only what stops the job: for shared construction what the colony lacks, otherwise what this pawn lacks.
+    private static bool NameMissingOnly(ThingComp __instance, object requirements, bool strict, ref string __result)
+    {
+        if (__instance.parent is not Pawn pawn || Remaining(pawn, requirements) is not IList list) return true;
+        var known = completed.Invoke(__instance, null) is IEnumerable done ? done.Cast<object>().ToHashSet() : [];
+        var missing = list.OfType<Def>().Where(d => !known.Contains(d)).ToList();
+        if (missing.Count == 0) return true;
+        __result = (scope > 0 && KnowledgeCompatibility.Options.SharedBuildKnowledge ? "LL17MissingKnowledge" : "LL17PawnMissingKnowledge").Translate(string.Join(", ", missing.Select(d => d.label)));
+        // Work that only asks to be able to learn the knowledge: name what this pawn must know first.
+        if (!strict)
+        {
+            var first = missing.SelectMany(d => StateGuards.Read(d, "prerequisites") is IEnumerable needs ? needs.OfType<Def>() : []).Where(d => !known.Contains(d)).Distinct().Select(d => d.label).ToList();
+            if (first.Count > 0) __result += "\n" + "PrerequisiteRequirements".Translate(string.Join(", ", first));
+        }
+        return false;
+    }
 
     private static object? Remaining(Pawn? pawn, object? requirements)
     {

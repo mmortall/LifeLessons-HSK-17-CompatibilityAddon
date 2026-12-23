@@ -3,6 +3,7 @@
   <LL17SharedBuildKnowledge>Conocimiento de construcción compartido</LL17SharedBuildKnowledge>
   <LL17SharedBuildKnowledgeDesc>Los requisitos de conocimiento de un edificio se cumplen si los colonos libres del mapa los conocen entre todos, no solo el constructor. El panel de construcción muestra solo los conocimientos que nadie tiene.</LL17SharedBuildKnowledgeDesc>
   <LL17MissingKnowledge>Conocimientos que faltan en la colonia: {0}</LL17MissingKnowledge>
+  <LL17PawnMissingKnowledge>Conocimientos que faltan: {0}</LL17PawnMissingKnowledge>
   <LL17AutoSelfStudy>Autoaprendizaje para planos</LL17AutoSelfStudy>
   <LL17AutoSelfStudyDesc>Si un plano del jugador necesita un conocimiento que nadie en la colonia tiene, un investigador libre empieza a estudiarlo por su cuenta, pasando por un requisito previo si hace falta. Un colono que ya estudia por su cuenta conserva su elección.</LL17AutoSelfStudyDesc>
   <LL17SelfStudyButton>Botón de autoaprendizaje en los colonos</LL17SelfStudyButton>
