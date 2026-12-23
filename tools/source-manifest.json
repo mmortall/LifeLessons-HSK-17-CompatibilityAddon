@@ -209,6 +209,7 @@
   "Patches/Textbooks.xml",
   "Source/ColonyKnowledge.cs",
   "Source/KnowledgeTalks.cs",
+  "Source/KitIds.cs",
   "Source/LockedKnowledge.cs",
   "Source/Teachers.cs",
   "Source/XpPopups.cs",

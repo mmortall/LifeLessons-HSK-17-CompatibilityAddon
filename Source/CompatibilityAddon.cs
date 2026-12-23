@@ -71,6 +71,7 @@ public sealed class CompatibilityAddon : Mod
         XpSources.Install(harmony, dependency);
         XpPopups.Install(harmony, dependency);
         KnowledgeTalks.Install(harmony);
+        KitIds.Install(harmony);
         Log.Message($"[LL-HSK] Original DLL unchanged; runtime methods patched={patched}; bridges={ApiBridges.Count}; unresolved={Failures.Count}");
     }
 }

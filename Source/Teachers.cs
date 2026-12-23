@@ -479,12 +479,17 @@ public class GameComponent_HSKSages : GameComponent
         Scribe_Collections.Look(ref sages, "sages", LookMode.Deep);
         Scribe_Values.Look(ref nextRumor, "nextRumor", -1);
         Scribe_Values.Look(ref nextTeacherCaravan, "nextTeacherCaravan", -1);
+        bool kitIdsFixed = Scribe.mode == LoadSaveMode.Saving;
+        Scribe_Values.Look(ref kitIdsFixed, "kitIdsFixed");
+        if (Scribe.mode == LoadSaveMode.LoadingVars) KitIds.renumber = !kitIdsFixed;
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
         {
             sages ??= [];
             sages.RemoveAll(s => s?.settlement == null);
         }
     }
+
+    public override void FinalizeInit() => KitIds.renumber = false;
 
     public override void GameComponentTick()
     {
