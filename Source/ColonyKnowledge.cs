@@ -9,7 +9,8 @@ using Verse;
 namespace LifeLessonsHskAddon;
 
 // HSK house rules, each behind its own setting:
-// - construction checks what the free colonists on the map know between them, not one builder;
+// - construction checks what the free colonists on the map know between them, not one builder,
+//   and the build panel lists only the knowledge none of them has;
 // - an idle researcher self-studies knowledge that a player blueprint is still missing;
 // - a colonist button shows and changes the current self-study subject.
 // Own code over the public Life Lessons API, reached by reflection like the rest of the addon.
@@ -17,7 +18,7 @@ internal static class ColonyKnowledge
 {
     [ThreadStatic] private static int scope;
     private static Type comp = null!;
-    private static MethodInfo extensionOf = null!, completed = null!, canLearn = null!, record = null!, pioneeringOf = null!, setSubject = null!;
+    private static MethodInfo extensionOf = null!, completed = null!, canLearn = null!, record = null!, pioneeringOf = null!, setSubject = null!, resolved = null!;
     private static readonly Dictionary<Map, (int tick, HashSet<object> known)> cache = [];
 
     internal static void Install(Harmony harmony, Assembly dependency)
@@ -31,7 +32,8 @@ internal static class ColonyKnowledge
         record = AccessTools.Method(comp, "TryGetProficiency");
         pioneeringOf = AccessTools.PropertyGetter(comp, "Pioneering");
         setSubject = AccessTools.Method(Need("LifeLessons.PioneeringComp"), "SetPioneeringProficiency");
-        if (new MethodInfo?[] { extensionOf, completed, canLearn, record, pioneeringOf, setSubject }.Any(m => m is null))
+        resolved = AccessTools.GetDeclaredMethods(Need("LifeLessons.ExtensionHelper")).FirstOrDefault(m => m.Name == "ResolvedRequirements" && m.GetParameters() is { Length: 2 } p && p[1].ParameterType == typeof(StuffCategoryDef))!;
+        if (new MethodInfo?[] { extensionOf, completed, canLearn, record, pioneeringOf, setSubject, resolved }.Any(m => m is null))
             throw new InvalidOperationException("Life Lessons knowledge API changed");
 
         var qualification = util.GetMethods(AccessTools.all).Single(m => m.Name == "Qualification" && m.GetParameters().Length == 6);
@@ -47,10 +49,20 @@ internal static class ColonyKnowledge
             ("LifeLessons.Patches.UIPatches+DesignatorBuild_DrawPanelReadout_Patch", "AddRenderingSteps"),
         })
             harmony.Patch(AccessTools.Method(Need(type), method) ?? throw new InvalidOperationException($"Life Lessons method missing: {type}.{method}"), prefix: enter, finalizer: exit);
+        harmony.Patch(AccessTools.Method(Need("LifeLessons.Patches.UIPatches+DesignatorBuild_DrawPanelReadout_Patch"), "AddRenderingSteps"),
+            prefix: new HarmonyMethod(typeof(ColonyKnowledge), nameof(AnythingMissing)),
+            transpiler: new HarmonyMethod(typeof(ColonyKnowledge), nameof(ListMissingOnly)));
         harmony.Patch(AccessTools.Method(typeof(Pawn), nameof(Pawn.GetGizmos)), postfix: new HarmonyMethod(typeof(ColonyKnowledge), nameof(SelfStudyButton)));
     }
 
-    private static void Enter() => scope++;
+    // Life Lessons asks about each pawn while it walks map.mapPawns.FreeColonists. That getter refills one
+    // shared list, so reading it inside the walk throws "Collection was modified": fill the cache beforehand.
+    private static void Enter()
+    {
+        scope++;
+        if (scope == 1 && KnowledgeCompatibility.Options.SharedBuildKnowledge)
+            foreach (var map in Find.Maps) Known(map);
+    }
     private static Exception? Exit(Exception? __exception) { scope--; return __exception; }
 
     // Qualification(pawn, requirements, ...) starts with requirements = Remaining(pawn, requirements):
@@ -66,14 +78,54 @@ internal static class ColonyKnowledge
         foreach (var instruction in instructions) yield return instruction;
     }
 
+    // Build panel: no line at all once the colony knows everything the building needs.
+    private static bool AnythingMissing(Designator_Build instance, BuildableDef thing)
+    {
+        if (!KnowledgeCompatibility.Options.SharedBuildKnowledge || thing is not ThingDef def || extensionOf.Invoke(null, [def]) is not { } extension) return true;
+        var categories = instance.StuffDef?.stuffProps?.categories;
+        return MissingHere(resolved.Invoke(null, [extension, categories is { Count: > 0 } ? categories[0] : null])) is IList { Count: > 0 };
+    }
+
+    // The panel takes its text and color from one resolved list: keep only what the colony lacks.
+    private static IEnumerable<CodeInstruction> ListMissingOnly(IEnumerable<CodeInstruction> instructions)
+    {
+        int lists = 0, labels = 0;
+        foreach (var instruction in instructions)
+        {
+            yield return instruction;
+            if (instruction.Calls(resolved))
+            {
+                lists++;
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ColonyKnowledge), nameof(MissingHere)));
+                yield return new CodeInstruction(OpCodes.Castclass, resolved.ReturnType);
+            }
+            else if (instruction.opcode == OpCodes.Ldstr && instruction.operand is "RequiredProficiencies")
+            {
+                labels++;
+                yield return new CodeInstruction(OpCodes.Call, AccessTools.Method(typeof(ColonyKnowledge), nameof(PanelLabel)));
+            }
+        }
+        if (lists != 1 || labels != 1) throw new InvalidOperationException("Life Lessons build panel changed");
+    }
+
+    private static string PanelLabel(string key) => KnowledgeCompatibility.Options.SharedBuildKnowledge ? "LL17MissingKnowledge" : key;
+
+    private static object? MissingHere(object? requirements) =>
+        KnowledgeCompatibility.Options.SharedBuildKnowledge && requirements is IList { Count: > 0 } list && Find.CurrentMap is { } map ? Unknown(map, list) : requirements;
+
     private static object? Remaining(Pawn? pawn, object? requirements)
     {
         if (scope == 0 || !KnowledgeCompatibility.Options.SharedBuildKnowledge || requirements is not IList list || list.Count == 0) return requirements;
         if (pawn?.MapHeld is not Map map || pawn.Faction != Faction.OfPlayer && !pawn.IsSlaveOfColony) return requirements;
+        return Unknown(map, list);
+    }
+
+    private static IList Unknown(Map map, IList requirements)
+    {
         var known = Known(map);
         var rest = (IList)Activator.CreateInstance(requirements.GetType())!;
-        foreach (var item in list) if (!known.Contains(item)) rest.Add(item);
-        return rest.Count == list.Count ? requirements : rest;
+        foreach (var item in requirements) if (!known.Contains(item)) rest.Add(item);
+        return rest.Count == requirements.Count ? requirements : rest;
     }
 
     internal static object? Comp(Pawn pawn)
@@ -90,7 +142,7 @@ internal static class ColonyKnowledge
         foreach (var pawn in map.mapPawns.FreeColonists)
             if (Comp(pawn) is { } c && completed.Invoke(c, null) is IEnumerable done)
                 foreach (var def in done) known.Add(def);
-        if (cache.Count > 8) cache.Clear();
+        foreach (var gone in cache.Keys.Where(m => !Find.Maps.Contains(m)).ToList()) cache.Remove(gone);
         cache[map] = (tick, known);
         return known;
     }

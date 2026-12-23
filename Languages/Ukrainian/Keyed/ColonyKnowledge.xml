@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <LL17SharedBuildKnowledge>Спільні будівельні знання</LL17SharedBuildKnowledge>
-  <LL17SharedBuildKnowledgeDesc>Вимоги споруди до знань виконано, якщо їх разом знають вільні колоністи на мапі, а не лише будівельник.</LL17SharedBuildKnowledgeDesc>
+  <LL17SharedBuildKnowledgeDesc>Вимоги споруди до знань виконано, якщо їх разом знають вільні колоністи на мапі, а не лише будівельник. На панелі будівництва видно лише знання, яких немає ні в кого.</LL17SharedBuildKnowledgeDesc>
+  <LL17MissingKnowledge>Колонії бракує знань: {0}</LL17MissingKnowledge>
   <LL17AutoSelfStudy>Автосамонавчання для креслень</LL17AutoSelfStudy>
   <LL17AutoSelfStudyDesc>Якщо для креслення гравця потрібні знання, яких немає ні в кого в колонії, вільний дослідник починає вивчати їх сам, за потреби через попереднє знання. Колоніст, який уже займається самонавчанням, зберігає свій вибір.</LL17AutoSelfStudyDesc>
   <LL17SelfStudyButton>Кнопка самонавчання в колоністів</LL17SelfStudyButton>
