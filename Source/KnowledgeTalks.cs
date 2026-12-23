@@ -11,8 +11,8 @@ namespace LifeLessonsHskAddon;
 internal static class KnowledgeTalks
 {
     private const int PerListenerPerDay = 2;
-    // Halved from 30 (2026-12-20): talks gave too much theory compared with study and classes.
-    private const float BaseXp = 15f;
+    // 30, then 15 (2026-12-20), now 5 (2026-12-23): one self-study session gives 2.5-20 xp, so a free talk stays below that.
+    private const float BaseXp = 5f;
     private static readonly Dictionary<int, int> talksToday = [];
     private static int day = -1;
     private static Game? game;
